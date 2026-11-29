@@ -1,0 +1,16 @@
+{
+  "https://cms.hoover.org/research/raghuram-rajan-raises-corporate-governance-concerns-nvidia": {
+    "title_cn": "拉古拉姆·拉詹对英伟达公司治理与 AI 债务泡沫表达担忧",
+    "summary_cn": "前印度央行行长拉古拉姆·拉詹警告称，英伟达等巨头依赖债务驱动的 AI 投资、资本市场过度乐观以及监管缺位正在积聚系统性金融与网络安全风险。作为美国 AI 算力霸权的关键硬件支柱，英伟达若面临治理缺陷与泡沫破裂风险，将直接动摇美国 AI 产业的资本融通与供应链稳健性，进而对中美 AI 算力竞逐的动态平衡产生深远影响。",
+    "importance_score": 5,
+    "score_reason": "内容关注美国 AI 芯片龙头英伟达的金融风险与治理隐患，间接关联美国 AI 基础设施的资本可持续性与半导体供应链稳定性。",
+    "china_relevance": "中"
+  },
+  "https://cms.hoover.org/research/education-exchange-ai-cheating-growing-risk-sats": {
+    "title_cn": "教育交流：AI作弊对SAT考试构成的风险日益增加",
+    "summary_cn": "本文探讨了生成式AI在美标准化考试（SAT）中引发的作弊丑闻及美国大学理事会的应对策略。该讨论虽然聚焦于美国国内教育诚信与考试评估体系所面临的技术冲击，但也折射出生成式AI普及给人才评价机制带来的治理难题。在大国科技竞争背景下，如何应对AI对基础教育与人才甄别体系的侵蚀，已成为国家人才储备与社会治理中不可忽视的隐性风险。",
+    "importance_score": 2,
+    "score_reason": "议题主要涉及美国国内标准化考试中的AI作弊与教育管理，属于AI应用治理的微观层面，与中美AI技术对抗、出口管制或国家安全战略无直接关联。",
+    "china_relevance": "低"
+  }
+}
