@@ -1,0 +1,79 @@
+{
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeERHb3FFblhmS1Rxcmd2YUhQT3BURE50SkxwU2FpR2Jid3J5RnFuT2poVDRvTURZR0xwcXExTXluU1lvaVl1WS1aeWVkV0RERXFaekY2ci0wT1dTTmNXMVJpcVhDdU5tSVhnSWNpY0tOMUdaaEtDLTc4NG5FeUVic1lXV1kyMFNzMlU4eUZn?oc=5": {
+    "title_cn": "数据中心水资源消耗管理：影响与最佳实践",
+    "summary_cn": "本报告聚焦数据中心庞大的水资源消耗及其环境影响，探讨了降低冷却系统用水量的技术路径与治理实践。在当前中美AI竞争愈发依赖超大规模算力集群的背景下，水资源与电力供应已成为制约算力基础设施扩张的核心瓶颈。分析美方在数据中心水资源管理上的政策与最佳实践，有助于评估美国AI基础设施扩建面临的环境约束及中美算力可持续竞争能力。",
+    "importance_score": 5,
+    "score_reason": "文章探讨算力基础设施的水资源约束与环境治理，间接影响美方AI大模型算力扩建规模及长远竞争底座。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcXFJc3Y3VmZQY1Jnci1QSjRYN25JTzZXcW1YSHJFbVNjSTdGc3A1QmhoejkzclhZdC14Z0t1a0RmX09BdVdudUo4X2FQeDExakdReFN6cmhUNW14Rkg5a2RjdVB6M1ZtNGJ5aFFsNmZtODlRMWJvX0RDcXJ2cGFjUFc4cXZ4RG14dDFFaEhHTDh1eTVoY1F4SnJtaGhRYzE1MmpjTDlmN1ZuMWE2czJkQ0JB?oc=5": {
+    "title_cn": "AI 如何正在重塑高盛的工作场所",
+    "summary_cn": "本文章探讨了高盛等华尔街金融巨头在内部业务流程中部署生成式 AI 的具体实践与工作流重塑。这体现了美国顶级金融机构正加速将 AI 技术转化为实际商业生产力，以巩固其产业竞争优势。虽然内容侧重于企业内部管理与效能提升，但反映了美国在 AI 赋能高价值服务业方面的先行落地能力。",
+    "importance_score": 2,
+    "score_reason": "文章仅关注美国特定金融企业内部的 AI 商业应用与组织管理，属于微观应用层面，与中美地缘政治及科技博弈关系较远。",
+    "china_relevance": "低"
+  },
+  "https://www.atlanticcouncil.org/in-depth-research-reports/report/advancing-electricity-abundance-for-us-ai-leadership/": {
+    "title_cn": "推进电力丰裕以巩固美国 AI 领导地位",
+    "summary_cn": "本报告将电力基础设施明确定位为中美 AI 竞争的核心底层支撑，指出美国要维持全球 AI 领导地位，必须快速扩展电力规模并提高数据中心电力弹性。报告特别强调，美国需要为盟友提供可替代中国模型的能源与基础设施方案，这表明美方正将电网升级与新能源政策上升为应对中国科技竞争的国家安全优先事项。",
+    "importance_score": 8,
+    "score_reason": "报告直接将美国电力基础设施的扩展升级与中美 AI 战略竞争及全球盟友体系布局挂钩。",
+    "china_relevance": "高"
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0pMMnJVVUl2aDBxdU5nMU1TUzRydVBOVEFPYW9raWpraXBRaXV0Z1cwN1NNT2R1eXg3YXNoUkh6Qmo3T3MxMVNmb1hIZXo2TlJXOWFWX1Y0VmsyQWN5WTZmdFNJNUFLVURSNlVRLXMyX1NnSnQ1anRFLUVETk1IS0Q2X1QxLXVxSVJOOFNLLWVnak9kQlFHd2lfUy1FWjg1ejNrTWpMREdYdktB?oc=5": {
+    "title_cn": "AI能否在健康领域为黑人社区创造更多共享权力和信任？",
+    "summary_cn": "布鲁金斯学会的研究探讨了人工智能在提升黑人社区健康方面的潜力，以及如何通过AI增强社区内部的信任和权力共享。这一研究对于理解AI在解决社会不平等问题中的应用具有重要意义，与美国在AI伦理和社会影响方面的政策制定密切相关，对中美AI竞争格局有一定影响。",
+    "importance_score": 7,
+    "score_reason": "研究涉及AI在社会领域的应用和影响，与美国AI政策及全球AI竞赛格局相关，但未直接讨论中美AI竞争的核心议题。",
+    "china_relevance": "中"
+  },
+  "https://www.chathamhouse.org/2026/12/quantum-poses-next-big-cybersecurity-threat-urgent-preparation-needed": {
+    "title_cn": "量子计算构成新的网络安全大威胁，迫切需要做好准备",
+    "summary_cn": "量子计算技术已开始暴露关键数字基础设施的漏洞，近期进展引发了对广泛使用的加密系统的安全担忧。英国央行和金融行为监管局近期采取了显著干预措施，这表明量子计算对全球网络安全构成严重威胁，间接影响中美AI竞争格局，尤其是在加密技术和网络安全领域。",
+    "importance_score": 7,
+    "score_reason": "涉及全球网络安全议题，间接影响中美AI竞争格局",
+    "china_relevance": "高"
+  },
+  "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/": {
+    "title_cn": "2027年：AI与气候科技圆桌会议：现状、变化与未来",
+    "summary_cn": "本文将回顾2026年AI和气候科技领域的重要事件，并探讨2027年可能的发展趋势。这将对中美AI竞争格局产生重要影响，特别是在AI技术的应用和气候科技领域的合作与竞争方面。",
+    "importance_score": 7,
+    "score_reason": "涉及全球AI竞赛格局，对中美AI竞争有间接影响",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYXViYmdDektBLWxvcXJzU0ZuNFRWWUxaNWh6NDZNOEQwY0pLTmxkUEVENHVtRmNpa1hUdk9LSF9uTVlBdGlPWlFKLUxhdktQWXRaUnVMWGV3ZG1WVTZRNlcyaHpVeFBYNEVYQ3NrWmtqMjdJbUNrWDRaYnFXZUNBQjhXM1VFQQ?oc=5": {
+    "title_cn": "2026年全球贸易增长：AI与贸易政策的作用",
+    "summary_cn": "世界银行的研究报告探讨了2026年全球贸易增长的趋势，分析了人工智能在其中的作用以及贸易政策的影响。这一研究对于理解中美AI竞争格局中的全球贸易动态具有重要意义，特别是在AI技术对国际贸易规则和供应链的影响方面。",
+    "importance_score": 7,
+    "score_reason": "该报告涉及全球贸易与AI技术的关系，间接反映了AI在全球经济中的地位，对中美AI竞争格局有间接影响。",
+    "china_relevance": "中"
+  },
+  "https://ainowinstitute.org/news/announcement/ai-now-team-updates-3": {
+    "title_cn": "AI Now 团队更新",
+    "summary_cn": "AI Now 研究所近期扩充了团队，增加了三位新员工和三位新研究员及顾问，这表明美国在AI领域的研究和战略布局持续加强，对中美AI竞争格局产生间接影响。",
+    "importance_score": 7,
+    "score_reason": "涉及美国AI政策及团队扩充，间接影响中美AI竞争格局。",
+    "china_relevance": "中"
+  },
+  "https://ainowinstitute.org/news/press/autonomous-weapons-are-here-can-we-control-them": {
+    "title_cn": "自主武器已到来。我们能否控制它们？",
+    "summary_cn": "AI Now研究所首席AI科学家Heidy Khlaaf在AI Decoded节目中讨论了随着AI工具在军事和现代战争中的广泛应用，所带来的风险、可靠性和问责制问题。这一讨论对于中美AI竞争格局中的AI治理和安全议题具有重要影响，特别是在自主武器技术领域的中美竞争日益激烈的大背景下。",
+    "importance_score": 7,
+    "score_reason": "涉及美国AI政策及全球AI竞赛格局，与自主武器技术相关，间接影响中美AI竞争态势。",
+    "china_relevance": "高"
+  },
+  "https://cms.hoover.org/research/game-changers-6-security-firms-and-44b-deal": {
+    "title_cn": "颠覆者：6家安全公司及440亿美元交易",
+    "summary_cn": "胡佛研究所的研究员Jacquelyn Schneider将CrowdStrike-Zscaler交易描述为“完全是AI对抗AI”，这一表述将长期辩论浓缩为简短的一句话，反映了AI在网络安全领域的应用日益重要，并可能影响中美在AI安全领域的竞争格局。",
+    "importance_score": 7,
+    "score_reason": "涉及美国AI政策及全球AI竞赛格局，但未直接讨论中美AI竞争的核心议题如出口管制、芯片战争等。",
+    "china_relevance": "中"
+  },
+  "https://cms.hoover.org/research/charting-course-through-storm-agenda-frontier-systems-2027": {
+    "title_cn": "在风暴中航行的路线：2027年前沿系统议程",
+    "summary_cn": "本文指出当前美国对前沿AI监管体系的不透明和针对性，与中国的开放模型快速发展的对比，提出了系统目标，包括速度、控制、安全和问责制，并针对开发者、计算和托管提供商、平台运营商和部署者的责任进行讨论。这反映了中美AI竞争中的监管差异和战略布局差异，对中美AI竞争格局有重要影响。",
+    "importance_score": 7,
+    "score_reason": "涉及美国AI政策及全球AI竞赛格局，但未直接讨论中美AI竞争的核心议题如出口管制、芯片战争等。",
+    "china_relevance": "高"
+  }
+}

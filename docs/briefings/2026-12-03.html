@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI海外动态监测简报（智能增强版） - 2026年12月03日</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+            background: #f5f5f5; color: #333; line-height: 1.7;
+            max-width: 920px; margin: 0 auto; padding: 20px;
+        }
+        .header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: #fff; padding: 30px; border-radius: 12px;
+            margin-bottom: 24px; text-align: center;
+        }
+        .header h1 { font-size: 24px; margin-bottom: 8px; }
+        .header .subtitle { font-size: 14px; color: #aab; }
+        .header .ai-tag {
+            display: inline-block; margin-top: 8px;
+            background: rgba(37,99,235,.3); border: 1px solid rgba(37,99,235,.5);
+            padding: 3px 12px; border-radius: 4px; font-size: 12px; color: #93c5fd;
+        }
+        .stats-bar {
+            display: flex; gap: 12px; margin-bottom: 24px; flex-wrap: wrap;
+        }
+        .stat-box {
+            flex: 1; min-width: 100px; background: #fff; border-radius: 8px;
+            padding: 14px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,.08);
+        }
+        .stat-box .num { font-size: 24px; font-weight: 700; color: #2563eb; }
+        .stat-box .num.critical { color: #dc2626; }
+        .stat-box .num.high { color: #ea580c; }
+        .stat-box .label { font-size: 12px; color: #888; margin-top: 4px; }
+        .section-title {
+            font-size: 16px; margin: 24px 0 12px; padding-bottom: 8px;
+            border-bottom: 2px solid #e0e0e0; color: #1a1a2e;
+            display: flex; align-items: center; gap: 8px;
+        }
+        .card {
+            background: #fff; border-radius: 10px; margin-bottom: 14px;
+            box-shadow: 0 1px 3px rgba(0,0,0,.06); transition: box-shadow .2s;
+            display: flex; overflow: hidden;
+        }
+        .card:hover { box-shadow: 0 2px 12px rgba(0,0,0,.12); }
+        .card.score-critical { border-left: 4px solid #dc2626; }
+        .card.score-high { border-left: 4px solid #ea580c; }
+        .card.score-medium { border-left: 4px solid #ca8a04; }
+        .card.score-low { border-left: 4px solid #6b7280; }
+        .card-rank {
+            display: flex; align-items: center; justify-content: center;
+            min-width: 50px; font-size: 20px; font-weight: 700;
+            color: #cbd5e1; background: #f8fafc;
+        }
+        .card.score-critical .card-rank { color: #dc2626; background: #fef2f2; }
+        .card.score-high .card-rank { color: #ea580c; background: #fff7ed; }
+        .card.score-medium .card-rank { color: #ca8a04; background: #fefce8; }
+        .card-body { padding: 16px 20px; flex: 1; }
+        .card-header {
+            display: flex; justify-content: space-between;
+            align-items: center; margin-bottom: 6px;
+        }
+        .card-source { font-size: 13px; font-weight: 600; color: #2563eb; }
+        .card-date { font-size: 12px; color: #999; }
+        .card-title { font-size: 16px; margin-bottom: 2px; color: #1a1a2e; }
+        .card-title-en { font-size: 13px; color: #999; margin-bottom: 8px; font-style: italic; }
+        .card-llm-summary {
+            font-size: 14px; color: #444; margin-bottom: 10px;
+            padding: 8px 12px; background: #f0f7ff; border-radius: 6px;
+            border-left: 3px solid #2563eb;
+        }
+        .card-meta {
+            display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap;
+        }
+        .score-badge {
+            display: inline-block; color: #fff; font-size: 12px;
+            font-weight: 600; padding: 2px 10px; border-radius: 4px;
+        }
+        .rel-badge {
+            display: inline-block; font-size: 12px;
+            padding: 2px 10px; border-radius: 4px; font-weight: 500;
+        }
+        .rel-high { background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; }
+        .rel-mid { background: #fff7ed; color: #ea580c; border: 1px solid #fed7aa; }
+        .rel-low { background: #f3f4f6; color: #6b7280; border: 1px solid #e5e7eb; }
+        .score-reason {
+            font-size: 12px; color: #888; margin-bottom: 8px; font-style: italic;
+        }
+        .card-footer {
+            display: flex; justify-content: space-between;
+            align-items: center; font-size: 12px;
+        }
+        .card-keywords { color: #aaa; }
+        .card-link {
+            color: #2563eb; text-decoration: none; font-weight: 500;
+        }
+        .card-link:hover { text-decoration: underline; }
+        .empty { text-align: center; padding: 40px; color: #999; font-size: 16px; }
+        .footer {
+            text-align: center; margin-top: 30px; padding: 16px;
+            font-size: 12px; color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>AI 海外动态监测简报</h1>
+        <div class="subtitle">2026年12月03日 · 监测范围: 最近 1 天 · 按中美AI竞争重要性排序</div>
+        <div class="ai-tag">⚡ 由大模型智能增强 · 深度摘要 + 重要性评分</div>
+    </div>
+    <div class="stats-bar">
+        <div class="stat-box"><div class="num">12</div><div class="label">AI相关条目</div></div>
+        <div class="stat-box"><div class="num critical">9</div><div class="label">关键+重要(≥7分)</div></div>
+        <div class="stat-box"><div class="num high">1</div><div class="label">一般(4-6分)</div></div>
+        <div class="stat-box"><div class="num">2</div><div class="label">次要(<4分)</div></div>
+    </div>
+    
+        <div class="card score-critical">
+            <div class="card-rank">#1</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">Atlantic Council</span>
+                    <span class="card-date">12-03 00:00</span>
+                </div>
+                <h3 class="card-title">推进电力丰裕以巩固美国 AI 领导地位</h3>
+                <p class="card-title-en">Advancing electricity abundance for US AI leadership</p>
+                <p class="card-llm-summary">本报告将电力基础设施明确定位为中美 AI 竞争的核心底层支撑，指出美国要维持全球 AI 领导地位，必须快速扩展电力规模并提高数据中心电力弹性。报告特别强调，美国需要为盟友提供可替代中国模型的能源与基础设施方案，这表明美方正将电网升级与新能源政策上升为应对中国科技竞争的国家安全优先事项。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#dc2626">关键 8/10</span>
+                    <span class="rel-badge rel-high">对华高度相关</span>
+                </div>
+                <p class="score-reason">评分理由：报告直接将美国电力基础设施的扩展升级与中美 AI 战略竞争及全球盟友体系布局挂钩。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI, data center</span>
+                    <a href="https://www.atlanticcouncil.org/in-depth-research-reports/report/advancing-electricity-abundance-for-us-ai-leadership/" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#2</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">Brookings Institution</span>
+                    <span class="card-date">12-02 21:02</span>
+                </div>
+                <h3 class="card-title">AI能否在健康领域为黑人社区创造更多共享权力和信任？</h3>
+                <p class="card-title-en">Can AI build more shared power and trust in health for Black communities?</p>
+                <p class="card-llm-summary">布鲁金斯学会的研究探讨了人工智能在提升黑人社区健康方面的潜力，以及如何通过AI增强社区内部的信任和权力共享。这一研究对于理解AI在解决社会不平等问题中的应用具有重要意义，与美国在AI伦理和社会影响方面的政策制定密切相关，对中美AI竞争格局有一定影响。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-mid">对华中度相关</span>
+                </div>
+                <p class="score-reason">评分理由：研究涉及AI在社会领域的应用和影响，与美国AI政策及全球AI竞赛格局相关，但未直接讨论中美AI竞争的核心议题。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0pMMnJVVUl2aDBxdU5nMU1TUzRydVBOVEFPYW9raWpraXBRaXV0Z1cwN1NNT2R1eXg3YXNoUkh6Qmo3T3MxMVNmb1hIZXo2TlJXOWFWX1Y0VmsyQWN5WTZmdFNJNUFLVURSNlVRLXMyX1NnSnQ1anRFLUVETk1IS0Q2X1QxLXVxSVJOOFNLLWVnak9kQlFHd2lfUy1FWjg1ejNrTWpMREdYdktB?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#3</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">Chatham House</span>
+                    <span class="card-date">12-02 19:48</span>
+                </div>
+                <h3 class="card-title">量子计算构成新的网络安全大威胁，迫切需要做好准备</h3>
+                <p class="card-title-en">Quantum poses the next big cybersecurity threat. Urgent preparation is needed</p>
+                <p class="card-llm-summary">量子计算技术已开始暴露关键数字基础设施的漏洞，近期进展引发了对广泛使用的加密系统的安全担忧。英国央行和金融行为监管局近期采取了显著干预措施，这表明量子计算对全球网络安全构成严重威胁，间接影响中美AI竞争格局，尤其是在加密技术和网络安全领域。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-high">对华高度相关</span>
+                </div>
+                <p class="score-reason">评分理由：涉及全球网络安全议题，间接影响中美AI竞争格局</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://www.chathamhouse.org/2026/12/quantum-poses-next-big-cybersecurity-threat-urgent-preparation-needed" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#4</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">MIT Technology Review</span>
+                    <span class="card-date">12-02 18:00</span>
+                </div>
+                <h3 class="card-title">2027年：AI与气候科技圆桌会议：现状、变化与未来</h3>
+                <p class="card-title-en">Roundtables: What’s Working, What’s Changing, What’s Next in 2027</p>
+                <p class="card-llm-summary">本文将回顾2026年AI和气候科技领域的重要事件，并探讨2027年可能的发展趋势。这将对中美AI竞争格局产生重要影响，特别是在AI技术的应用和气候科技领域的合作与竞争方面。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-mid">对华中度相关</span>
+                </div>
+                <p class="score-reason">评分理由：涉及全球AI竞赛格局，对中美AI竞争有间接影响</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#5</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">World Bank</span>
+                    <span class="card-date">12-02 07:59</span>
+                </div>
+                <h3 class="card-title">2026年全球贸易增长：AI与贸易政策的作用</h3>
+                <p class="card-title-en">Global trade growth in 2026: the role of AI and trade policy</p>
+                <p class="card-llm-summary">世界银行的研究报告探讨了2026年全球贸易增长的趋势，分析了人工智能在其中的作用以及贸易政策的影响。这一研究对于理解中美AI竞争格局中的全球贸易动态具有重要意义，特别是在AI技术对国际贸易规则和供应链的影响方面。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-mid">对华中度相关</span>
+                </div>
+                <p class="score-reason">评分理由：该报告涉及全球贸易与AI技术的关系，间接反映了AI在全球经济中的地位，对中美AI竞争格局有间接影响。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxOYXViYmdDektBLWxvcXJzU0ZuNFRWWUxaNWh6NDZNOEQwY0pLTmxkUEVENHVtRmNpa1hUdk9LSF9uTVlBdGlPWlFKLUxhdktQWXRaUnVMWGV3ZG1WVTZRNlcyaHpVeFBYNEVYQ3NrWmtqMjdJbUNrWDRaYnFXZUNBQjhXM1VFQQ?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#6</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">AI Now Institute</span>
+                    <span class="card-date">12-02 04:27</span>
+                </div>
+                <h3 class="card-title">AI Now 团队更新</h3>
+                <p class="card-title-en">AI Now Team Updates</p>
+                <p class="card-llm-summary">AI Now 研究所近期扩充了团队，增加了三位新员工和三位新研究员及顾问，这表明美国在AI领域的研究和战略布局持续加强，对中美AI竞争格局产生间接影响。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-mid">对华中度相关</span>
+                </div>
+                <p class="score-reason">评分理由：涉及美国AI政策及团队扩充，间接影响中美AI竞争格局。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://ainowinstitute.org/news/announcement/ai-now-team-updates-3" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#7</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">AI Now Institute</span>
+                    <span class="card-date">12-02 03:49</span>
+                </div>
+                <h3 class="card-title">自主武器已到来。我们能否控制它们？</h3>
+                <p class="card-title-en">Autonomous weapons are here. Can we control them?</p>
+                <p class="card-llm-summary">AI Now研究所首席AI科学家Heidy Khlaaf在AI Decoded节目中讨论了随着AI工具在军事和现代战争中的广泛应用，所带来的风险、可靠性和问责制问题。这一讨论对于中美AI竞争格局中的AI治理和安全议题具有重要影响，特别是在自主武器技术领域的中美竞争日益激烈的大背景下。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-high">对华高度相关</span>
+                </div>
+                <p class="score-reason">评分理由：涉及美国AI政策及全球AI竞赛格局，与自主武器技术相关，间接影响中美AI竞争态势。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI, autonomous weapons</span>
+                    <a href="https://ainowinstitute.org/news/press/autonomous-weapons-are-here-can-we-control-them" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#8</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">Hoover Institution</span>
+                    <span class="card-date">日期未知</span>
+                </div>
+                <h3 class="card-title">颠覆者：6家安全公司及440亿美元交易</h3>
+                <p class="card-title-en">Game Changers: 6 Security Firms And A $44B Deal</p>
+                <p class="card-llm-summary">胡佛研究所的研究员Jacquelyn Schneider将CrowdStrike-Zscaler交易描述为“完全是AI对抗AI”，这一表述将长期辩论浓缩为简短的一句话，反映了AI在网络安全领域的应用日益重要，并可能影响中美在AI安全领域的竞争格局。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-mid">对华中度相关</span>
+                </div>
+                <p class="score-reason">评分理由：涉及美国AI政策及全球AI竞赛格局，但未直接讨论中美AI竞争的核心议题如出口管制、芯片战争等。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://cms.hoover.org/research/game-changers-6-security-firms-and-44b-deal" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#9</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">Hoover Institution</span>
+                    <span class="card-date">日期未知</span>
+                </div>
+                <h3 class="card-title">在风暴中航行的路线：2027年前沿系统议程</h3>
+                <p class="card-title-en">Charting a Course through the Storm: An Agenda for Frontier Systems in 2027</p>
+                <p class="card-llm-summary">本文指出当前美国对前沿AI监管体系的不透明和针对性，与中国的开放模型快速发展的对比，提出了系统目标，包括速度、控制、安全和问责制，并针对开发者、计算和托管提供商、平台运营商和部署者的责任进行讨论。这反映了中美AI竞争中的监管差异和战略布局差异，对中美AI竞争格局有重要影响。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-high">对华高度相关</span>
+                </div>
+                <p class="score-reason">评分理由：涉及美国AI政策及全球AI竞赛格局，但未直接讨论中美AI竞争的核心议题如出口管制、芯片战争等。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI, compute, frontier AI</span>
+                    <a href="https://cms.hoover.org/research/charting-course-through-storm-agenda-frontier-systems-2027" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-medium">
+            <div class="card-rank">#10</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">CSIS</span>
+                    <span class="card-date">12-03 01:27</span>
+                </div>
+                <h3 class="card-title">数据中心水资源消耗管理：影响与最佳实践</h3>
+                <p class="card-title-en">Managing Data Center Water Use: Impacts and Best Practices</p>
+                <p class="card-llm-summary">本报告聚焦数据中心庞大的水资源消耗及其环境影响，探讨了降低冷却系统用水量的技术路径与治理实践。在当前中美AI竞争愈发依赖超大规模算力集群的背景下，水资源与电力供应已成为制约算力基础设施扩张的核心瓶颈。分析美方在数据中心水资源管理上的政策与最佳实践，有助于评估美国AI基础设施扩建面临的环境约束及中美算力可持续竞争能力。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ca8a04">一般 5/10</span>
+                    <span class="rel-badge rel-mid">对华中度相关</span>
+                </div>
+                <p class="score-reason">评分理由：文章探讨算力基础设施的水资源约束与环境治理，间接影响美方AI大模型算力扩建规模及长远竞争底座。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: data center</span>
+                    <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNeERHb3FFblhmS1Rxcmd2YUhQT3BURE50SkxwU2FpR2Jid3J5RnFuT2poVDRvTURZR0xwcXExTXluU1lvaVl1WS1aeWVkV0RERXFaekY2ci0wT1dTTmNXMVJpcVhDdU5tSVhnSWNpY0tOMUdaaEtDLTc4NG5FeUVic1lXV1kyMFNzMlU4eUZn?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-low">
+            <div class="card-rank">#11</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">Lawfare</span>
+                    <span class="card-date">12-02 21:05</span>
+                </div>
+                <h3 class="card-title">Terrorists Aren’t Waiting for AI Safety to Catch Up</h3>
+                <p class="card-title-en">Terrorists Aren’t Waiting for AI Safety to Catch Up</p>
+                <p class="card-llm-summary"></p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#6b7280">次要 3/10</span>
+                    <span class="rel-badge rel-low">对华低相关</span>
+                </div>
+                <p class="score-reason">评分理由：</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI, AI safety</span>
+                    <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxQNjFDcHhVbEVlTk9HN3g5bTNPdFVUOVg5WU9QS0E3dHp5SUE3elRqdWw0VVYzdWhhR0RCbUdZemppRDRqeDN0NjgwWUxBMzYtOFZXZEg1aU1wOU8zaThqakg1Z3RuOWVUWWRwdmxpOHJlRnBxTDhvRDlCZV9mMmdHRUJzWTVTR3NlR18tYUJzUER1Zw?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-low">
+            <div class="card-rank">#12</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">Goldman Sachs</span>
+                    <span class="card-date">12-03 00:30</span>
+                </div>
+                <h3 class="card-title">AI 如何正在重塑高盛的工作场所</h3>
+                <p class="card-title-en">How AI Is Reshaping the Workplace at Goldman Sachs</p>
+                <p class="card-llm-summary">本文章探讨了高盛等华尔街金融巨头在内部业务流程中部署生成式 AI 的具体实践与工作流重塑。这体现了美国顶级金融机构正加速将 AI 技术转化为实际商业生产力，以巩固其产业竞争优势。虽然内容侧重于企业内部管理与效能提升，但反映了美国在 AI 赋能高价值服务业方面的先行落地能力。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#6b7280">次要 2/10</span>
+                    <span class="rel-badge rel-low">对华低相关</span>
+                </div>
+                <p class="score-reason">评分理由：文章仅关注美国特定金融企业内部的 AI 商业应用与组织管理，属于微观应用层面，与中美地缘政治及科技博弈关系较远。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQcXFJc3Y3VmZQY1Jnci1QSjRYN25JTzZXcW1YSHJFbVNjSTdGc3A1QmhoejkzclhZdC14Z0t1a0RmX09BdVdudUo4X2FQeDExakdReFN6cmhUNW14Rkg5a2RjdVB6M1ZtNGJ5aFFsNmZtODlRMWJvX0RDcXJ2cGFjUFc4cXZ4RG14dDFFaEhHTDh1eTVoY1F4SnJtaGhRYzE1MmpjTDlmN1ZuMWE2czJkQ0JB?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+    <div class="footer">
+        由 AI 海外动态监测系统自动生成 · 大模型智能增强 · 2026-12-02 17:50 UTC
+    </div>
+</body>
+</html>
