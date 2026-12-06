@@ -1,0 +1,37 @@
+{
+  "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change": {
+    "title_cn": "自律组织：长期证券交易所有限公司；关于拟议规则变更的备案通知，拟设立适用于构建或依赖 AI 系统的运营公司的自愿上市板块标准",
+    "summary_cn": "美国长期证券交易所（LTSE）提交规则变更申请，拟为研发或深度依赖 AI 系统的公司设立专属的自愿上市板块及治理披露标准。该举措反映出美国正在通过资本市场制度创新推动 AI 企业的信息透明度与合规化发展，旨在增强全球投资者对美国 AI 产业的信任。在中美 AI 竞争背景下，这一机制有助于巩固美国在 AI 资本集聚与规则制定上的先发优势，进一步拉大与中国 AI 企业的海外融资差距。",
+    "importance_score": 5,
+    "score_reason": "该文件涉及美国证券交易市场对 AI 企业的金融治理与监管创新，属于间接影响 AI 产业生态与融资能力的制度议题。",
+    "china_relevance": "低"
+  },
+  "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/": {
+    "title_cn": "特朗普总统推动对美国技术主导地位的历史性投资",
+    "summary_cn": "特朗普总统与政商领袖共同出席台积电亚利桑那州工厂的大规模扩建奠基仪式，旨在全面重塑美国本土半导体制造能力。该举措反映出美方正加速推进先进芯片供应链的回流与本土化，试图从底层硬件端巩固其技术霸权。这一战略部署直接服务于中美AI算力基建的长期博弈，意在削弱对外部供应链依赖的同时强化美国在高端AI芯片领域的绝对控制力。",
+    "importance_score": 8,
+    "score_reason": "该事件涉及美台半导体供应链重组与本土芯片产能布局，直接关乎中美AI算力竞争的核心硬件支撑。",
+    "china_relevance": "高"
+  },
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbzhpRHZuNDdqQjFKbjNlemJ6dTJKS0xPT0tvZ2JXaDNRYVU1QXdCeXhsc0VSSGwzT21XYlVTaVgtU29SRWNEVlZBWGktODAxNHBNU2s3eHpCbXVzVFpEX0Y4X1JTeGViMXA0LUlqQUlKenRMMGN2VEduT1VGelRIUV92cw?oc=5": {
+    "title_cn": "NIST 通用平台枚举记录：Mage AI 0.5.0 版本 (Python)",
+    "summary_cn": "本条目为美国国家标准与技术研究院（NIST）针对开源数据与 AI 工作流工具 Mage AI 0.5.0 版本发布的规范化安全平台枚举（CPE）标识。该记录属于常规开源软件漏洞防护与运维管理范畴，反映了美方对 AI 生态基础设施的安全合规监控。由于仅涉及具体代码版本的安全索引，未触及前沿大模型竞争、技术封锁或战略政策，对中美 AI 竞争整体格局的影响极其微弱。",
+    "importance_score": 2,
+    "score_reason": "仅为 NIST 对开源 AI 工具 Mage AI 特定版本的常规漏洞数据库条目，与中美 AI 战略竞争远隔。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15ZGJYNVZkazlJa2Z5cUEzTUw2Y0lGNUJaT3ZNSUpoT1JZZ1VsTElSaTBpM0x6WkZVcW9XeW40dlp6Q3J4NEJJd2tyZzZYQmFLOFlNV25Obw?oc=5": {
+    "title_cn": "负责任的 AI：属于所有人的变革——联合国大会非正式全体会议",
+    "summary_cn": "联合国大会召开以“负责任的 AI”为主题的非正式全体会议，倡导建立包容性的全球治理体系以弥合数字鸿沟。在全球 AI 竞争日益加剧的背景下，联合国等多边平台正成为中美两国争取第三国支持、重塑国际 AI 规制与标准制定权的关键外交互动空间。",
+    "importance_score": 5,
+    "score_reason": "议题聚焦联合国框架下的全球 AI 治理与规则构建，属于中美全球 AI 话语权与软实力博弈的间接相关议题。",
+    "china_relevance": "中"
+  },
+  "https://cms.hoover.org/research/stanford-cements-partnerships-ai-tools-sparking-mixed-reactions-faculty": {
+    "title_cn": "斯坦福大学深化与 AI 工具的合作引发教职工不同反响",
+    "summary_cn": "斯坦福大学近期深化与前沿 AI 工具提供商的合作，反映出美国顶尖高校在 AI 技术普及方面的实用主义立场。胡佛研究所学者指出，鉴于 AI 工具已不可逆转地融入社会，高校提供高质量工具比盲目抵制更具现实意义。这种在高等教育生态中加速 AI 基础设施化的举措，客观上有助于强化美国前沿 AI 人才梯队的早期培养与生态粘性。",
+    "importance_score": 3,
+    "score_reason": "文章主要探讨美国高校内部对 AI 工具应用的教学伦理与落地实践，属于教育应用层面，与中美大国科技竞争直接关联度较低。",
+    "china_relevance": "低"
+  }
+}

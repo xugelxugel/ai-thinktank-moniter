@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI海外动态监测简报（智能增强版） - 2026年12月06日</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+            background: #f5f5f5; color: #333; line-height: 1.7;
+            max-width: 920px; margin: 0 auto; padding: 20px;
+        }
+        .header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: #fff; padding: 30px; border-radius: 12px;
+            margin-bottom: 24px; text-align: center;
+        }
+        .header h1 { font-size: 24px; margin-bottom: 8px; }
+        .header .subtitle { font-size: 14px; color: #aab; }
+        .header .ai-tag {
+            display: inline-block; margin-top: 8px;
+            background: rgba(37,99,235,.3); border: 1px solid rgba(37,99,235,.5);
+            padding: 3px 12px; border-radius: 4px; font-size: 12px; color: #93c5fd;
+        }
+        .stats-bar {
+            display: flex; gap: 12px; margin-bottom: 24px; flex-wrap: wrap;
+        }
+        .stat-box {
+            flex: 1; min-width: 100px; background: #fff; border-radius: 8px;
+            padding: 14px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,.08);
+        }
+        .stat-box .num { font-size: 24px; font-weight: 700; color: #2563eb; }
+        .stat-box .num.critical { color: #dc2626; }
+        .stat-box .num.high { color: #ea580c; }
+        .stat-box .label { font-size: 12px; color: #888; margin-top: 4px; }
+        .section-title {
+            font-size: 16px; margin: 24px 0 12px; padding-bottom: 8px;
+            border-bottom: 2px solid #e0e0e0; color: #1a1a2e;
+            display: flex; align-items: center; gap: 8px;
+        }
+        .card {
+            background: #fff; border-radius: 10px; margin-bottom: 14px;
+            box-shadow: 0 1px 3px rgba(0,0,0,.06); transition: box-shadow .2s;
+            display: flex; overflow: hidden;
+        }
+        .card:hover { box-shadow: 0 2px 12px rgba(0,0,0,.12); }
+        .card.score-critical { border-left: 4px solid #dc2626; }
+        .card.score-high { border-left: 4px solid #ea580c; }
+        .card.score-medium { border-left: 4px solid #ca8a04; }
+        .card.score-low { border-left: 4px solid #6b7280; }
+        .card-rank {
+            display: flex; align-items: center; justify-content: center;
+            min-width: 50px; font-size: 20px; font-weight: 700;
+            color: #cbd5e1; background: #f8fafc;
+        }
+        .card.score-critical .card-rank { color: #dc2626; background: #fef2f2; }
+        .card.score-high .card-rank { color: #ea580c; background: #fff7ed; }
+        .card.score-medium .card-rank { color: #ca8a04; background: #fefce8; }
+        .card-body { padding: 16px 20px; flex: 1; }
+        .card-header {
+            display: flex; justify-content: space-between;
+            align-items: center; margin-bottom: 6px;
+        }
+        .card-source { font-size: 13px; font-weight: 600; color: #2563eb; }
+        .card-date { font-size: 12px; color: #999; }
+        .card-title { font-size: 16px; margin-bottom: 2px; color: #1a1a2e; }
+        .card-title-en { font-size: 13px; color: #999; margin-bottom: 8px; font-style: italic; }
+        .card-llm-summary {
+            font-size: 14px; color: #444; margin-bottom: 10px;
+            padding: 8px 12px; background: #f0f7ff; border-radius: 6px;
+            border-left: 3px solid #2563eb;
+        }
+        .card-meta {
+            display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap;
+        }
+        .score-badge {
+            display: inline-block; color: #fff; font-size: 12px;
+            font-weight: 600; padding: 2px 10px; border-radius: 4px;
+        }
+        .rel-badge {
+            display: inline-block; font-size: 12px;
+            padding: 2px 10px; border-radius: 4px; font-weight: 500;
+        }
+        .rel-high { background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; }
+        .rel-mid { background: #fff7ed; color: #ea580c; border: 1px solid #fed7aa; }
+        .rel-low { background: #f3f4f6; color: #6b7280; border: 1px solid #e5e7eb; }
+        .score-reason {
+            font-size: 12px; color: #888; margin-bottom: 8px; font-style: italic;
+        }
+        .card-footer {
+            display: flex; justify-content: space-between;
+            align-items: center; font-size: 12px;
+        }
+        .card-keywords { color: #aaa; }
+        .card-link {
+            color: #2563eb; text-decoration: none; font-weight: 500;
+        }
+        .card-link:hover { text-decoration: underline; }
+        .empty { text-align: center; padding: 40px; color: #999; font-size: 16px; }
+        .footer {
+            text-align: center; margin-top: 30px; padding: 16px;
+            font-size: 12px; color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>AI 海外动态监测简报</h1>
+        <div class="subtitle">2026年12月06日 · 监测范围: 最近 1 天 · 按中美AI竞争重要性排序</div>
+        <div class="ai-tag">⚡ 由大模型智能增强 · 深度摘要 + 重要性评分</div>
+    </div>
+    <div class="stats-bar">
+        <div class="stat-box"><div class="num">5</div><div class="label">AI相关条目</div></div>
+        <div class="stat-box"><div class="num critical">1</div><div class="label">关键+重要(≥7分)</div></div>
+        <div class="stat-box"><div class="num high">2</div><div class="label">一般(4-6分)</div></div>
+        <div class="stat-box"><div class="num">2</div><div class="label">次要(<4分)</div></div>
+    </div>
+    
+        <div class="card score-critical">
+            <div class="card-rank">#1</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">White House - News</span>
+                    <span class="card-date">12-06 09:55</span>
+                </div>
+                <h3 class="card-title">特朗普总统推动对美国技术主导地位的历史性投资</h3>
+                <p class="card-title-en">President Trump Delivers Historic Investment in American Technological Dominance</p>
+                <p class="card-llm-summary">特朗普总统与政商领袖共同出席台积电亚利桑那州工厂的大规模扩建奠基仪式，旨在全面重塑美国本土半导体制造能力。该举措反映出美方正加速推进先进芯片供应链的回流与本土化，试图从底层硬件端巩固其技术霸权。这一战略部署直接服务于中美AI算力基建的长期博弈，意在削弱对外部供应链依赖的同时强化美国在高端AI芯片领域的绝对控制力。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#dc2626">关键 8/10</span>
+                    <span class="rel-badge rel-high">对华高度相关</span>
+                </div>
+                <p class="score-reason">评分理由：该事件涉及美台半导体供应链重组与本土芯片产能布局，直接关乎中美AI算力竞争的核心硬件支撑。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: semiconductor</span>
+                    <a href="https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-medium">
+            <div class="card-rank">#2</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">Federal Register - AI</span>
+                    <span class="card-date">12-07 13:00</span>
+                </div>
+                <h3 class="card-title">自律组织：长期证券交易所有限公司；关于拟议规则变更的备案通知，拟设立适用于构建或依赖 AI 系统的运营公司的自愿上市板块标准</h3>
+                <p class="card-title-en">Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems</p>
+                <p class="card-llm-summary">美国长期证券交易所（LTSE）提交规则变更申请，拟为研发或深度依赖 AI 系统的公司设立专属的自愿上市板块及治理披露标准。该举措反映出美国正在通过资本市场制度创新推动 AI 企业的信息透明度与合规化发展，旨在增强全球投资者对美国 AI 产业的信任。在中美 AI 竞争背景下，这一机制有助于巩固美国在 AI 资本集聚与规则制定上的先发优势，进一步拉大与中国 AI 企业的海外融资差距。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ca8a04">一般 5/10</span>
+                    <span class="rel-badge rel-low">对华低相关</span>
+                </div>
+                <p class="score-reason">评分理由：该文件涉及美国证券交易市场对 AI 企业的金融治理与监管创新，属于间接影响 AI 产业生态与融资能力的制度议题。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: artificial intelligence</span>
+                    <a href="https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-medium">
+            <div class="card-rank">#3</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">UN News</span>
+                    <span class="card-date">12-05 12:50</span>
+                </div>
+                <h3 class="card-title">负责任的 AI：属于所有人的变革——联合国大会非正式全体会议</h3>
+                <p class="card-title-en">Responsible AI: A transformation that belongs to all - General Assembly, Informal plenary meeting, 81st session</p>
+                <p class="card-llm-summary">联合国大会召开以“负责任的 AI”为主题的非正式全体会议，倡导建立包容性的全球治理体系以弥合数字鸿沟。在全球 AI 竞争日益加剧的背景下，联合国等多边平台正成为中美两国争取第三国支持、重塑国际 AI 规制与标准制定权的关键外交互动空间。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ca8a04">一般 5/10</span>
+                    <span class="rel-badge rel-mid">对华中度相关</span>
+                </div>
+                <p class="score-reason">评分理由：议题聚焦联合国框架下的全球 AI 治理与规则构建，属于中美全球 AI 话语权与软实力博弈的间接相关议题。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI, responsible AI</span>
+                    <a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE15ZGJYNVZkazlJa2Z5cUEzTUw2Y0lGNUJaT3ZNSUpoT1JZZ1VsTElSaTBpM0x6WkZVcW9XeW40dlp6Q3J4NEJJd2tyZzZYQmFLOFlNV25Obw?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-low">
+            <div class="card-rank">#4</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">Hoover Institution</span>
+                    <span class="card-date">日期未知</span>
+                </div>
+                <h3 class="card-title">斯坦福大学深化与 AI 工具的合作引发教职工不同反响</h3>
+                <p class="card-title-en">Stanford Cements Partnerships With AI Tools, Sparking Mixed Reactions From Faculty</p>
+                <p class="card-llm-summary">斯坦福大学近期深化与前沿 AI 工具提供商的合作，反映出美国顶尖高校在 AI 技术普及方面的实用主义立场。胡佛研究所学者指出，鉴于 AI 工具已不可逆转地融入社会，高校提供高质量工具比盲目抵制更具现实意义。这种在高等教育生态中加速 AI 基础设施化的举措，客观上有助于强化美国前沿 AI 人才梯队的早期培养与生态粘性。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#6b7280">次要 3/10</span>
+                    <span class="rel-badge rel-low">对华低相关</span>
+                </div>
+                <p class="score-reason">评分理由：文章主要探讨美国高校内部对 AI 工具应用的教学伦理与落地实践，属于教育应用层面，与中美大国科技竞争直接关联度较低。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://cms.hoover.org/research/stanford-cements-partnerships-ai-tools-sparking-mixed-reactions-faculty" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-low">
+            <div class="card-rank">#5</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">NIST</span>
+                    <span class="card-date">12-05 14:33</span>
+                </div>
+                <h3 class="card-title">NIST 通用平台枚举记录：Mage AI 0.5.0 版本 (Python)</h3>
+                <p class="card-title-en">Version 2.3: cpe:2.3:a:mage:mage-ai:0.5.0:*:*:*:*:python:*:*</p>
+                <p class="card-llm-summary">本条目为美国国家标准与技术研究院（NIST）针对开源数据与 AI 工作流工具 Mage AI 0.5.0 版本发布的规范化安全平台枚举（CPE）标识。该记录属于常规开源软件漏洞防护与运维管理范畴，反映了美方对 AI 生态基础设施的安全合规监控。由于仅涉及具体代码版本的安全索引，未触及前沿大模型竞争、技术封锁或战略政策，对中美 AI 竞争整体格局的影响极其微弱。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#6b7280">次要 2/10</span>
+                    <span class="rel-badge rel-low">对华低相关</span>
+                </div>
+                <p class="score-reason">评分理由：仅为 NIST 对开源 AI 工具 Mage AI 特定版本的常规漏洞数据库条目，与中美 AI 战略竞争远隔。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxQbzhpRHZuNDdqQjFKbjNlemJ6dTJKS0xPT0tvZ2JXaDNRYVU1QXdCeXhsc0VSSGwzT21XYlVTaVgtU29SRWNEVlZBWGktODAxNHBNU2s3eHpCbXVzVFpEX0Y4X1JTeGViMXA0LUlqQUlKenRMMGN2VEduT1VGelRIUV92cw?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+    <div class="footer">
+        由 AI 海外动态监测系统自动生成 · 大模型智能增强 · 2026-12-06 03:27 UTC
+    </div>
+</body>
+</html>
