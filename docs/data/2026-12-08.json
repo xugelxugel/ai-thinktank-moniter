@@ -1,0 +1,58 @@
+{
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaUJuZFV5Z3doRTVkc2RQM0xWM1kxYngwelJzV2JpOWc5QU9EdnIxYmNCTUZyWkoxSWltUEJYV2J4b1ZDRGdETjlrZVBxUzlpRmlwejVJajJXRXR1S0ZmUF9uVHpyYW5kVHM3NTdJa3p3OU9ScTg1MEhTLWNGQmMybXd6YzJwYXA3NEVRN3VleUVWdUxNOEpuTGdGWkQ3ajB6azJQbXBrU1p5bjZGYzlEYml3?oc=5": {
+    "title_cn": "提升天花板，降低地板：AI驱动的网络威胁格局变革已经到来",
+    "summary_cn": "该报告指出，AI技术的应用使得网络威胁格局发生了重大变化，这将对中美AI竞争格局产生深远影响。随着AI技术的不断进步，网络攻击的手段和频率都在增加，这对我国网络安全构成了严重威胁，同时也意味着我国在AI安全防御领域需要加大投入和研发力度。",
+    "importance_score": 7,
+    "score_reason": "报告涉及AI技术对网络安全的影响，与全球AI竞赛格局和国家安全战略相关，但未直接讨论中美AI竞争的核心议题。",
+    "china_relevance": "高"
+  },
+  "https://spectrum.ieee.org/2026-ieee-genai-for-good": {
+    "title_cn": "IEEE GenAI for Good挑战赛获奖者揭晓",
+    "summary_cn": "IEEE与国际电信联盟共同举办的2026年GenAI for Good挑战赛旨在通过AI技术解决联合国提出的问题，这反映了全球AI竞赛的激烈程度，同时也体现了AI技术在解决全球性问题中的潜力，对中美AI竞争格局有一定影响。",
+    "importance_score": 7,
+    "score_reason": "涉及全球AI竞赛格局，但未直接讨论中美AI竞争的核心议题。",
+    "china_relevance": "中"
+  },
+  "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/": {
+    "title_cn": "AI的密码学恐慌揭示了无法消失的沟通问题",
+    "summary_cn": "本文揭示了AI密码学在正常工作时的不为人知，以及近期出现的问题暴露了沟通上的缺陷。这反映了AI领域在安全性和信任方面的挑战，对中美AI竞争格局中的数据安全和隐私保护具有重要意义。",
+    "importance_score": 7,
+    "score_reason": "涉及AI安全与隐私保护，与全球AI竞赛格局相关，但未直接讨论中美AI竞争的核心议题。",
+    "china_relevance": "高"
+  },
+  "https://www.hudson.org/national-security-defense/trumps-california-visit-americas-semiconductor-strategy-global-threat-rebeccah-heinrichs": {
+    "title_cn": "特朗普加州之行、美国半导体战略与全球威胁环境",
+    "summary_cn": "本文分析了特朗普访问加州期间提出的美国半导体战略，探讨了其对全球威胁环境的影响，并从中美AI竞争的视角出发，指出这一战略可能对中美在半导体和AI领域的竞争格局产生重要影响。",
+    "importance_score": 7,
+    "score_reason": "文章涉及美国AI政策与国家安全战略，并间接关联到中美AI竞争格局。",
+    "china_relevance": "高"
+  },
+  "https://www.hudson.org/technology/elon-musk-god-ai-future-humanity-liel-leibovitz": {
+    "title_cn": "埃隆·马斯克谈上帝、AI与人类的未来",
+    "summary_cn": "埃隆·马斯克在哈德逊研究所发表了对上帝、人工智能和人类未来的看法，这反映了科技巨头对未来科技发展的担忧和对人类命运的思考，对中美AI竞争格局的潜在影响值得关注。",
+    "importance_score": 7,
+    "score_reason": "涉及对未来科技发展的担忧，间接关联到全球AI竞赛格局和AI治理问题。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5": {
+    "title_cn": "蓝潮对AI政策的影响",
+    "summary_cn": "本文探讨了蓝潮（指民主党在选举中的胜利）对美国AI政策可能产生的影响，分析了其对中美AI竞争格局的潜在影响，并讨论了美国在AI领域的政策走向可能对全球AI竞赛格局的影响。",
+    "importance_score": 7,
+    "score_reason": "文章讨论了美国AI政策，虽然未直接涉及中美AI竞争的核心议题，但对理解美国AI政策走向和全球AI竞赛格局有重要意义。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMVAzaXFEdEw3cE55MEJqOGQtTTVYQkNTR3A2NHh3a3NzbHF5QkhVZGwwclZZYjJzT1dqSE1lRlR3MzNpUU9jejh6R1ZVRVR0eG9yQ3ZtU1lvT0xKWkR2RWFULVJfNWM3Q3lKT2dxQjYzRjZXdDFxWG0wR051LVhvNXVZRk1SREZ1aUwyMXpTWldQMW1fYnFjMFh6NHRjV3c4SEpfakdPT3BUZTNkR3VJUERGblRJV0NXbHhWOXJSTExIaWo5QjllMmtSR2FKTG91eXJiNA?oc=5": {
+    "title_cn": "AI摇摆州：在AI经济中争取权力",
+    "summary_cn": "高盛分析了AI经济中的关键州，探讨了这些州在AI经济中的权力争夺，这对中美AI竞争格局有重要影响，特别是在AI政策和立法方面。",
+    "importance_score": 7,
+    "score_reason": "涉及美国AI政策/立法/国家安全战略，或全球AI竞赛格局",
+    "china_relevance": "高"
+  },
+  "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": {
+    "title_cn": "OpenAI首席科学家：“我们必须设定一个停止点”",
+    "summary_cn": "OpenAI首席科学家Jakub Pachocki表达了对AI未来发展的担忧，特别是担心无序的AI发展可能引发军备竞赛。这一观点反映了美国AI领域对AI治理和安全的关注，与中美AI竞争格局密切相关，对华相关性较高。",
+    "importance_score": 7,
+    "score_reason": "涉及美国AI政策及全球AI竞赛格局",
+    "china_relevance": "高"
+  }
+}

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI海外动态监测简报（智能增强版） - 2026年12月08日</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+            background: #f5f5f5; color: #333; line-height: 1.7;
+            max-width: 920px; margin: 0 auto; padding: 20px;
+        }
+        .header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: #fff; padding: 30px; border-radius: 12px;
+            margin-bottom: 24px; text-align: center;
+        }
+        .header h1 { font-size: 24px; margin-bottom: 8px; }
+        .header .subtitle { font-size: 14px; color: #aab; }
+        .header .ai-tag {
+            display: inline-block; margin-top: 8px;
+            background: rgba(37,99,235,.3); border: 1px solid rgba(37,99,235,.5);
+            padding: 3px 12px; border-radius: 4px; font-size: 12px; color: #93c5fd;
+        }
+        .stats-bar {
+            display: flex; gap: 12px; margin-bottom: 24px; flex-wrap: wrap;
+        }
+        .stat-box {
+            flex: 1; min-width: 100px; background: #fff; border-radius: 8px;
+            padding: 14px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,.08);
+        }
+        .stat-box .num { font-size: 24px; font-weight: 700; color: #2563eb; }
+        .stat-box .num.critical { color: #dc2626; }
+        .stat-box .num.high { color: #ea580c; }
+        .stat-box .label { font-size: 12px; color: #888; margin-top: 4px; }
+        .section-title {
+            font-size: 16px; margin: 24px 0 12px; padding-bottom: 8px;
+            border-bottom: 2px solid #e0e0e0; color: #1a1a2e;
+            display: flex; align-items: center; gap: 8px;
+        }
+        .card {
+            background: #fff; border-radius: 10px; margin-bottom: 14px;
+            box-shadow: 0 1px 3px rgba(0,0,0,.06); transition: box-shadow .2s;
+            display: flex; overflow: hidden;
+        }
+        .card:hover { box-shadow: 0 2px 12px rgba(0,0,0,.12); }
+        .card.score-critical { border-left: 4px solid #dc2626; }
+        .card.score-high { border-left: 4px solid #ea580c; }
+        .card.score-medium { border-left: 4px solid #ca8a04; }
+        .card.score-low { border-left: 4px solid #6b7280; }
+        .card-rank {
+            display: flex; align-items: center; justify-content: center;
+            min-width: 50px; font-size: 20px; font-weight: 700;
+            color: #cbd5e1; background: #f8fafc;
+        }
+        .card.score-critical .card-rank { color: #dc2626; background: #fef2f2; }
+        .card.score-high .card-rank { color: #ea580c; background: #fff7ed; }
+        .card.score-medium .card-rank { color: #ca8a04; background: #fefce8; }
+        .card-body { padding: 16px 20px; flex: 1; }
+        .card-header {
+            display: flex; justify-content: space-between;
+            align-items: center; margin-bottom: 6px;
+        }
+        .card-source { font-size: 13px; font-weight: 600; color: #2563eb; }
+        .card-date { font-size: 12px; color: #999; }
+        .card-title { font-size: 16px; margin-bottom: 2px; color: #1a1a2e; }
+        .card-title-en { font-size: 13px; color: #999; margin-bottom: 8px; font-style: italic; }
+        .card-llm-summary {
+            font-size: 14px; color: #444; margin-bottom: 10px;
+            padding: 8px 12px; background: #f0f7ff; border-radius: 6px;
+            border-left: 3px solid #2563eb;
+        }
+        .card-meta {
+            display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap;
+        }
+        .score-badge {
+            display: inline-block; color: #fff; font-size: 12px;
+            font-weight: 600; padding: 2px 10px; border-radius: 4px;
+        }
+        .rel-badge {
+            display: inline-block; font-size: 12px;
+            padding: 2px 10px; border-radius: 4px; font-weight: 500;
+        }
+        .rel-high { background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; }
+        .rel-mid { background: #fff7ed; color: #ea580c; border: 1px solid #fed7aa; }
+        .rel-low { background: #f3f4f6; color: #6b7280; border: 1px solid #e5e7eb; }
+        .score-reason {
+            font-size: 12px; color: #888; margin-bottom: 8px; font-style: italic;
+        }
+        .card-footer {
+            display: flex; justify-content: space-between;
+            align-items: center; font-size: 12px;
+        }
+        .card-keywords { color: #aaa; }
+        .card-link {
+            color: #2563eb; text-decoration: none; font-weight: 500;
+        }
+        .card-link:hover { text-decoration: underline; }
+        .empty { text-align: center; padding: 40px; color: #999; font-size: 16px; }
+        .footer {
+            text-align: center; margin-top: 30px; padding: 16px;
+            font-size: 12px; color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>AI 海外动态监测简报</h1>
+        <div class="subtitle">2026年12月08日 · 监测范围: 最近 1 天 · 按中美AI竞争重要性排序</div>
+        <div class="ai-tag">⚡ 由大模型智能增强 · 深度摘要 + 重要性评分</div>
+    </div>
+    <div class="stats-bar">
+        <div class="stat-box"><div class="num">9</div><div class="label">AI相关条目</div></div>
+        <div class="stat-box"><div class="num critical">8</div><div class="label">关键+重要(≥7分)</div></div>
+        <div class="stat-box"><div class="num high">0</div><div class="label">一般(4-6分)</div></div>
+        <div class="stat-box"><div class="num">1</div><div class="label">次要(<4分)</div></div>
+    </div>
+    
+        <div class="card score-high">
+            <div class="card-rank">#1</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">CSIS</span>
+                    <span class="card-date">12-08 05:23</span>
+                </div>
+                <h3 class="card-title">提升天花板，降低地板：AI驱动的网络威胁格局变革已经到来</h3>
+                <p class="card-title-en">Raise the Ceiling, Lower the Floor: The AI-Driven Step Change in the Cyber Threat Landscape Has Arrived</p>
+                <p class="card-llm-summary">该报告指出，AI技术的应用使得网络威胁格局发生了重大变化，这将对中美AI竞争格局产生深远影响。随着AI技术的不断进步，网络攻击的手段和频率都在增加，这对我国网络安全构成了严重威胁，同时也意味着我国在AI安全防御领域需要加大投入和研发力度。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-high">对华高度相关</span>
+                </div>
+                <p class="score-reason">评分理由：报告涉及AI技术对网络安全的影响，与全球AI竞赛格局和国家安全战略相关，但未直接讨论中美AI竞争的核心议题。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOaUJuZFV5Z3doRTVkc2RQM0xWM1kxYngwelJzV2JpOWc5QU9EdnIxYmNCTUZyWkoxSWltUEJYV2J4b1ZDRGdETjlrZVBxUzlpRmlwejVJajJXRXR1S0ZmUF9uVHpyYW5kVHM3NTdJa3p3OU9ScTg1MEhTLWNGQmMybXd6YzJwYXA3NEVRN3VleUVWdUxNOEpuTGdGWkQ3ajB6azJQbXBrU1p5bjZGYzlEYml3?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#2</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">IEEE Spectrum</span>
+                    <span class="card-date">12-08 03:00</span>
+                </div>
+                <h3 class="card-title">IEEE GenAI for Good挑战赛获奖者揭晓</h3>
+                <p class="card-title-en">Meet the Winners of the IEEE GenAI for Good Challenge</p>
+                <p class="card-llm-summary">IEEE与国际电信联盟共同举办的2026年GenAI for Good挑战赛旨在通过AI技术解决联合国提出的问题，这反映了全球AI竞赛的激烈程度，同时也体现了AI技术在解决全球性问题中的潜力，对中美AI竞争格局有一定影响。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-mid">对华中度相关</span>
+                </div>
+                <p class="score-reason">评分理由：涉及全球AI竞赛格局，但未直接讨论中美AI竞争的核心议题。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI, generative AI, GenAI</span>
+                    <a href="https://spectrum.ieee.org/2026-ieee-genai-for-good" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#3</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">MIT Technology Review</span>
+                    <span class="card-date">12-08 02:28</span>
+                </div>
+                <h3 class="card-title">AI的密码学恐慌揭示了无法消失的沟通问题</h3>
+                <p class="card-title-en">AI’s cryptography scare exposed a communication problem that isn’t going away</p>
+                <p class="card-llm-summary">本文揭示了AI密码学在正常工作时的不为人知，以及近期出现的问题暴露了沟通上的缺陷。这反映了AI领域在安全性和信任方面的挑战，对中美AI竞争格局中的数据安全和隐私保护具有重要意义。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-high">对华高度相关</span>
+                </div>
+                <p class="score-reason">评分理由：涉及AI安全与隐私保护，与全球AI竞赛格局相关，但未直接讨论中美AI竞争的核心议题。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#4</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">Hudson Institute</span>
+                    <span class="card-date">12-08 02:20</span>
+                </div>
+                <h3 class="card-title">特朗普加州之行、美国半导体战略与全球威胁环境</h3>
+                <p class="card-title-en">Trump’s California Visit, America’s Semiconductor Strategy, and the Global Threat Environement</p>
+                <p class="card-llm-summary">本文分析了特朗普访问加州期间提出的美国半导体战略，探讨了其对全球威胁环境的影响，并从中美AI竞争的视角出发，指出这一战略可能对中美在半导体和AI领域的竞争格局产生重要影响。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-high">对华高度相关</span>
+                </div>
+                <p class="score-reason">评分理由：文章涉及美国AI政策与国家安全战略，并间接关联到中美AI竞争格局。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: semiconductor</span>
+                    <a href="https://www.hudson.org/national-security-defense/trumps-california-visit-americas-semiconductor-strategy-global-threat-rebeccah-heinrichs" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#5</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">Hudson Institute</span>
+                    <span class="card-date">12-08 00:37</span>
+                </div>
+                <h3 class="card-title">埃隆·马斯克谈上帝、AI与人类的未来</h3>
+                <p class="card-title-en">Elon Musk on God, AI, and the Future of Humanity</p>
+                <p class="card-llm-summary">埃隆·马斯克在哈德逊研究所发表了对上帝、人工智能和人类未来的看法，这反映了科技巨头对未来科技发展的担忧和对人类命运的思考，对中美AI竞争格局的潜在影响值得关注。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-mid">对华中度相关</span>
+                </div>
+                <p class="score-reason">评分理由：涉及对未来科技发展的担忧，间接关联到全球AI竞赛格局和AI治理问题。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://www.hudson.org/technology/elon-musk-god-ai-future-humanity-liel-leibovitz" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#6</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">Lawfare</span>
+                    <span class="card-date">12-07 21:41</span>
+                </div>
+                <h3 class="card-title">蓝潮对AI政策的影响</h3>
+                <p class="card-title-en">What the Blue Wave Means for AI Policy</p>
+                <p class="card-llm-summary">本文探讨了蓝潮（指民主党在选举中的胜利）对美国AI政策可能产生的影响，分析了其对中美AI竞争格局的潜在影响，并讨论了美国在AI领域的政策走向可能对全球AI竞赛格局的影响。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-mid">对华中度相关</span>
+                </div>
+                <p class="score-reason">评分理由：文章讨论了美国AI政策，虽然未直接涉及中美AI竞争的核心议题，但对理解美国AI政策走向和全球AI竞赛格局有重要意义。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI, AI policy</span>
+                    <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#7</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">Goldman Sachs</span>
+                    <span class="card-date">12-07 19:25</span>
+                </div>
+                <h3 class="card-title">AI摇摆州：在AI经济中争取权力</h3>
+                <p class="card-title-en">The AI Swing States: Bargaining for Power in the AI Economy</p>
+                <p class="card-llm-summary">高盛分析了AI经济中的关键州，探讨了这些州在AI经济中的权力争夺，这对中美AI竞争格局有重要影响，特别是在AI政策和立法方面。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-high">对华高度相关</span>
+                </div>
+                <p class="score-reason">评分理由：涉及美国AI政策/立法/国家安全战略，或全球AI竞赛格局</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMVAzaXFEdEw3cE55MEJqOGQtTTVYQkNTR3A2NHh3a3NzbHF5QkhVZGwwclZZYjJzT1dqSE1lRlR3MzNpUU9jejh6R1ZVRVR0eG9yQ3ZtU1lvT0xKWkR2RWFULVJfNWM3Q3lKT2dxQjYzRjZXdDFxWG0wR051LVhvNXVZRk1SREZ1aUwyMXpTWldQMW1fYnFjMFh6NHRjV3c4SEpfakdPT3BUZTNkR3VJUERGblRJV0NXbHhWOXJSTExIaWo5QjllMmtSR2FKTG91eXJiNA?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#8</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">MIT Technology Review</span>
+                    <span class="card-date">12-07 19:21</span>
+                </div>
+                <h3 class="card-title">OpenAI首席科学家：“我们必须设定一个停止点”</h3>
+                <p class="card-title-en">OpenAI’s chief scientist: “We must establish a stopping point”</p>
+                <p class="card-llm-summary">OpenAI首席科学家Jakub Pachocki表达了对AI未来发展的担忧，特别是担心无序的AI发展可能引发军备竞赛。这一观点反映了美国AI领域对AI治理和安全的关注，与中美AI竞争格局密切相关，对华相关性较高。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-high">对华高度相关</span>
+                </div>
+                <p class="score-reason">评分理由：涉及美国AI政策及全球AI竞赛格局</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-low">
+            <div class="card-rank">#9</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">RAND Corporation</span>
+                    <span class="card-date">12-08 10:39</span>
+                </div>
+                <h3 class="card-title">When AI Does the Homework, Students Lose the Skills That Matter Most</h3>
+                <p class="card-title-en">When AI Does the Homework, Students Lose the Skills That Matter Most</p>
+                <p class="card-llm-summary"></p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#6b7280">次要 3/10</span>
+                    <span class="rel-badge rel-low">对华低相关</span>
+                </div>
+                <p class="score-reason">评分理由：</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxORkFLYks5dFdwcV9JYzgzanNidE5LQVpSZVJ4RXV5V2ttS3pCVEVXeWpES2RHX29RZVRxZ0NySkJianl3TEJZdEZrX1NLbTh6cDExRG84dHVzaDlwaHlleWcyR3JpMFlsUDFoYm9GQ0VlZGpGQTB2VDg2ZVVnbDB5WWRRdzVWUktBcVEyVkVKZllxMldQNV81eVFVWEJjQk1MNlE?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+    <div class="footer">
+        由 AI 海外动态监测系统自动生成 · 大模型智能增强 · 2026-12-08 07:55 UTC
+    </div>
+</body>
+</html>
