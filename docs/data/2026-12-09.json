@@ -1,0 +1,100 @@
+{
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3MzFERG5BN25aUVlCMWNURThBU05HOVc4dHVwWjJJZURYcWxNMDlvcmc2R05aUHo4RlJqTUZKNlZaTGJjVWJ0S3hZeWpaa2RVamVWYzcybkFMaF92TnBZ?oc=5": {
+    "title_cn": "联合国反恐办举办人工智能与防止及打击暴力极端主义圆桌会议",
+    "summary_cn": "联合国反恐办公室（UNOCT）围绕人工智能在防范和打击暴力极端主义（PCVE）中的应用与风险召开圆桌会议。该议题体现了全球AI治理向非传统安全领域的深化拓展。在中美AI竞争背景下，多边平台关于前沿AI安全规范与安全治理的话语权塑造，将间接影响国际AI监管与技术应用的规则制定。",
+    "importance_score": 4,
+    "score_reason": "涉及联合国多边框架下的AI治理与安全应用，属于与中美竞争间接相关的全球AI监管议题",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ja2NZdXVrTzhpcFlNYi0xVEFvZkdoWWEzcVFkSGFrUWkxQkw5LVZHTGpKYXVzRWhzZGYwenVCS3BpRVZJenlpYThzNmlIMC1Fcnh6ZEpQNTUyX0JPczFlcTN3Ri10TjdtNXc?oc=5": {
+    "title_cn": "微软 CFO 艾米·胡德谈如何提升 AI 资本支出的商业回报",
+    "summary_cn": "微软首席财务官艾米·胡德在高盛访谈中探讨了如何优化 AI 资本开支（CapEx）并加速算力投入的商业化落地。在美国科技巨头掀起算力基建军备竞赛的背景下，微软能否证明 AI 投入的投资回报率（ROI），将直接决定美方头部企业持续维持对华算力规模领先优势的财务可持续性。",
+    "importance_score": 3,
+    "score_reason": "该内容聚焦于微软公司内部的 AI 支出效率与商业化回报，属于企业管理与财务层面，与中美直接战略竞争关系较远。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMTRja01vXy1sQVUtUWxGczB6RS1wdTZLeWJ4N3JoX3ZyNUR1Zy1vY0hVRWNGQkYtTkYwMk1fWDV4SGcyZHZ6YkV2T3JvSW13MUZEUWNvSjVOS1NCUjRBcUZjWGQ4WTRaLUQ0dlpPX2RSQlVuX0pONXljZFJMcUJyQ2cybExxaEV2eG9yUFRYVEVXeDNqWG5aTGpwNURsN2lwQjFCUw?oc=5": {
+    "title_cn": "变压器短缺威胁电气时代",
+    "summary_cn": "本文揭示了电力变压器等核心电网设备的严重短缺对电网升级与电气化进程的威胁。在中美AI竞争背景下，前沿AI模型训练所需数据中心的爆发式电力需求，使底层能源硬件成为算力扩张的关键瓶颈。美国在电力变压器供应链上的制造短板，可能直接拖累其AI基础设施建设速度，凸显出能源基础设施在中美算力竞赛中的战略地位。",
+    "importance_score": 6,
+    "score_reason": "文章探讨电力变压器短缺对电网的威胁，间接揭示了制约美国AI数据中心扩张与算力部署的能源基础设施供应链瓶颈。",
+    "china_relevance": "中"
+  },
+  "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/": {
+    "title_cn": "Pokémon Go 开发者推出镜像真实世界的 AI 模型",
+    "summary_cn": "Niantic 衍生公司 Niantic Spatial 发布名为 Vega 的空间 AI 模型，能利用照片和传感器数据快速构建高精度 3D 物理世界地图，显著提升机器的物理导航能力。该技术展现了美国企业依托消费级数据生态在具身智能与三维重建领域的突破。随着中美在智能驾驶、无人机及机器人领域的竞争加剧，物理世界三维建模与空间感知能力正成为具身智能产业竞争的核心底层支撑。",
+    "importance_score": 3,
+    "score_reason": "本文聚焦于具体企业的空间 AI 技术发布与应用创新，与中美宏观政策、芯片禁令或国家安全博弈的直接关联度较低。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVm9XekZ4enFaZkNYMnRHSGtWYW81cHZpaXo5MVhfYXFXZkt4c09aRGR6UW9sb1RKQm5JOUwzamFmdXY2SHlESGFfUVd4dFAtalpHeWRuM2xWalU4UXh1TzdNa3V5VTBCN24wTVRWU3dlbjV2blhTOUszMTl2NjhOUm5CVzZQMTIyUU1VeW1XaU85QQ?oc=5": {
+    "title_cn": "基准测试是 AI 的核心，但你可能会因此被起诉",
+    "summary_cn": "文章探讨了前沿 AI 模型在进行基准测试与性能评估时面临的版权侵权及商业机密诉讼等法律风险。随着基准测试成为衡量模型能力与安全合规的关键工具，法律壁垒可能抑制第三方独立的安全评估与模型能力对比。这一动态影响着中美前沿 LLM 评估体系的构建以及全球 AI 透明度治理的走向。",
+    "importance_score": 5,
+    "score_reason": "文章关注前沿 AI 基准测试中的法律风险与版权争议，属于 AI 治理与安全评估范畴的间接相关议题。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNWFSeHc4Yk1oSm9Yb3FncTIwVkpMQ3pNWHNMX1h5dXY2anhnMmJyc0JjckdIVFpFQ2duMXVYZ25rb2FnXzdKMGdSZWIyTlROczlHTnhBbU5Nb1V4R2NyeGlVRXJYMzFqNWtacncwX3hwempGTVNoYllBSlpDSUtSLXhpUG52QXZ4cmpadTd0ZlJGekEtaHc4OUYyekR4Z0FockdNWDN5N3VJR1U4NDZyaFlBaDVIa05xQ1BUWTVWUmpKOVdTLWQ4Tm84X2NuSXQycUVv?oc=5": {
+    "title_cn": "ITIF称欧盟将AWS和Azure指定为核心平台服务将威胁欧洲AI发展",
+    "summary_cn": "美国智库ITIF警告称，欧盟若通过严格法规限制AWS和Azure等美国云服务巨头，将推高算力成本并阻碍欧洲本土AI创新。该事件突显了美欧在数字监管与算力基础设施上的深层矛盾，这种内部摩擦可能削弱西方阵营在AI算力生态上的整体竞争力，间接影响中美全球AI博弈。",
+    "importance_score": 6,
+    "score_reason": "涉及美欧数字监管政策与算力基础设施博弈，属于间接影响全球AI竞争格局的相关议题",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjNmMFVLMzQtTEw1V0Q4dzVsOTdpYl9oc3EyN1U0QjA0ejdaRmlKQWg2ZDNSSXJtSEVpVjZMNWFhZnJ2QkdGQWhsd0pOVmRvMFFmNVBodTVmSXFFQkN2WDJqSXA0dC1YQnRhVVhUZ1IybTdDaTd0MDZkVGNha0pnMVNydnAyQU9fZndRWFJ4d3NKSk9HTzZBdFN2TXhPTml0NVE1NGY0MDlTUVlNdS0ya3FqeTZLSHc?oc=5": {
+    "title_cn": "CNAS洞察 | 保护关键基础设施免受人工智能与量子网络威胁",
+    "summary_cn": "本文出自美国核心国家安全智库新美国安全中心（CNAS），重点探讨了人工智能与量子计算对关键基础设施构成的重叠网络威胁。文章反映了美国政策圈将AI自动化攻击与量子破译能力视为重塑网络战局面的两大核心变量，战略意图在于防范中国等地缘政治对手利用前沿技术发起不对称打击。这一动态预示着中美前沿科技博弈正加速向网络国防与关键基础设施攻防安全领域延伸。",
+    "importance_score": 8,
+    "score_reason": "报告出自顶级美国国安智库，聚焦AI与量子技术对国家关键基础设施的安全威胁，直接反映美方在科技竞争与网络防御上的政策动向。",
+    "china_relevance": "高"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY2l6TllWbmV1VlgwTER0VmU3S3NZcGdfbXlSTnpNLTQwTU85NDhWMWh0R010Q1VXX1JzMm5xTFVVNVluVTY2cUZIbUlSSjU2NmVnOXViRDU1MFZSUjd2OHZ1T204VldOZGR4d0JWVEFGcTJpZDNYSTUzLWNOR2JGWWhDaDlwUQ?oc=5": {
+    "title_cn": "“我们人民”必须制定 AI 规则",
+    "summary_cn": "本文主张 AI 的监管规则应由公众与民主程序决定，而非仅由少数科技巨头掌控。从中美竞争视角看，美国推动公众参与和民主化 AI 治理，旨在确立以西方价值观为核心的规则体系，以此抗衡中国由国家主导的 AI 治理模式。这种关于规则制定权与治理范式的讨论，直接影响到未来全球 AI 标准与制度话语权的争夺。",
+    "importance_score": 6,
+    "score_reason": "文章涉及美国 AI 政策与治理范式讨论，属于影响中美科技伦理与标准竞争的间接相关议题。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUhVODZuQ29DTklGWDBQRzdtSWVaNnZDLU9vRmxkTzhUZDZfRzkxSF9XRWxNWTc1clBNNjczNFRWbHBhY2Z1T29DWVRrdjBLdS05U19xcHVEUWtTUkpDWnFNTjRZaTZ6UXQtMkIyYWJNVVZncklzNDlWNUwzdUtLUVowMC11OFl0dHQ0a3pIRTRTWGZxWW5iOUVPbFd0eEwwVjhhX1NyNGxBc051R2FF?oc=5": {
+    "title_cn": "通过投资技能避免落入 AI 的“知识债务”陷阱",
+    "summary_cn": "本文警示过度依赖 AI 自动化可能导致人类核心技能退化及“知识债务”累积，强调必须同步加大对人才底层能力与创新技能的投资。在中美 AI 竞争加剧的背景下，两国在竞逐生成式 AI 生产力红利的同时，谁能更有效地防范人才“空心化”并维持基础人才梯队优势，将决定其在长期前沿科技博弈中的内生创新韧性。",
+    "importance_score": 3,
+    "score_reason": "文章聚焦于通用 AI 劳动力转型与技能培育等微观与宏观管理议题，与中美芯片战争、出口管制等核心博弈关联度较低。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmhsNHlualdnTUREbXV5bFhoMEt4UmtMcGFHeWd0alRPczB3QUF2TFI0NjZXeDZNZ2ZwN2h1Z0Y4SE5YNmU4SnFiTm04aHhneUJTRk1WTmlMQWlXRkQ4VGtCS0lSLXBPeWN2dG9CYVFpdm1CNHlseWllUHhOZVM3My1VVVZ3Q3prZU4tbVd4MGpkMnF3Tm1fbWlMZ2I?oc=5": {
+    "title_cn": "AI模型困惑度下降的风险及管控考量",
+    "summary_cn": "文章探讨了前沿AI大模型在困惑度（Perplexity）降低、预测确定性与能力持续提高的过程中所带来的潜在风险与治理对策。从中美AI竞争角度来看，困惑度的持续下降代表着大模型在文本生成与逻辑推理上的重大技术突破，但同时也放大了自动化伪造信息、网络攻击等前沿安全风险。这表明随着中美科技巨头竞相提升大模型效能，如何针对高确定性AI技术构建安全监管框架已成为全球AI治理博弈中的重要议题。",
+    "importance_score": 5,
+    "score_reason": "文章探讨了大模型技术指标演进带来的前沿AI安全与监管风险，属于与中美竞争间接相关的AI治理与前沿安全议题。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTWp1d1RIeUdTdmZqOGRMbmtJZmpVV3VDRzhReFNHV0dfU3dZa2Z1cl9zNlFJcUJzNHNFbnRieWJXNU9kd2MtdjVpbmVUaGRaaXVXVTc1czZCa3U0SXF1WWpUWUtpYVkxdUE5ZXVQYktWLTExQVVIclcxazByaHBOMGwwdEhNUnlzRXBTMzVxMmpVOUp2?oc=5": {
+    "title_cn": "AI如何通过蓝色债券让海洋融资可行",
+    "summary_cn": "本文探讨了人工智能在海洋经济与绿色金融领域的创新应用，重点阐述AI如何提升数据分析与风险评估能力，从而推动蓝色债券的发行。该话题集中于气候治理与可持续金融等全球通用议题，不涉及半导体管制、大模型竞争或国家安全博弈，反映出AI向垂直生态应用延伸的趋势。",
+    "importance_score": 2,
+    "score_reason": "本文讨论AI在海洋金融这一具体垂直领域的应用，属于一般性技术落地，与中美AI核心科技博弈和战略竞争关系较远。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1BQUmtraktxQTFoNXliUktXWGQ4NlZ6bU9UVjhwVGd0WG43RnU1WXFQYUM1Qi1FSzZmZF9IQ0NoRlBUa1hLa2JTbVJjMUtPR0RYUmhRQWRuQ2NpWlZSMUhyMUpEOXNLU2ZGSVBIMnRZNlFMNXlaY245Y0kyOEFCaDI5MUw3QzhkaWxYNEU1QzZuNm1wcnN4SnE5OER5dDQ?oc=5": {
+    "title_cn": "登录 | 联合国独立国际AI科学小组",
+    "summary_cn": "该页面关注联合国设立的“独立国际AI科学小组”，旨在建立类似于IPCC的全球前沿AI能力与风险评估机制。这一多边平台的重塑意味着全球AI治理话语权的重新分配，将成为中美两国在AI安全标准、风险评估及规则制定上展开软实力博弈的新战场。国际科学共识的达成与否，将直接影响全球AI监管格局以及中美技术扩散政策的演进。",
+    "importance_score": 5,
+    "score_reason": "涉及联合国主导的国际AI治理与科学共识机制建设，属于影响中美AI规则与标准博弈的间接相关议题。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2UW9aRl9KUUM0eE53dnVtODNyTEdEaFdmdDZqQ1MxQ05IdzFhdVc0RVNKRWpDLW80SE5HMk44OURNSjUzNXVJZlFiS211NW9TYTBkakR3WnMwZWRGX3N3Z1ZCLXJOMHlXRVlZMDNR?oc=5": {
+    "title_cn": "美国第119届国会 S.4214 法案：人工智能数据中心暂缓法案",
+    "summary_cn": "该法案提议暂停或限制新型 AI 数据中心建设，反映出美国国内对算力急速扩张所带来的能源消耗与基础设施负担的政治关切。在中美 AI 算力竞赛白热化的背景下，此类对数据中心建设的监管限制可能延缓美企超大规模 AI 模型训练设施的部署速度。若该法案获得推进，或将对美方维持算力绝对领先地位的战略能力构成潜在阻碍。",
+    "importance_score": 7,
+    "score_reason": "该法案涉及美国本土 AI 算力基础设施的立法规制，可能间接影响美国在全局 AI 竞赛中的算力扩张节奏。",
+    "china_relevance": "中"
+  },
+  "https://cms.hoover.org/research/victor-davis-hanson-3-trillion-company-vs-41-trillion-congress": {
+    "title_cn": "维克多·戴维斯·汉森：3万亿美元的企业 vs 41万亿美元的国会",
+    "summary_cn": "胡佛研究所学者维克多·戴维斯·汉森指出，美国国会在背负近41万亿美元巨额国债的同时，却在严厉质询巩固美国AI全球领导地位的3万亿美元科技巨头领袖。该文揭示了美国内部政治监管与科技创新之间的张力，反映出在中美AI竞争加剧的背景下，美国国内政治内耗可能对其保持技术领先优势构成潜在制约。",
+    "importance_score": 7,
+    "score_reason": "文章探讨了美国国内政治与监管环境对维持美国AI全球领先地位的私营巨头的负面冲击，涉及美国AI国家竞争力与政策环境评估。",
+    "china_relevance": "中"
+  }
+}
