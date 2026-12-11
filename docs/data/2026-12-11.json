@@ -1,0 +1,107 @@
+{
+  "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/": {
+    "title_cn": "AI 正在渗入试管婴儿技术，但我们尚不确定它是否真的有效",
+    "summary_cn": "本文探讨了人工智能与自动化技术在体外受精（IVF）等生殖医疗领域的应用渗透及有效性争议。从科技竞争视角来看，医疗AI作为高附加值的垂直应用，是中美两国科技企业与科研机构竞相布局的重要赛道。然而，该领域目前缺乏充分的临床循证依据，凸显出前沿AI在垂直场景中从技术落地到实现明确临床收益仍面临严峻的技术评估与监管挑战。",
+    "importance_score": 2,
+    "score_reason": "该内容主要关注AI在辅助生殖医疗领域的应用有效性，属于民用医疗细分场景，与中美国家级AI战略、半导体封锁或芯片竞争关联度极低。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSkV5UEREcmh1bDhISHRkdXMwOTVieENyV3Q5OGN6RnB3bjJLRGFvbEV2NXVlY1hHY1ZaNmMtVUp3R1ozYVUzSDlrWm8zRmhJc2hiN2RWdkhXUEJxdXhDMloxeER1U3pyX2FEaGdvb0JPUkgyOUNIU3pXam9mdXQxZw?oc=5": {
+    "title_cn": "从人工智能迈向人工启蒙",
+    "summary_cn": "花旗银行在此报告中探讨了AI从常规生产力工具向具备更深层次认知与社会影响力的“人工启蒙”阶段演进的趋势。虽然该内容主要侧重于前沿AI的宏观范式转移与经济价值评估，但反映出美国金融资本对AI下一阶段颠覆性能力的战略预判。在中美AI博弈背景下，率先实现这种高端AI演进并完成产业赋能的一方，将赢得未来全球生产力跃升与科技治理的主导权。",
+    "importance_score": 3,
+    "score_reason": "该报告为金融机构关于AI未来演进趋势的宏观概念思考，未直接涉及中美科技博弈、芯片制裁或国家安全战略。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNWJoelljMHA0dHhIcmVKMy1pRUxnWGdBNGpoOFI0bkNWNDdsSU1HdEx3dVdjSXNzR2tlaWpXZUlwVnZ3SzZRaUlWN2RnZDZRT2o1a1B1Sk4zbVVKTEVrUlhJTzBqU3g4SVNoSWszb2M1RW1fY0pydVA4QzVxVTFwendrX2hwdw?oc=5": {
+    "title_cn": "代理型 AI 对人权与公民社会的影响",
+    "summary_cn": "战略与国际研究中心（CSIS）该研究探讨了具备自主决策与行动能力的代理型 AI（Agentic AI）对全球人权及民权机构带来的双刃剑效应。在美中大国博弈背景下，此类针对前沿 AI 技术的规范性与伦理研究，往往构成了美国推动基于价值观的国际 AI 治理标准、抵御数字威权主义模式的重要政策储备。",
+    "importance_score": 5,
+    "score_reason": "探讨代理型 AI 的人权与社会影响，属于前沿 AI 治理范畴，间接涉及美中全球 AI 治理话语权与软实力的博弈。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ1RTOW50R2xGVVhRbmt0d2pVcXMwSEo5eWNWbjJmZkMxQTd5elEzQk5GYnpnTWUxdUdFMkJYZVNvY0ZiUDlGTGx5ekh4SVpiS1l5Y2lfNkw3MzdQcTAxSGxVTzU2dkoyME9zcF8wV3ZtN21jU3ROcVVoclpYU1JNcHB6ajIzMU4tZlFnT0hJVXVZdDhIWlNDRm01VUo3dGhBNTBORUVTRQ?oc=5": {
+    "title_cn": "从数据到决策：认识世界银行的国际债务统计 AI 助手 Debt Mate",
+    "summary_cn": "世界银行推出了针对国际债务统计数据的专用 AI 助手 Debt Mate，旨在通过智能化工具提升全球债务数据的分析效能与决策透明度。虽然该产品聚焦于多边金融机构的具体业务场景，但反映了西方主导的国际金融体系正加速将 AI 技术嵌入全球经济治理。这表明美欧正通过智能化数据工具巩固其全球金融治理话语权，间接对涉及中国的国际债务协商与数据标准产生微弱传导效应。",
+    "importance_score": 3,
+    "score_reason": "本文介绍国际金融机构的具体 AI 业务应用，属于垂直领域智能化工具落地，与中美前沿 AI 竞争及禁令等核心议题关联度较低。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdlE4NmFvZzJwNWhCN3Zqc2tFX1kwaVI5a3JsVWdvYUxoR0phU0pqR0ZiUVo2b2EzM0VUa2Eta1ZldVVYZnF0YUFsdjNKQUVDekYwRVY2RWd4N2xKV1Ywa0NINHh4QTZLZUo0aERrQS04M0FxM0xVdWhnYTBQUWtKZm13?oc=5": {
+    "title_cn": "人工智能非正式全体会议",
+    "summary_cn": "联合国召集人工智能非正式全体会议，旨在推进全球AI治理框架与多边规则体系的建立。在全球AI竞赛日趋激烈的背景下，联合国等多边平台正成为中美就国际标准制定权、治理话语权及全球南方国家归属展开博弈的关键阵地。中国积极推动其《全球人工智能治理倡议》，而美国则试图联合盟友确立主导地位，双方在规则塑造上的分歧将在多边场合持续显现。",
+    "importance_score": 4,
+    "score_reason": "议题涉及联合国框架下的全球AI治理与多边规则探讨，间接关联中美在国际标准制定上的话语权博弈。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaXotWmlDRjRjWDdQWWdyYWYxX2Z1S2F1SnZIaThjMVJtOFlkTlNHQi1EV05UdWdDaHB0emJDVTQ5LVFSSTNIZTFxdUg2WFc5eFI0NnUtSl83a2F0OW1EV0N6TUd3Q1VISWc4OFlFY3dfMzE1OU5oTDdiTTlqWmUxTVVVQnJ5UE93OWM2bDN6ZWM?oc=5": {
+    "title_cn": "联合国人工智能非正式全体会议的主持人及发言人名单",
+    "summary_cn": "联合国举办人工智能非正式全体会议，旨在推动全球AI治理框架与多边合作机制的讨论。该会议体现了国际社会建立统一AI规范的最新动向，中美两国作为全球AI研发与应用的两极，在此类多边平台上对国际AI规则制定权与治理话语权的角逐正逐步显现。",
+    "importance_score": 4,
+    "score_reason": "议题属于联合国框架下的全球AI治理与规则讨论，间接反映中美在国际多边标准制定中的话语权博弈。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV3NWUV9LVnYtRUVqaEdxaG1yUTZ0UGQ0eVY3VG5lYzZRTlhrYnJXelNEejktaUVpak9WSUcxS0NraUJLcktZcE1oNFVPVHpJVERiMFNSNTU2bmV3Wmk2RmxsbmYybWFDUGxva1lKdFVpZ0pOVzVJUGxoOGtzQUxrTFFpbFU4eGtmTGw5ZkJ0cDNKd1U?oc=5": {
+    "title_cn": "联合国大会声明：负责任 AI——属于全人类的变革",
+    "summary_cn": "联合国大会本次发言聚焦全球“负责任 AI”治理与弥合数字鸿沟，强调 AI 技术变革不应被少数科技大国所垄断。从中美博弈视角来看，联合国等多边国际平台正日益成为两国争夺全球南方国家支持、博弈国际 AI 治理规则与标准制定权的关键战场。",
+    "importance_score": 5,
+    "score_reason": "议题涉及联合国多边 AI 治理框架与技术公平分配，反映了中美在全球规制与国际话语权上的间接博弈。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb1J0SEhhYzhkS2lidW1rN0xmVDYxTGIxQTNFZ01mV09aMktDY3FNWDBtMy01UlZTTlVZQnRpR0NtWG91RnpSVUs3Z0psRzlLcTlvN0d2RmprOG84d1dYZEdLcDVZT2pHVExhWENRV19LSkptdWx5MFdkelNsRmxMQkc1Rzl1cmpCVnVUMWJMcVBibVpmcnRNek16YnBSWlBUN29ONjNmdkFpLVJIVFFxTjVhME1OSHJVSXpSZEhYbw?oc=5": {
+    "title_cn": "本土、海外、海底还是轨道？建设下一代前沿 AI 数据中心",
+    "summary_cn": "本文探讨了前沿 AI 模型演进过程中算力基础设施的未来形态与地理部署选择，涵盖本土扩建、海外布局以及海底和太空轨道等前沿方案。随着算力和能源瓶颈日益凸显，数据中心已从纯粹的技术设施转化为中美科技博弈中的地缘政治与国家安全要塞。该研究反映了美国智库积极寻求突破能源与场地限制，以确保美方在前沿算力规模和基础设施霸权上的长期主导地位。",
+    "importance_score": 8,
+    "score_reason": "文章深入探讨下一代前沿 AI 算力与能源基础设施部署战略，直接关系到全球 AI 算力格局与美国国家安全战略。",
+    "china_relevance": "中"
+  },
+  "https://www.atlanticcouncil.org/in-depth-research-reports/report/outlooks-on-trade-and-ai-at-the-miami-g20-summit/": {
+    "title_cn": "迈阿密 G20 领导人峰会上关于贸易与 AI 的展望",
+    "summary_cn": "大西洋理事会集结系列文章，探讨迈阿密 G20 峰会背景下全球贸易规制与前沿 AI 技术的交汇点。在当前高科技出口管制与供应链重组的背景下，G20 框架下的 AI 贸易政策讨论折射出多边秩序调整对技术扩散的影响。这直接关系到中美两国在全球 AI 标准制定、跨境数据流动规则以及高科技贸易壁垒方面的规则主导权争夺。",
+    "importance_score": 5,
+    "score_reason": "该内容探讨 G20 框架下的 AI 治理与国际贸易规则，间接涉及中美在国际技术标准和数字贸易壁垒上的角力。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcG9xR3NPdmFuUEY2UHpBTG16Nl9ZSHVFU3BRMEw2RHQyekluX3ktMHQzb016czlmZmpyUzJfeDdZTEZBYlAtVTBIQnlzNkFWWVFWZ0VMSlVaUkp4ZjVkQmRXdElPOUhBOWRDX3JhMEE3U2czOW8tYld0SEVlbDJ3clZYSjFuVkZBYkhjXy1pcE12TXpJNHBzaEp3?oc=5": {
+    "title_cn": "2027年新兴市场展望：AI、中国与风险",
+    "summary_cn": "摩根大通该报告探讨了截至2027年新兴市场的发展前景，重点分析了AI技术应用、中国经济转型及其面临的地缘政治风险。报告揭示了在新兴市场数字化与供应链重构过程中，中美AI技术生态与产业链延伸对全球宏观经济产生的溢出效应。这表明新兴市场正日益成为中美AI技术标准渗透与科技影响力博弈的新战场。",
+    "importance_score": 6,
+    "score_reason": "文章从宏观经济与金融视角探讨AI扩散及中国地缘风险，反映了中美AI竞争对新兴市场及全球科技供应链的间接影响。",
+    "china_relevance": "高"
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRElONnpmaVhJMTktU3pOOHQ4SS00LVRGRkszX3lNWHdRNnptZk8zOUxMdzhyU0NZTGY2eGtsWnNETlI4YUlvR0pCdVVpbF9uN1NwQzEwa3FoekVzRjlyMVJsakU1dElnUHJiZkZEeEZjSHFBM2g2WEpEYXgzUmcyR0U5Y3hKcE5JUUZBMlcxekIzRTB5MWFV?oc=5": {
+    "title_cn": "2027年AI展望：应用普及、生产力与投资",
+    "summary_cn": "摩根大通对2027年前AI技术的普及速度、生产力提升及资本投资进行了系统展望，评估了企业端AI落地的商业回报与算力基础设施的投入节奏。作为华尔街头部机构的宏观研判，该报告反映了美国资本市场对AI技术变革周期的核心预期，为观察中美AI资本开支与产业落地效率差异提供了参考视角。",
+    "importance_score": 3,
+    "score_reason": "该内容侧重于AI在商业投资、组织应用与生产力层面的宏观经济展望，属于与中美直接科技博弈关系较远的企业与金融议题。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRF9VV0FnTmJENDJ4cUhCcmtjaFZwcFZud1Nvdl9xTnEyYU1veUpyejhYeTBJUXEtY2p6NUh4ckNBcUpKZ2tSN2w4U1ZrQ0p2M3QwZE5Ick5VbW5tdVBlb2hRXzJNdHlmMVJ4N3RlX0owVG1EY3E1MzFIWVRaVGxzVGM0Ni1oaUtUT01fcmpvT1hGQVNpTXNfU0xXUGdmUHNq?oc=5": {
+    "title_cn": "出口管制已赋予美国政府关闭AI系统的权力",
+    "summary_cn": "本文探讨了美国政府如何利用现有的出口管制法律框架（如《出口管理条例》），获取对前沿AI模型及算力设施的行政干预与强制关停权力。这一机制揭示了美方正将出口管制从静态的硬件禁运扩展为对前沿AI的全生命周期动态监控。在中美AI竞争深化背景下，该权力为美国政府以国家安全为由打压中资AI供应链、阻断前沿技术扩散提供了强有力的行政抓手。",
+    "importance_score": 8,
+    "score_reason": "文章深入分析了美国出口管制体系对前沿AI的法律控制力，直接关乎美国对华AI技术封锁与国家安全立法的底层逻辑。",
+    "china_relevance": "高"
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3OUlsTlY4U2hDSEQteUlmOHp2RWh6R1MzMDFNUnU0YjJEaGlnZWNnVFJuQnpoM0JGeWtDVThLamdBR3pDa2h6YkNmRFlvaW5BZEZ5VHJaRQ?oc=5": {
+    "title_cn": "人工智能（AI）与AI监管的当前焦点议题",
+    "summary_cn": "本报告由美国国会发布，系统梳理了当前美国在AI技术演进与立法监管中所面临的核心政策议题。美国国会对AI监管框架的拟定不仅关乎其国内创新与风险防范的平衡，更将直接塑造美国通过立法手段、出口管制和国际标准制定来维持全球AI竞争优势的战略走向。",
+    "importance_score": 8,
+    "score_reason": "该内容涉及美国国会对AI政策与立法的顶层规划，直接影响中美科技竞争的政策环境与国家安全战略部署。",
+    "china_relevance": "高"
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc3pCY0l0dlRxVmlsSWZQX3JyU2JHTnlXdUdWS3dKOFVwM3Z3a0lIdnhPelBLTnBzNE9hdkRzS0dHX2trcXNtem5lZjRySm5VTkhKYnFwS1h1U0pOdk9PeWNldl9XdnI1bG4zVnNmalQwYWN6Ri1Sdm5hd2JLSzVpVnFueHJlN1RRR3E1U2RKak5iblB1dTd3dmVOSWZYTXQ3c1VLUmJhSm1taC04MXc?oc=5": {
+    "title_cn": "外国对手正针对 AI 与科技公司：是时候加强防御了",
+    "summary_cn": "战略与国际研究中心（CSIS）文章指出，外国对手正加大对美国 AI 及前沿科技企业的网络渗透与技术盗窃，企图抹平核心技术差距。文章呼吁美政府与私营部门联合构建更严密的反情报防御体系，防范算法模型与商业机密外泄。这表明中美 AI 竞争已全面延伸至网络安全与反间谍战层面，保护前沿 AI 资产安全成为美方维持技术领先的重要国家安全议程。",
+    "importance_score": 8,
+    "score_reason": "该文直接讨论了外国对手（以中国为核心）对美国 AI 技术的安全威胁及美方的反制防御策略，涉及国家安全与全球 AI 领先地位的保卫。",
+    "china_relevance": "高"
+  },
+  "https://www.chathamhouse.org/2026/12/ai-helping-discover-new-medicines-patent-system-fit-purpose": {
+    "title_cn": "AI正在助力新药研发，专利制度是否依然适用？",
+    "summary_cn": "本文探讨了人工智能驱动的新药研发对传统以“人类发明人”为核心的专利体系带来的冲击与改革需求。在美中两国均将“AI+生物医药”（AI for Science）提升至科技竞争战略高地的背景下，围绕AI发明专利权的界定将直接影响两国企业的知识产权壁垒与全球商业化话语权。适应AI时代的新型知识产权规则正在成为大国前沿科技治理的关键竞争要素。",
+    "importance_score": 4,
+    "score_reason": "文章聚焦于AI在生物医药领域的专利法律制度改革，属于AI治理与知识产权维度的间接相关议题，未直接涉及美中科技禁令或战略对抗。",
+    "china_relevance": "中"
+  }
+}
