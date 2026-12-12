@@ -1,0 +1,44 @@
+{
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTmp6M1BXMVNieThfSzl6aG9VUHJpUmVEVjBobUF5cXhRelZZN21UdkdDV29ORTZqV19IQ3dYRi1yQnpDQmdYVGtIMjl4VlZyM182RUVVVFJ2RmdpaThZdl9OYWJBdy15SG5PaVV6UGNkVERSTUFLSGRGY0ZsLVZ0LXBOME9UeEk?oc=5": {
+    "title_cn": "议程草案：负责任的AI：属于所有人的变革——联合国大会非正式全体会议（2026年12月15日）",
+    "summary_cn": "该内容为联合国大会关于全球“负责任的AI”治理框架的非正式全体会议议程草案。联合国等多边平台正成为国际社会构建AI伦理与规则的关键阵地，也是中美两国争夺全球AI标准制定权与技术话语权的重要外交互动场所。随着全球AI治理加速推进，中美在多边框架下关于规则主导权与技术扩散边界的博弈将更加显现。",
+    "importance_score": 4,
+    "score_reason": "该内容涉及联合国多边框架下的全球AI治理议题，属于中美竞争格局中的间接相关内容。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CTmV5RUluZ1FaTXZXRkdhSk1vMzZkQ0poM19CLWNEV1JzNS1KNnVTT2NUS1NzendpX3oza0taSXlkeDJ3N1M3VWtocFBFcnRyT1FkWlM3OFhSSzZYQXVpS1NDcEFDQ08xWS1MYnVpbi10UUdW?oc=5": {
+    "title_cn": "云端依托于水：面向 AI 数据中心爆发式增长的可持续资源管理",
+    "summary_cn": "报告聚焦 AI 数据中心扩张带来的水与能源消耗剧增问题，指出资源匮乏已成为约束算力规模扩充的现实挑战。在中美 AI 竞赛背景下，算力基础设施的物理承载力（如水电供应）正成为影响美方维持 AI 领导地位的关键瓶颈。美方能否有效协调资源管理与算力建设，将直接决定其长期大模型训练与部署的物理扩张上限。",
+    "importance_score": 5,
+    "score_reason": "探讨美国 AI 数据中心扩张面临的水电资源约束，属于间接影响中美算力竞争与基础设施部署的瓶颈议题。",
+    "china_relevance": "中"
+  },
+  "https://www.atlanticcouncil.org/dispatches/ai-safety-must-start-with-getting-safe-adoption-fundamentals-right/": {
+    "title_cn": "AI 安全必须从做好“安全应用”的基本功开始",
+    "summary_cn": "大西洋理事会指出，AI 安全的真正落地不能仅停留在前沿模型对齐等宏大叙事上，更依赖于传统网络安全和软件工程等基础能力的建设。在中美竞争加剧、美国加速将 AI 部署至关键基础设施与国防领域的背景下，底层系统的技术缺陷或中断将构成致命的安全漏洞。因此，提升工程韧性不仅是 AI 治理的前提，也是保持国家技术竞争力的核心底座。",
+    "importance_score": 5,
+    "score_reason": "文章侧重于 AI 治理、网络安全与系统工程等基础设施安全，属于与中美竞争间接相关的 AI 治理范畴。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNzlveGd5dnE0dzFXa25NN0dUcm5UMTRZSTRLWDdzXzAtU0pJU3drVk1IbFB5eGZDT05jTjhfVGRYbHNUeE9qS2R3bkpHaEtIUmI4YW4wTzVRa3B5YVRoZmgwSC1sbW9vbjcwaXhaYkNKNHJOZ1ZIamQ2ZUZneUI1VXNjcGpaZTkxYWh4Y1FjZ3VDRnlCS0dpTmNiLURvbnppNFM5T2JRNDY4VmRwN2RjT0NDNGpRZkNKYkYzM0JRZ2kyZU5QWHRyQ2hxNWt5U3dZWVlTeQ?oc=5": {
+    "title_cn": "AI应用已广泛普及但仍停留在浅层次",
+    "summary_cn": "OECD最新评估指出，尽管生成式AI在各行业的普及速度极快，但多数企业的应用仍局限于基础办公辅助与边缘业务，未深入核心生产流程。这一“广而不深”的落地瓶颈表明，当前全球AI产业正处于从技术扩散向实质生产力转化的关键阵痛期。对于中美AI竞赛而言，决定未来竞争优势的不仅在于大模型技术迭代，更在于谁能率先突破深度产业融合的组织与技术壁垒。",
+    "importance_score": 3,
+    "score_reason": "该文章聚焦于全球宏观经济及企业层面的AI应用普及度与产业落地深度，属于AI应用与组织管理范畴，与中美芯片战争或技术封锁等核心竞争议题关联度较低。",
+    "china_relevance": "低"
+  },
+  "https://spectrum.ieee.org/human-vs-machine-rights": {
+    "title_cn": "人类享有权利，而机器没有",
+    "summary_cn": "本文探讨了Character.AI在面对青少年自杀诉讼时，试图利用美国宪法第一修正案为其生成式AI言论辩护的法律争议。这标志着美国司法体系开始实质性厘清前沿AI模型的法律责任边界与产品缺陷认定。随着美国逐步通过司法判例确立AI企业的合规与赔偿责任，这将深刻影响全球生成式AI的伦理治理红线以及中国AI企业出海时的法律合规风险。",
+    "importance_score": 5,
+    "score_reason": "本文聚焦美国AI生成内容的法律责任与言论自由边界争议，属于AI治理与监管范畴的间接相关议题。",
+    "china_relevance": "低"
+  },
+  "https://cms.hoover.org/research/year-ai-10-stories-stanford-gsb": {
+    "title_cn": "AI 这一年：来自斯坦福商学院的 10 个故事",
+    "summary_cn": "本文探讨了 AI 对民主政治的深远影响以及“政治超智能”的潜在概念，强调开发旨在巩固而非削弱民主制度的科技。美方智库与学术界正加速将前沿 AI 技术与西方意识形态及社会治理深度绑定，意在确立 AI 伦理与治理的标准规范。在中美 AI 竞争日益复杂的格局下，这种关于政治安全与认知塑造的研究，反映了双方在软实力、价值观输出及全球 AI 规则制定权上的深层博弈。",
+    "importance_score": 4,
+    "score_reason": "该内容侧重于 AI 对民主政治的影响与伦理治理，属于学术界对 AI 社会风险的研判，与中美科技战、芯片管制等硬核竞争议题间接相关。",
+    "china_relevance": "低"
+  }
+}
