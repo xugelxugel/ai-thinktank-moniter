@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI海外动态监测简报（智能增强版） - 2026年12月14日</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+            background: #f5f5f5; color: #333; line-height: 1.7;
+            max-width: 920px; margin: 0 auto; padding: 20px;
+        }
+        .header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: #fff; padding: 30px; border-radius: 12px;
+            margin-bottom: 24px; text-align: center;
+        }
+        .header h1 { font-size: 24px; margin-bottom: 8px; }
+        .header .subtitle { font-size: 14px; color: #aab; }
+        .header .ai-tag {
+            display: inline-block; margin-top: 8px;
+            background: rgba(37,99,235,.3); border: 1px solid rgba(37,99,235,.5);
+            padding: 3px 12px; border-radius: 4px; font-size: 12px; color: #93c5fd;
+        }
+        .stats-bar {
+            display: flex; gap: 12px; margin-bottom: 24px; flex-wrap: wrap;
+        }
+        .stat-box {
+            flex: 1; min-width: 100px; background: #fff; border-radius: 8px;
+            padding: 14px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,.08);
+        }
+        .stat-box .num { font-size: 24px; font-weight: 700; color: #2563eb; }
+        .stat-box .num.critical { color: #dc2626; }
+        .stat-box .num.high { color: #ea580c; }
+        .stat-box .label { font-size: 12px; color: #888; margin-top: 4px; }
+        .section-title {
+            font-size: 16px; margin: 24px 0 12px; padding-bottom: 8px;
+            border-bottom: 2px solid #e0e0e0; color: #1a1a2e;
+            display: flex; align-items: center; gap: 8px;
+        }
+        .card {
+            background: #fff; border-radius: 10px; margin-bottom: 14px;
+            box-shadow: 0 1px 3px rgba(0,0,0,.06); transition: box-shadow .2s;
+            display: flex; overflow: hidden;
+        }
+        .card:hover { box-shadow: 0 2px 12px rgba(0,0,0,.12); }
+        .card.score-critical { border-left: 4px solid #dc2626; }
+        .card.score-high { border-left: 4px solid #ea580c; }
+        .card.score-medium { border-left: 4px solid #ca8a04; }
+        .card.score-low { border-left: 4px solid #6b7280; }
+        .card-rank {
+            display: flex; align-items: center; justify-content: center;
+            min-width: 50px; font-size: 20px; font-weight: 700;
+            color: #cbd5e1; background: #f8fafc;
+        }
+        .card.score-critical .card-rank { color: #dc2626; background: #fef2f2; }
+        .card.score-high .card-rank { color: #ea580c; background: #fff7ed; }
+        .card.score-medium .card-rank { color: #ca8a04; background: #fefce8; }
+        .card-body { padding: 16px 20px; flex: 1; }
+        .card-header {
+            display: flex; justify-content: space-between;
+            align-items: center; margin-bottom: 6px;
+        }
+        .card-source { font-size: 13px; font-weight: 600; color: #2563eb; }
+        .card-date { font-size: 12px; color: #999; }
+        .card-title { font-size: 16px; margin-bottom: 2px; color: #1a1a2e; }
+        .card-title-en { font-size: 13px; color: #999; margin-bottom: 8px; font-style: italic; }
+        .card-llm-summary {
+            font-size: 14px; color: #444; margin-bottom: 10px;
+            padding: 8px 12px; background: #f0f7ff; border-radius: 6px;
+            border-left: 3px solid #2563eb;
+        }
+        .card-meta {
+            display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap;
+        }
+        .score-badge {
+            display: inline-block; color: #fff; font-size: 12px;
+            font-weight: 600; padding: 2px 10px; border-radius: 4px;
+        }
+        .rel-badge {
+            display: inline-block; font-size: 12px;
+            padding: 2px 10px; border-radius: 4px; font-weight: 500;
+        }
+        .rel-high { background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; }
+        .rel-mid { background: #fff7ed; color: #ea580c; border: 1px solid #fed7aa; }
+        .rel-low { background: #f3f4f6; color: #6b7280; border: 1px solid #e5e7eb; }
+        .score-reason {
+            font-size: 12px; color: #888; margin-bottom: 8px; font-style: italic;
+        }
+        .card-footer {
+            display: flex; justify-content: space-between;
+            align-items: center; font-size: 12px;
+        }
+        .card-keywords { color: #aaa; }
+        .card-link {
+            color: #2563eb; text-decoration: none; font-weight: 500;
+        }
+        .card-link:hover { text-decoration: underline; }
+        .empty { text-align: center; padding: 40px; color: #999; font-size: 16px; }
+        .footer {
+            text-align: center; margin-top: 30px; padding: 16px;
+            font-size: 12px; color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>AI 海外动态监测简报</h1>
+        <div class="subtitle">2026年12月14日 · 监测范围: 最近 1 天 · 按中美AI竞争重要性排序</div>
+        <div class="ai-tag">⚡ 由大模型智能增强 · 深度摘要 + 重要性评分</div>
+    </div>
+    <div class="stats-bar">
+        <div class="stat-box"><div class="num">8</div><div class="label">AI相关条目</div></div>
+        <div class="stat-box"><div class="num critical">5</div><div class="label">关键+重要(≥7分)</div></div>
+        <div class="stat-box"><div class="num high">2</div><div class="label">一般(4-6分)</div></div>
+        <div class="stat-box"><div class="num">1</div><div class="label">次要(<4分)</div></div>
+    </div>
+    
+        <div class="card score-high">
+            <div class="card-rank">#1</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">ITIF</span>
+                    <span class="card-date">12-14 15:25</span>
+                </div>
+                <h3 class="card-title">本周事实：2026年全球半导体出口首次超过石油和天然气出口</h3>
+                <p class="card-title-en">Fact of the Week: Global Semiconductor Exports Surpassed Oil and Gas Exports for the First Time in 2026</p>
+                <p class="card-llm-summary">2026年，全球半导体出口额首次超过石油和天然气出口额，这一变化凸显了半导体产业在全球经济中的重要性日益上升。这一趋势对中美AI竞争格局有重要影响，因为半导体是AI技术发展的关键基础，而中国在这一领域的自给自足和创新能力将受到挑战。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-high">对华高度相关</span>
+                </div>
+                <p class="score-reason">评分理由：该内容涉及全球半导体产业的变化，间接影响中美AI竞争格局。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: semiconductor</span>
+                    <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa25NbWFNN1RvVGhyOXpXR1A5QlcxSTVDLTNsb2l4MHl3VXlieFNEV0F1VVRHMHpUOUpFSFlSSGhBM2xhUnB3eVpMaVoyYkpCbzlTeW1PMDYySkt4cTlwd05NSHVBbmV6dUFkU2MzRUxUU3lEc1dXdmhSMGlxLUNHOFYzakJKcTF3ZmRVXzhwRHhnNlBwM0NZU0JzQTA1eHpNbVd0UjZ4Zlg4aVk?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#2</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">AI Now Institute</span>
+                    <span class="card-date">12-14 08:00</span>
+                </div>
+                <h3 class="card-title">同工不同酬：算法工资实验如何扰乱护理行业</h3>
+                <p class="card-title-en">Same Gig, Different Pay: How Algorithmic Wage Experiments Destabilize Nursing</p>
+                <p class="card-llm-summary">研究发现，Clipboard Health这家美国大型零工护理公司，为同一地点、同一时间段的相同工作提供不同的工资，这表明算法在工资分配上的应用可能加剧了护理行业的动荡，对全球护理行业的影响值得关注，间接反映了中美在AI应用领域的竞争态势。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-mid">对华中度相关</span>
+                </div>
+                <p class="score-reason">评分理由：涉及美国AI政策及护理行业应用，对全球AI竞赛格局有一定影响。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: algorithmic</span>
+                    <a href="https://ainowinstitute.org/publications/research/same-gig-different-pay" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#3</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">UN News</span>
+                    <span class="card-date">12-14 05:39</span>
+                </div>
+                <h3 class="card-title">AI应用、基础设施和伙伴关系：国家优先事项与市场现实交汇——塞舌尔案例</h3>
+                <p class="card-title-en">AI Application, Infrastructure and and Partnerships: Where Country Priorities Meet Market Realities - Seychelles Case</p>
+                <p class="card-llm-summary">本文探讨了塞舌尔在AI应用、基础设施建设和伙伴关系方面的国家战略，分析了其如何应对市场现实，并从中美AI竞争的视角来看，塞舌尔的案例可能对其他发展中国家在AI领域的战略布局具有借鉴意义。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-mid">对华中度相关</span>
+                </div>
+                <p class="score-reason">评分理由：文章涉及国家AI战略与市场实践，对全球AI竞赛格局有一定影响，但未直接讨论中美AI竞争的核心议题。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOQlFvVEl4WWtaUm5UZ1huR3RMS2FmZkQ2eGdJMk8yNkFTU2QtQ2xBc1h2TnJnVlhMVGRVNF81bDlCRVlveGRNdDdoenJlN0hieHJGbVRzZWt5QjFQalBUS1ZQOVdWVWVFMVhidG1CWC13cDhMal92UFlUaVlBaGdaNjZlOVlxVkpzU0o1QWV1VjJDNERvb25uVkNsZldwR1VHZV8zVGcwSmxTNU1VOVhqV2xQalpDTmIxb19YYg?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#4</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">UN News</span>
+                    <span class="card-date">12-14 05:37</span>
+                </div>
+                <h3 class="card-title">塞舌尔面临的人工智能挑战案例分析</h3>
+                <p class="card-title-en">1209 1400-1730_Xavier_Mapping Seychelles Challenges to AI Cases</p>
+                <p class="card-llm-summary">本文分析了塞舌尔在人工智能领域面临的挑战，包括技术、政策和人才等方面的问题，这对中美AI竞争格局有一定启示，尤其是在全球AI竞赛中，了解不同国家的挑战有助于我国制定相应的应对策略。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-mid">对华中度相关</span>
+                </div>
+                <p class="score-reason">评分理由：涉及全球AI竞赛格局，但未直接讨论中美AI竞争的核心议题</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxObGZFanNGSnJxa241QkZwWFdBRVJYa2lZbTcxQ1BUcDItWVZqRzVBYnh6RWpRNjVOdXpxc3FaakNSZnRrOGc3MWwzMUtFWEVKYzRJS3FGeGNjQXNEenVfZTJjekZmaW4yVDhzaWpmOC1JTl81c3E2eDFSSW9PRDRuRFczZGw4MGc2M29ZNzIwV3FMWnY4VUIwLXdB?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-high">
+            <div class="card-rank">#5</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">Hoover Institution</span>
+                    <span class="card-date">日期未知</span>
+                </div>
+                <h3 class="card-title">AI年度回顾：斯坦福商学院的10个故事</h3>
+                <p class="card-title-en">The Year In AI: 10 Stories From Stanford GSB</p>
+                <p class="card-llm-summary">胡佛研究所的研究员安德鲁·霍尔在研究中探讨了AI与民主的关系，提出了加强而非侵蚀民主的技术发展途径，并讨论了政治超级智能的潜力。这一研究对于理解AI在民主社会中的作用以及中美在AI领域的竞争态势具有重要意义。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ea580c">重要 7/10</span>
+                    <span class="rel-badge rel-mid">对华中度相关</span>
+                </div>
+                <p class="score-reason">评分理由：涉及美国AI政策与民主关系，对全球AI竞赛格局有间接影响。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://cms.hoover.org/research/year-ai-10-stories-stanford-gsb" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-medium">
+            <div class="card-rank">#6</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">UN News</span>
+                    <span class="card-date">12-14 05:37</span>
+                </div>
+                <h3 class="card-title">1209 0900-1000 Yersultan Tamabekov_人工智能数据准备情况</h3>
+                <p class="card-title-en">1209 0900-1000 Yersultan Tamabekov_Data readiness for AI</p>
+                <p class="card-llm-summary">本文探讨了人工智能数据准备的重要性，并可能涉及联合国在人工智能领域的相关政策和国际合作，对中美AI竞争格局有一定影响，但未直接讨论中美AI竞争的核心议题。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ca8a04">一般 5/10</span>
+                    <span class="rel-badge rel-mid">对华中度相关</span>
+                </div>
+                <p class="score-reason">评分理由：涉及AI治理和全球AI竞赛格局，但未直接讨论中美AI竞争的核心议题。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQUG1naTNHS1p1SGpadWlRRW4tOTNoRUVYWFE0U2ZLTVoyZHZFX2pMUGxTNHZpbGlsdXRqX0h4S3p6V2w3dXBFeHM2TGpqbTlfSVdWLWJvZzdKemhJeTM5bVhIQVV6alBSMER4bEZyWmNpb195b0xWLTJ1YTNyRVVkd0pCdUVHY2ZBam1MX0htZnU?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-medium">
+            <div class="card-rank">#7</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">UN News</span>
+                    <span class="card-date">12-14 05:37</span>
+                </div>
+                <h3 class="card-title">1209 1115-1230 Yersultan 亲身体验选择和应用AI工具</h3>
+                <p class="card-title-en">1209 1115-1230 Yersultan Hands-on selecting and applying AI tools</p>
+                <p class="card-llm-summary">本文来自联合国新闻，介绍了Yersultan在人工智能工具选择和应用方面的亲身体验。虽然内容没有具体提及中美AI竞争，但考虑到联合国作为国际组织，其报道可能对全球AI竞赛格局产生影响，因此与中美AI竞争有一定的间接相关性。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ca8a04">一般 5/10</span>
+                    <span class="rel-badge rel-mid">对华中度相关</span>
+                </div>
+                <p class="score-reason">评分理由：内容涉及AI工具的应用，与中美AI竞争的直接影响较小，但可能对全球AI竞赛格局产生间接影响。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHpMcWtaLUdSZXRpQ2dzUzZBZUNkY28xVXcwOGljTnZHYmsxSVdvSU1LRU9EaGZKdFZaU0xXMnFaSTRFYTF2amliS0o1emt2cHVLendzMFlrMDFwTU5YTWVla0hCRWFkc3lZQUVwREYwVUF4QTJqN1JrZERzdjdMMU9YeGFBa290QXBaX3duU3FwNE0zN2ZyZkRaYnpHa1E?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-low">
+            <div class="card-rank">#8</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">MIT Technology Review</span>
+                    <span class="card-date">12-14 18:00</span>
+                </div>
+                <h3 class="card-title">Doctors are getting paid $500 an hour to create AI clones of themselves</h3>
+                <p class="card-title-en">Doctors are getting paid $500 an hour to create AI clones of themselves</p>
+                <p class="card-llm-summary"></p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#6b7280">次要 3/10</span>
+                    <span class="rel-badge rel-low">对华低相关</span>
+                </div>
+                <p class="score-reason">评分理由：</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+    <div class="footer">
+        由 AI 海外动态监测系统自动生成 · 大模型智能增强 · 2026-12-14 10:12 UTC
+    </div>
+</body>
+</html>
