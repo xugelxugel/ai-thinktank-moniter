@@ -1,100 +1,100 @@
 {
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOURrSnM4QnJsZzlvU0p3c2FWSFpyeUFMYWJFMnlPY1JEelZRWWFEdkdINlJsajlOWEFtREg5YTdCUWZBSXFZMDF2amtRUWhMNU5tX1lvM05pSFRDM2lPYi1feFR4WU5vNmc0eGhmVEwySFhRSFpJLXVNbmIzMUtvN2Fta3pPczNaZ0lhTFl3?oc=5": {
-    "title_cn": "奇点已开始：2026年重大AI转变的证据",
-    "summary_cn": "布鲁盖尔智库发布报告，指出2026年AI领域发生了重大转变，这可能对中美AI竞争格局产生深远影响，特别是在AI技术发展、政策制定和产业布局方面。",
+  "https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai": {
+    "title_cn": "只有 AI 才能治理 AI",
+    "summary_cn": "文章指出传统的静态法律监管无法跟上前沿 AI 的飞速迭代，主张引入自动化、技术导向的 AI 治理系统进行动态审计。在中美科技博弈加剧的背景下，这一范式转型不仅关乎风险控制，更是美国试图在不牺牲创新速度的前提下维持对华 AI 领先地位的关键战略选择。",
+    "importance_score": 8,
+    "score_reason": "文章探讨了美国前沿 AI 治理模式的重塑，直接影响美方在 AI 竞赛中平衡创新速度与国家安全的能力。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNVFxQkxYeS1UQWo5eF9NY0U3X1ptcW5uNDJRVlhjSWFqSUxSalYtMjAybzZ5RE9LRTJuOTZJSmhMc0ZqblcxaVpzbVE1OWx3S3p2QTBGYXduT2NWa0Vac1N2Q2Q2OGFfOXB3ZXhPc3lNVHhmaU9ITmh3Nm9qRHBnTmdMMl8wZ29MRTB3?oc=5": {
+    "title_cn": "活动 | AI对技能与就业的影响：来自巴基斯坦、秘鲁和乌克兰的最新证据",
+    "summary_cn": "世界银行本次活动聚焦AI技术在巴基斯坦、秘鲁和乌克兰等发展中国家对劳动力技能提升和就业市场的实证影响，探讨AI跨国赋能的技术潜力。从中美AI竞争视角来看，该研究反映出全球南方国家对AI应用落地的迫切需求，预示着中美未来在面向新兴市场的数字基础设施与AI软实力输出方面存在潜在的长期影响力竞争。",
+    "importance_score": 2,
+    "score_reason": "该内容侧重AI在发展中国家劳动力市场与技能培训中的社会经济影响，与中美核心技术封锁或前沿AI竞争议题关联度较低。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTzVlYVJES3FEU21UeVdqanVnSHV4QnFJMlpNMENsWUpVbE1LazhaYjluQ1pPSFJqa2RySGR3UUtWcVNPdzNkbW5oZUNsSmt1ZDNiUUxtYXBxWjJqZ1FKR1c4S0FMdnV4dFl0RlU0WDBmYlNUemQ4YnVXZDZWV2V4UGNZMUFfX1ZBTE4wcEdmeWtZbTUwbGtNdVlKRXU?oc=5": {
+    "title_cn": "AI与网络安全：政策制定者必须解决的五个问题",
+    "summary_cn": "斯坦福以人为本AI研究院（HAI）针对AI与网络安全的交叉领域，梳理了政策制定者应对AI赋能网络攻防需厘清的核心议题。在全球网络空间博弈加剧的背景下，此类讨论为美国政府制定前沿AI防御战略与国家安全规则提供了智库支撑。这表明AI网络攻防已不仅是技术演进问题，更演变为中美大国竞争中关乎国家安全防线与关键基础设施保护的核心战线。",
     "importance_score": 7,
-    "score_reason": "该报告直接讨论了AI技术发展的重要节点，对全球AI竞赛格局有重要影响，与中美AI竞争间接相关。",
+    "score_reason": "文章涉及美国AI国家安全政策与网络防护框架探讨，对理解美国前沿AI安全治理及防范国家级网络威胁策略具有重要参考价值。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PU1hrVUVXako5N2hTcFk4UFpsWkttX3ZnVFE5VTVMeV82bGp2Ym5oMURiMVM3OHhOMVJWWGJycWRBUTl0eGRCQWRwUmVPZEQ2ajF3VkhPSQ?oc=5": {
+    "title_cn": "自主智能体 AI 与人权——全球联盟人权论坛",
+    "summary_cn": "联合国新闻关注自主智能体 AI（Agentic AI）对全球人权体系带来的潜在冲击与伦理挑战。随着中美两国在前沿自主 AI 系统的研发与落地应用上展开竞速，联合国等国际组织倡导的人权治理框架正逐步成为全球规则制定与话语权博弈的新阵地。此类国际伦理规范将直接影响中美 AI 企业在海外市场扩张时的合规门槛与软实力竞争。",
+    "importance_score": 4,
+    "score_reason": "文章探讨联合国框架下的 AI 人权治理，属于全球 AI 治理与前沿安全等间接相关议题，对中美规则话语权博弈有一定参考价值。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQkpvZFV2UE9IclNPQ2ZYYTlNRDFKNjhuLTh5aDZzOWNzVDViVEIyVlQtQzlMMjloU25nOEhISnFHLVN5eUZsOVZiX202VjVhREVGbjVKVjVRS19CX1lZMGRJU3JPV3hmc3ZENFpsYk5UTlZPN2pCNVBoRmRfRm1Sc2xhNWRLZmU2eENENEdmUG81WGdQMHNpT1Uxbw?oc=5": {
+    "title_cn": "联合国大会非正式全体会议开幕致辞：“负责任的 AI：属于所有人的转型”",
+    "summary_cn": "联合国倡导的“负责任的 AI”多边治理体系旨在缩小全球数字鸿沟，防范技术霸权并推动 AI 技术的普惠应用。在当前中美科技竞争加剧的背景下，此类多边倡议体现了全球南方国家防止技术阵营化与标准分裂的诉求，但其实际落地效果仍受制于中美两大科技巨头在 AI 规则与技术生态上的博弈。",
+    "importance_score": 4,
+    "score_reason": "文章讨论联合国框架下的全球 AI 治理与数字鸿沟议题，属于多边 AI 规则制定的间接相关范畴。",
+    "china_relevance": "中"
+  },
+  "https://www.hudson.org/foreign-policy/trump-hosts-world-leader-talks-trade-ai-ukraine-ken-moriyasu": {
+    "title_cn": "特朗普会见多国领导人，就贸易、AI及乌克兰局势展开会谈",
+    "summary_cn": "哈德逊研究所专家就特朗普与多国领导人围绕贸易、人工智能及乌克兰等议题的会谈进行了解读。这表明人工智能已提升至与传统贸易和地缘冲突并重的高度，成为美国新一届政府外交决策的核心抓手。随着美方将科技与贸易政策深度绑定，国际AI规则制定与对华高科技遏制政策或将迎来新一轮调整。",
+    "importance_score": 6,
+    "score_reason": "该内容涉及美国元首级外交议程中对AI与贸易的统筹部署，体现了AI在国际地缘政治与科技竞争中战略地位的上升。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV3NWUV9LVnYtRUVqaEdxaG1yUTZ0UGQ0eVY3VG5lYzZRTlhrYnJXelNEejktaUVpak9WSUcxS0NraUJLcktZcE1oNFVPVHpJVERiMFNSNTU2bmV3Wmk2RmxsbmYybWFDUGxva1lKdFVpZ0pOVzVJUGxoOGtzQUxrTFFpbFU4eGtmTGw5ZkJ0cDNKd1U?oc=5": {
+    "title_cn": "声明 — 负责任的 AI：属于所有人的变革 | 联合国大会",
+    "summary_cn": "联合国大会就“负责任的 AI”发表声明，强调打破数字壁垒并推进全球包容性 AI 治理。该议题体现了前沿 AI 规则从技术竞争向多边外交博弈延伸的趋势，美中两国正在联合国框架下积极推行各自的治理倡议，以争取全球南方国家支持并塑造国际标准与话语权。",
+    "importance_score": 5,
+    "score_reason": "涉及联合国多边平台上的全球 AI 治理议程，属于中美争夺国际 AI 标准与软实力的间接相关议题。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vT3B6RkNocFl5MXhqWnhfVmVBTHNZUmpOQ3IzVjFzV09uU2lEb2xBVEZ3R3BjVEtmdjB0eGFLOU1qQlYybkhORGFMVFZTVHJ5YXUxUDBmWQ?oc=5": {
+    "title_cn": "联合国秘书长在内罗毕全球互联网论坛警告：AI 发展正超越监管规则",
+    "summary_cn": "联合国秘书长在内罗毕互联网治理论坛上指出，人工智能技术的演进速度已全面超越全球现有的监管体系与规则约束。当前联合国正积极推动建立包容性的全球 AI 治理框架，以防止美中两大科技强国主导全球规则体系并加剧数字鸿沟。该表态反映出全球多边组织试图在美中科技对抗与规则割裂的背景下，为中立国家争夺国际 AI 标准与规则制定的发言权。",
+    "importance_score": 5,
+    "score_reason": "涉及联合国全球 AI 治理体系建构与多边规则制定，属于与中美 AI 竞争间接相关的监管博弈议题。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOURrSnM4QnJsZzlvU0p3c2FWSFpyeUFMYWJFMnlPY1JEelZRWWFEdkdINlJsajlOWEFtREg5YTdCUWZBSXFZMDF2amtRUWhMNU5tX1lvM05pSFRDM2lPYi1feFR4WU5vNmc0eGhmVEwySFhRSFpJLXVNbmIzMUtvN2Fta3pPczNaZ0lhTFl3?oc=5": {
+    "title_cn": "奇点已至：2026年AI重大转变的证据",
+    "summary_cn": "布鲁盖尔智库指出前沿AI技术正以超出预期的速度跨越关键临界点，预测2026年将迎来AI能力与产业应用的大幅跃迁。这一加速趋势压缩了AGI降临的时间窗口，将直接倒逼中美两国在前沿算法迭代、底层算力基建及高端芯片供应上的争夺进一步升级。随着技术奇点临近，全球AI竞争的战略主导权与规则制定权博弈将进入白热化阶段。",
+    "importance_score": 7,
+    "score_reason": "文章探讨了全球前沿AI突破的临界点与时间表，对研判中美AI技术竞速与战略博弈节奏具有重要参考价值。",
     "china_relevance": "中"
   },
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE9USzdIRmxnU0E2eno2RS11dGdQQjdYQWJKaENoSnQ1TTZJT2ZMNHlwb0xpZDZ3M2pFMzNPX2R6MWRnOS1pc3BNS3pDaWpJOFBYVTBPSjlYOHJpaWstbExndDNxWlhLY2FrcEpKN1h2emlQUmxza2dfZEZteXJFaEk?oc=5": {
-    "title_cn": "如何使联邦税收系统免受AI影响",
-    "summary_cn": "布鲁金斯学会的研究探讨了如何通过技术和管理手段来增强联邦税收系统的抗AI攻击能力，这对于中美两国在AI治理和税收政策领域的竞争具有重要意义。",
-    "importance_score": 7,
-    "score_reason": "该研究涉及美国AI治理和税收政策，对全球AI竞赛格局有一定影响，与中美AI竞争间接相关。",
+    "title_cn": "如何打造应对 AI 冲击的美国联邦税收体系",
+    "summary_cn": "本文探讨了 AI 自动化发展对美国联邦税收体制的深远冲击，指出 AI 替代人工可能导致以薪资税为主的税基严重萎缩，强调需调整资本与劳动的税负结构。从中美 AI 竞争视角来看，该研究体现了美国在推动前沿技术的同时，正评估其对国家财税基础与经济韧性的内部影响，这是维持长期国家综合国力和科技投入的基础保障。",
+    "importance_score": 3,
+    "score_reason": "文章聚焦于美国国内税收政策应对 AI 经济影响的调整，属于内政与财税体制探讨，与中美直接战略竞争关系较远。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xTzNUUkx6cjN5MndSY2IzdTlmU05HcWd4QlJ2YzczZGlBUlpVNjNfQ1ZwVDk3ZlByZmxvenY5ODU2bzNCYU92UlloOG43bU9EazZydTBVZw?oc=5": {
+    "title_cn": "联大主席：保持清醒看待AI风险，积极拥抱发展机遇",
+    "summary_cn": "联合国大会主席呼吁国际社会对人工智能的风险与机遇保持清醒认知，强调需通过多边合作制定包容性治理规则并缩小数字鸿沟。当前联合国等多边平台已成为中美两国争夺全球AI治理话语权、技术标准制定权以及吸引全球南方国家合作的重要阵地。",
+    "importance_score": 4,
+    "score_reason": "该内容聚焦联合国框架下的全球AI治理与数字不平等，属于中美在国际多边平台争夺AI规则制定权的间接相关议题。",
     "china_relevance": "中"
   },
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zc3pIWTk4bENhOVhQOHJoTXFDWE4waXF0VWVpeU8tZFRRQl9kdVNCbHl3UGFValo2b3ZqbHlpYzZ3OWtWb085QS1LQ3lmOHFZVFNObUFfaw?oc=5": {
-    "title_cn": "高级对话3：高级人工智能与安全（IGF 2026）",
-    "summary_cn": "该报告探讨了高级人工智能与安全议题，虽然没有具体摘要，但考虑到来源为联合国新闻，内容可能涉及全球AI竞赛格局，对中美AI竞争有一定影响。",
-    "importance_score": 7,
-    "score_reason": "涉及全球AI竞赛格局，与中美AI竞争间接相关",
+    "title_cn": "高级别对话3：前沿AI与安全（IGF 2026）",
+    "summary_cn": "联合国互联网治理论坛（IGF）聚焦前沿AI与安全议题，凸显了多边国际组织在构建全球AI治理体系中的核心平台作用。在中美AI竞争白热化的背景下，全球安全标准与治理规则的制定已成为两国争夺国际话语权与塑造国际秩序的重要阵地。此类多边对话的演变将直接影响未来前沿AI技术的国际监管走向与合规成本。",
+    "importance_score": 5,
+    "score_reason": "议题聚焦多边框架下的前沿AI安全与治理，属于间接涉及中美全球AI规则与话语权博弈的国际论坛活动。",
     "china_relevance": "中"
   },
-  "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots": {
-    "title_cn": "TARSBOT推动具身AI从演示走向工厂生产线",
-    "summary_cn": "本文介绍了TARSBOT如何将具身AI技术从舞台表演转向实际生产线应用，这一转变对于中美AI竞争格局具有重要意义，体现了AI技术从理论研究向实际应用的过渡，对提升我国工业自动化水平具有潜在影响。",
-    "importance_score": 7,
-    "score_reason": "涉及全球AI竞赛格局和工业自动化领域的发展趋势，与中美AI竞争间接相关",
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kZnhjLVdZOVJyY0ozeExaSU9pcmUzMjMwS3g3NUNRVGx2ZkRZVzNITzRQR3NGY1ZUV3owQ0RiZ0FuMngzckxEWHJvZ1ZMVU9CZE9PWldGT3hXQkc5UWFqcA?oc=5": {
+    "title_cn": "联合国与负责任的 AI",
+    "summary_cn": "联合国推进负责任 AI 治理框架，反映了全球人工智能国际规则塑造的最新动向。在中美两国积极争夺全球 AI 标准制定权与话语权的背景下，联合国等多边机构正成为双方博弈的关键阵地。中国倾向于在联合国框架下推广其全球 AI 治理主张，而美国则更强调与盟友构建基于共同价值观的治理规则。",
+    "importance_score": 4,
+    "score_reason": "涉及联合国全球 AI 治理与规则制定，属于中美争夺国际 AI 标准和话语权的间接相关议题。",
     "china_relevance": "中"
   },
-  "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/": {
-    "title_cn": "AI教机器人思考，现在它们需要学会移动",
-    "summary_cn": "当前机器人擅长规划但执行计划不够可靠或迅速，仅靠语义理解、网络数据或观察人类无法解决这一问题，每个任务都需要在机器人自身上进行实践。这反映了中美AI竞争在机器人领域的技术挑战和进步，对华相关性较高，因为中国在机器人技术领域的发展同样面临类似问题，且这一领域的发展对中美两国在制造业、物流等领域的竞争具有重要意义。",
+  "https://cms.hoover.org/research/use-ai-peace": {
+    "title_cn": "利用AI促进和平",
+    "summary_cn": "胡佛研究所的研究员Jacquelyn Schneider指出，AI模型通常倾向于升级而非降级，这在末日时钟仅剩85秒到达午夜、距离79年来的最近点时尤为引人关注。同时，美俄之间的新削减战略武器条约（New START Treaty）已经到期，没有后续协议。这一现象反映了AI在安全领域的潜在风险，以及全球核武器控制面临的挑战，对中美AI竞争格局中的安全战略和全球治理议题具有重要影响。",
     "importance_score": 7,
-    "score_reason": "涉及美国AI政策及全球AI竞赛格局，对中美两国机器人技术发展有直接影响",
-    "china_relevance": "高"
-  },
-  "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaERPOEppYVA3Wk5NeHVDa0tveGJZRHVOMlpPbXBqWmw1WjladnJpd2NvS3U0NlRDNG0zWU5vamxWUno4VFBxUVF5eUZTd3g1TDdxZlNaOTI5TjVGZEd5T0VmeXBHYXpiejlzeC1GTVpaSW5DeXFrdXRVLThySGE5azI4b3c?oc=5": {
-    "title_cn": "2027：AI规模化之年",
-    "summary_cn": "花旗银行预测2027年将是AI规模化的重要年份，这可能意味着AI技术在全球范围内的应用将更加广泛，对中美AI竞争格局产生深远影响，特别是在AI基础设施和人才竞争方面。",
-    "importance_score": 7,
-    "score_reason": "该报告虽未直接讨论中美AI竞争，但预测AI规模化趋势，涉及全球AI竞赛格局，对中美AI竞争有间接影响。",
-    "china_relevance": "中"
-  },
-  "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies": {
-    "title_cn": "对关键量子半导体技术的某些控制措施的实施",
-    "summary_cn": "美国商务部工业安全局（BIS）正在实施全球许可证要求，针对某些对国家安全至关重要的关键量子半导体商品、软件和技术，包括大规模氦气制冷系统、低温电子计算机设计自动化（Cryo-ECAD）软件、超稳定谐振腔和背面电源等，这可能影响中美在量子计算和半导体领域的竞争格局。",
-    "importance_score": 8,
-    "score_reason": "该政策直接涉及美国对关键技术的出口管制，对中美在AI领域的竞争有直接影响。",
-    "china_relevance": "高"
-  },
-  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMTFjWThROVlhUXc3OWhrVGNGWEp0UmNsanlPaWI1SnBaY3AxaHRCa0plNUFJRFl0WnFTdmhhREh2N0RUTHB5clE5bnV6NVFfZThHU3RlZmx2NUM4VVlmRU1yUEhPcTVWb3JnSWFMTEJudUJaLWFvQXM1cW50ZGxGM0ZELTJtUG9UTkZEOXBrLTFPRGhER1htaXphWmNUVnZGdUMtQlIzT2RSelBiUk1iX29wRTVSNHEwUHhWWWk0TV9NVmNtN1NSVmUtNUJOTy15RXRlZkhseDJFMlpGQ1Zlb2s0MA?oc=5": {
-    "title_cn": "治理单元：映射代理式AI的问责制",
-    "summary_cn": "本文探讨了AI治理中问责制的映射问题，强调了在代理式AI发展过程中确保责任归属的重要性。这与中美AI竞争格局中对于AI治理和安全的重视程度密切相关，反映了全球范围内对AI治理的普遍关注，对华相关性较高，可能影响中国在AI治理方面的策略和措施。",
-    "importance_score": 7,
-    "score_reason": "涉及AI治理和全球AI竞赛格局，与中美AI竞争间接相关",
-    "china_relevance": "高"
-  },
-  "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZi1pc3dGTURwajZueGZKSnZSMGZ6UFBORHY0Y2c2R0o1Z2JUQXZmTmx1cXUxRVljeEtjNzZRQ1RTSlRtdksxUFJXclpqTGNpb3hPcDVsbWdQYTF2d29Ua3Zkd3kxVXo5cXlFLVpCZ2oyeGZ1Mkp2UFVSYW5rVkQwS21XYzVCeTJFZmpMcXBDemtSTjRTX1hpc1o0SngwZUNBUFIxOU9oZk5EYm9rbkhVSWwyN3lncEktaFRHNlc0Z3FFYUJOeW9ieUR5MjJKT1dUS213c29UYU5nZ0RBNnBKYU1SeDRjcUJGRHZaV0lvSzM?oc=5": {
-    "title_cn": "AI投资热潮带来的经济衰退风险",
-    "summary_cn": "摩根大通的研究报告指出，AI投资的激增可能带来经济衰退的风险，这与中国在AI领域的快速发展密切相关，可能影响全球AI竞赛格局。",
-    "importance_score": 7,
-    "score_reason": "报告涉及AI投资对经济的影响，间接关联到中美AI竞争的长期战略布局。",
-    "china_relevance": "中"
-  },
-  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLVBGa0lPS2FJWlRqMUpRVzRBM21jNkZkTkZXcGljQWVMc1R5cmFOeS1wVl9yRG9aQ1FXN1FUUlVPaWRfUmRCU1BJc21CRElfMW04T04wQW9WR0VDTmFQR190eGxkY25IbDd3WFJzUGxXQUU2c1VobFh5bnUtaFlYb1JRbzRjdmVyd1dJZWV3bUpvcE4xUEtXaWEtY0s0aHVfMUVBcjZYYmVwT19rTmpxTmVGYzROekdTWHFwSHVBWkY?oc=5": {
-    "title_cn": "AI的发展红利并非自动产生，但国家转型计划可以释放它",
-    "summary_cn": "本文探讨了AI发展带来的红利并非自动实现，需要通过国家转型计划来释放。这与中国在AI领域的战略布局和全球AI竞赛格局密切相关，强调了国家政策在推动AI发展中的关键作用。",
-    "importance_score": 7,
-    "score_reason": "文章讨论了国家转型计划对AI发展的影响，涉及全球AI竞赛格局，但未直接涉及中美AI竞争的具体议题。",
-    "china_relevance": "中"
-  },
-  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPMWx2ZnVHa3pQSEdJRlpFdUN3M2dVSHZxQzVYX1VsOFZfaDhFUFViLVZ1aHJxdExJRk1Bd1h0ZE5mb2NSTUFmZ2FzY0x1MEFDVmNTQ2hHaw?oc=5": {
-    "title_cn": "负责任的人工智能：一场变革的持续",
-    "summary_cn": "本文探讨了人工智能的负责任发展，虽然没有具体的摘要，但考虑到来源为联合国新闻，内容可能与全球AI治理和可持续发展相关，这可能会影响中美在AI领域的合作与竞争格局。",
-    "importance_score": 7,
-    "score_reason": "涉及全球AI竞赛格局，但未直接讨论中美AI竞争的具体议题。",
-    "china_relevance": "中"
-  },
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdU15S3VPVlNodnJDWlRsek1nNU5oaFV2YlFPanFGS0RkMkJteHAyT2hxaUxhZk0tRV9jMDRvYVF0R0l2Z293TGF4MWlmQmZaOUtUZlNCMlZCOGNJdU5FM0d2NmNDdDNTa3dBZFhaRDFoeklHQzJZWXdfa1RnalU0WnlxOVZuV3ZDWlpNWk5iNWJNYk5FMkZJVXpNc1dhQ2NtZHNj?oc=5": {
-    "title_cn": "关于将非正式全体会议关于负责任人工智能的讨论延续至下午14日的信函",
-    "summary_cn": "此信函表明联合国新闻关注负责任人工智能议题，并计划将其讨论延续至下午，这反映了国际社会对人工智能治理的重视，可能涉及全球AI竞赛格局，对中美AI竞争格局有一定影响，但未直接讨论中美AI竞争的核心议题。",
-    "importance_score": 7,
-    "score_reason": "涉及全球AI竞赛格局，但未直接讨论中美AI竞争的核心议题。",
-    "china_relevance": "中"
-  },
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWJTZUxIdGdxeEJNQnR4WWFQMnhtdzF4bFVEa3hPb2xXbzk5aUhGbzVJYXBFTWNlcHMwZ09OWXZpa0hjTkFOWVIxdHB0UHpzMnlVbG9pZXgtWEQ4N2tZRXlGR01yOWZmSnRLMFpQcVhCTnVkdWtmendQNGYtdDZvLVE5RFBPNTBnbXA0ZFNTZFloM2xNZ1Z2RjNMZE5MeFRPSVdTaXlCakFiQQ?oc=5": {
-    "title_cn": "AI代理超越生产力，推动客户参与度",
-    "summary_cn": "高盛的研究报告指出，AI代理正逐渐从提高生产效率转向增强客户互动，这表明AI技术正被更多地应用于客户服务和体验优化。这一趋势在中美AI竞争中具有重要意义，因为它可能影响两国企业在全球市场中的竞争力，尤其是在客户服务领域。",
-    "importance_score": 7,
-    "score_reason": "涉及美国AI政策对客户服务领域的影响，间接关联中美AI竞争格局。",
-    "china_relevance": "中"
-  },
-  "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/": {
-    "title_cn": "我们可能比想象的更容易被复制",
-    "summary_cn": "本文探讨了人工智能领域的克隆经济，涉及AI技术的复制和模仿问题，这对于中美AI竞争格局中的技术安全和知识产权保护具有重要意义。",
-    "importance_score": 7,
-    "score_reason": "文章讨论了AI技术的复制问题，虽然未直接提及中美AI竞争，但对于理解AI技术的全球竞争格局和知识产权保护有间接影响。",
+    "score_reason": "涉及美国AI政策及全球核武器控制议题，间接关联中美AI竞争格局。",
     "china_relevance": "中"
   }
 }
