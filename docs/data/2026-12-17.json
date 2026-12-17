@@ -1,0 +1,51 @@
+{
+  "https://www.atlanticcouncil.org/dispatches/the-g20-lives-to-fight-another-day/": {
+    "title_cn": "G20勉力维持，全球治理分歧犹存",
+    "summary_cn": "十九个G20成员国虽最终签署《多拉宣言》，但在贸易、能源及AI治理等关键领域的深层分歧暴露出该多边机制的局限性。在AI治理方面，G20内部难以形成统一立场，折射出以中美为代表的大国在全球技术标准与监管主导权上的博弈正削弱多边共识。这种多边治理的滞后可能促使美国及其盟友转向小多边或阵营化的AI规则制定，进一步加剧中美技术割裂。",
+    "importance_score": 4,
+    "score_reason": "文章探讨G20多边框架下的AI治理分歧，属于全球AI监管与规则制定等间接相关议题。",
+    "china_relevance": "中"
+  },
+  "https://www.hudson.org/national-security-defense/mutually-assured-denial-ai-future-war-bryan-clark": {
+    "title_cn": "“相互保证拒止”、AI与战争的未来",
+    "summary_cn": "本内容探讨了AI技术重构未来战争形态的“相互保证拒止”战略概念。哈德逊研究所防务专家提出利用AI驱动的自动化与分布式防御体系，使大国间建立起无法被攻破的拒止屏障。这反映出美方安全政策圈正加速将AI融入军事教条，旨在重塑印太地区的战略威慑，对中美军事AI博弈与台海拒止战略具有深度影响。",
+    "importance_score": 8,
+    "score_reason": "涉及美国顶级防务智库对AI在国家安全与大国军事对抗中应用的核心研究，直接关联中美印太战略博弈。",
+    "china_relevance": "高"
+  },
+  "https://www.hudson.org/foreign-policy/trump-pushes-ai-guardrails-russia-ukraine-peace-g20-rebeccah-heinrichs": {
+    "title_cn": "特朗普在G20峰会上推动设定AI安全红线与俄乌和平进程",
+    "summary_cn": "哈德逊研究所专家就特朗普在G20峰会上主张建立全球AI安全护栏（Guardrails）的表态进行了分析解读。该动向表明美国正试图将AI治理融入其高级别外交与国家安全战略，在国际多边舞台掌握前沿AI规则制定的主导权。在中美AI博弈加剧的背景下，美方在G20输出其AI治理框架，意在防范中国获取全球AI标准话语权并构筑技术地缘壁垒。",
+    "importance_score": 7,
+    "score_reason": "涉及美国最高决策层在国际多边框架（G20）下推动AI安全与治理政策，直接关联全球AI规则主导权与大国竞争格局。",
+    "china_relevance": "中"
+  },
+  "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/": {
+    "title_cn": "面向AI的企业基础设施现代化",
+    "summary_cn": "过去15年主导企业IT的“云优先”策略正在发生转变，企业在AI应用与数据安全驱动下逐渐向混合计算回归。从中美AI竞争视角看，这一架构演进凸显了本地算力硬件与私有数据主权的重要性，表明基础设施自主可控正在成为企业部署AI的核心考量。",
+    "importance_score": 3,
+    "score_reason": "该文主要讨论企业级IT基础设施向混合云演进的通用商业与技术趋势，未直接涉及到中美科技博弈、芯片出口管制或国家级战略部署。",
+    "china_relevance": "低"
+  },
+  "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/": {
+    "title_cn": "在AI时代将数据安全转化为竞争优势",
+    "summary_cn": "文章指出企业在利用AI挖掘数据价值的过程中，正面临后量子密码学指令下兼顾数据可访问性与敏感信息安全的根本挑战。从中美AI竞争角度看，高质量数据流动与后量子防御体系搭建已不仅是企业合规要求，更是构筑国家技术韧性与AI基础设施安全屏障的重要组成部分。",
+    "importance_score": 4,
+    "score_reason": "内容聚焦于企业AI数据安全与后量子密码学合规，属于AI安全治理与基础设施安全的间接相关议题。",
+    "china_relevance": "低"
+  },
+  "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/": {
+    "title_cn": "推出 AI @ Work 专栏",
+    "summary_cn": "《麻省理工科技评论》宣布推出聚焦 AI 落地应用的全新专题，旨在深入追踪 AI 技术在产业界的部署情况及其对工作方式的重塑。从中美 AI 竞争角度看，AI 在终端应用和生产力提升上的落地效率是衡量两国科技转化能力的关键指标。该专题主要记录美国市场在推动 AI 工具普及与企业赋能方面的探索。",
+    "importance_score": 2,
+    "score_reason": "该内容侧重于 AI 在工作场景的应用与科技媒体的报道策略，属于宏观应用与组织管理层面，与中美地缘政治和技术封锁竞争关联较低。",
+    "china_relevance": "低"
+  },
+  "https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai": {
+    "title_cn": "只有AI才能治理AI",
+    "summary_cn": "本文指出传统技术监管机制难以跟上前沿AI模型的急速迭代，主张必须利用AI技术自身（如自动化审核与监控系统）来实现动态治理。从中美竞争视角来看，治理效能正演变为国家AI竞争力的核心一环；美国若能率先构建AI辅助治理新范式，将直接影响其在与中国争夺全球AI规则制定权及安全保障上的战略主动权。",
+    "importance_score": 7,
+    "score_reason": "文章探讨了美国前沿AI治理范式的根本性转变，直接关系到美方在战略竞争中平衡创新效率与国家安全的能力。",
+    "china_relevance": "中"
+  }
+}
