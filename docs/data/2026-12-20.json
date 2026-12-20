@@ -1,0 +1,23 @@
+{
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnBkenJfTmxSeTJzTnJrNE5VeGIwZFNTMkFaOWk0X3M1Rm9haDltNkg5cUFVUlIwTGFEOUxFbk5oTnFIOWZKenVreWNTczVESlZrUk4tZkk5amR2YnRZOG83UkRyM1c0OTI2RWR4TGV4STJYWUJBQVpPMkN5Tk9wTzQwbmszSkJGTWlUY0E4Z0M?oc=5": {
+    "title_cn": "VISIONSYS AI INC",
+    "summary_cn": "花旗银行发布了一份关于人工智能公司 VISIONSYS AI INC 的研究报告，虽然没有提供摘要，但该报告可能涉及该公司在人工智能领域的最新进展及其对中美AI竞争格局的影响，可能包括其在AI技术、市场策略等方面的信息，对理解中美AI竞争态势有重要参考价值。",
+    "importance_score": 7,
+    "score_reason": "报告来源为花旗银行，可能涉及美国AI行业动态，对全球AI竞赛格局有一定影响，与中美AI竞争格局间接相关。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYnpSTmxzSGpWby14dWZJckwxLWFNWnFHZWVJYjBtZ3ZxYlYyYVZFZXRTTWJrSlowRTR6SUZrMUlic043NVFVQkNfMGNlbVhBcU9rMHJNZy1wVUl3R2xTQU5Qd1VfeUJSUlpaaS1BbURHQUhYSDFZRGxraDRFRXIyQmFhQUNvODhWUGJ1QmxWQWtRRl9XemtSUDlQQkhGczVuRk5ZNXdLdHh2WXpXZVp0MVc5MWxtYnVzMG1sdUNNQkFaTDZUMnIxNExoN1NvaTdzbVR2MTZDdkRCRjdGRWhoVFpVMjBPcW9XUVJJTVVrMDJhMkRzUThfcmlmYw?oc=5": {
+    "title_cn": "2026年春季数学和科学教学中教师对生成式AI的使用",
+    "summary_cn": "该报告由兰德公司发布，分析了教师在数学和科学教学中使用生成式AI的现状和趋势，对中美两国在AI教育领域的竞争格局可能产生影响，尤其是对中美两国在AI教育资源的分配和应用方面的影响。",
+    "importance_score": 7,
+    "score_reason": "报告涉及美国AI在教育领域的应用，与美国AI政策及全球AI竞赛格局相关，但未直接讨论中美AI竞争的核心议题。",
+    "china_relevance": "中"
+  },
+  "https://cms.hoover.org/research/wth-have-we-reached-wuhan-moment-ai-matt-pottinger-explains": {
+    "title_cn": "我们是否已达到AI的“武汉时刻”？马特·波丁格解读",
+    "summary_cn": "胡佛研究所研究员马特·波丁格探讨了近期AI技术进步如何赋能恶意行为者，以及美国如何利用这一新兴技术为自己谋利。这一讨论凸显了AI技术发展对国家安全和战略的影响，与中美AI竞争格局紧密相关。",
+    "importance_score": 7,
+    "score_reason": "涉及美国AI政策及国家安全战略，对全球AI竞赛格局有重要影响，但未直接讨论中美AI竞争的核心议题如出口管制、芯片战争等。",
+    "china_relevance": "高"
+  }
+}
