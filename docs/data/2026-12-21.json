@@ -1,0 +1,16 @@
+{
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE80elFBNVFzTXpwYjdNdmZOLTZMZkIyNjNXM3JhTWxCckZLUnNKampfeldyNWVDRmoyRVVrZWxPSTE4d0R1SUV1VTVYa1ItZlJiWENOSjVLZGlkUTQtR0JQM2FSTnROVXc0TVE?oc=5": {
+    "title_cn": "构建包容性的 AI 未来 – 第 81 届联合国大会",
+    "summary_cn": "本篇联合国大会转录聚焦于构建包容性的全球 AI 未来以及缩小数字鸿沟等议题。在中美 AI 争夺全球规则制定权与软实力的背景下，联合国等多边平台正成为两国推行各自科技治理范式与争取南方国家支持的关键赛场。虽然会议强调多边包容性，但背后仍折射出中美在全球数字秩序重塑过程中的话语权博弈。",
+    "importance_score": 4,
+    "score_reason": "议题侧重联合国框架下的全球 AI 治理与数字包容性，属于间接涉及中美科技话语权争夺的相关议题。",
+    "china_relevance": "中"
+  },
+  "https://cms.hoover.org/research/pro-chinese-communists-guiding-data-center-revolt": {
+    "title_cn": "引导数据中心抵制潮的亲中共产主义者",
+    "summary_cn": "本文揭示了美国本土亲中组织（PSL）如何利用居民对水电消耗和环境污染的关切，在地方层面推进针对数据中心建设的限制措施。这一现象表明中美AI竞争已延伸至美国国内算力基础设施建设的政治博弈，地方性的基础设施阻滞可能实质性拖慢美国AI算力的扩张步伐。",
+    "importance_score": 7,
+    "score_reason": "文章揭示了亲中政治力量通过阻碍美国数据中心建设影响其AI算力基础设施扩张，涉及中美AI基础设施与地缘政治博弈。",
+    "china_relevance": "高"
+  }
+}
