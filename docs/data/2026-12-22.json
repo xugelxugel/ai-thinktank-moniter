@@ -1,0 +1,51 @@
+{
+  "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/": {
+    "title_cn": "为什么生物学家预感一场 AI 变革时刻即将来临",
+    "summary_cn": "Anthropic 通过指令 Claude 模型从海量基因组数据中自主生成了 250 多个科学猜想，标志着前沿 AI 正在从单纯的数据分析工具跨越为具备自主科学假设生成能力的“AI for Science”新范式。美国顶尖实验室推动 AI 深度渗透生命科学，不仅将重塑科研流程，还将进一步拉开中美在生物医药与前沿生物技术领域的软硬件生态差距。",
+    "importance_score": 5,
+    "score_reason": "该文展现了美国顶尖 AI 实验室在“AI for Science”（生物科技）领域的突破，涉及中美前沿科技与战略新兴产业竞争的间接相关议题。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMUZucndUSlNncVd6cFVhNHpRazVSWkFQd1g0ZjY0Z3o5My0yN1R5Y2l1Y1BCTkctUWswcE90bEFjcTFaLTlJRmpNZ29yUm9qM3lhbDB4NXhfdjQzZzRqTmhxQWZFS3RnYWJXT1RxdlVPTFFxU2NMWmxWaENzOTEtT0xaRHk2d3J3Rm0taTBudUpyZ2JmR1E?oc=5": {
+    "title_cn": "2027年经济展望：美国增长、AI、英国与欧洲",
+    "summary_cn": "摩根大通发布的全球经济展望着重分析了截至2027年美国宏观经济、AI驱动的生产力增长及其对英国与欧洲的影响。虽然报告主要聚焦西方主要经济体的AI增长潜能，但美股金融巨头对AI长远生产力红利的看好，揭示了美国持续加大AI算力与资本投入的内在经济动力。从中美竞争视角看，美国经济及资本市场对AI的强力支撑是其维持技术领先与应对对华长期科技博弈的重要基石。",
+    "importance_score": 4,
+    "score_reason": "文章侧重于美英欧宏观经济与AI对生产力的提升展望，未直接涉及中美AI技术对抗、芯片出口管制或国家安全政策。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEMFVra3k5cVlQb01jNlRGcTA4LVhJZUlxVkUzM0p0Z2IxR0tiY0czbi1NX09ycFVsTkV2Z09SMVZoMTBHUFVJbWI3bXlJZ0dCRHZXbW94U0lxbGxJaUwtOUM0M1ZHLTJxR2tMOEpjNnRpMEVVQnltcGlDZjFidw?oc=5": {
+    "title_cn": "无人机、卫星与 AI 如何重塑现代战争",
+    "summary_cn": "本文分析了无人机、卫星链与人工智能技术融合对现代战场态势感知和打击效率的颠覆性重塑。在美军加速推动防务AI化与智能化转型的背景下，该研究映射出中美在军用AI及分布式智能化作战领域的军备竞赛态势。这种战场范式的演变将直接影响未来印太局势及大国博弈的技术制高点。",
+    "importance_score": 7,
+    "score_reason": "文章涉及AI在军事情报与国防领域的应用演变，属于美国国家安全战略与大国智能化军事竞赛核心议题。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxNcjRNOWctRDZZeEE0VExiNzZQOVdsYTJNWGczUzJGem1OUnA2Wm11bE9wZE9mVjFQMThKS29QNWlaWEliQnRTRHNyVjN0aktOcHRtREdESl8zNEdsTUJCZDUyZFQ3TzRrZnFUdmY2OGExMWNEWGwwNVVUaTNXNlZTX1U0dVdJOVowbmotYmdwclp2Ymt5eTNsQV9GVDlRUQ?oc=5": {
+    "title_cn": "出口管制改革",
+    "summary_cn": "美国商务部发布关于“出口管制改革”的政策动态分类。出口管制目前已成为美国政府在科技领域遏制中国发展的核心政策工具，重点限制先进AI芯片、半导体制造设备及前沿技术的对华出口。随着中美AI竞赛加剧，美方出口管制规则的持续演进将直接决定中国算力基础设施的发展步伐与自主可控进程。",
+    "importance_score": 8,
+    "score_reason": "出口管制改革直接关系到美国对华高端芯片与半导体设备的封锁政策，是中美AI与半导体科技战的核心战场。",
+    "china_relevance": "高"
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0ZZNHhXbUJXcElHdjNJNVdBZDUyZ1Y5TzBqNGpPcXVfbFN4UlFVSl9WN3BVYkNoMnAxUDluV3VqZmRhTDJ3dk5falhGUTNxcGV4VXN6S05RWkllU0E2SFhsQU5icjlPQVA5dUV4bVJaYXZXMWNtQ2pTdmZvVlJBSXRCV2puQndrY1dKX2xES2hRWEUteUlnVi14MHM4X2tu?oc=5": {
+    "title_cn": "HPE 首席执行官 Antonio Neri：混合 AI 的下一步是什么以及领导者如何为 2027 年做好准备",
+    "summary_cn": "本文阐述了 HPE 首席执行官 Antonio Neri 对混合 AI 基础设施演进及企业面向 2027 年布局的前瞻观点，强调私有云、边缘计算与数据主权在企业级 AI 部署中的关键作用。在中美 AI 算力博弈背景下，美国 IT 巨头正试图通过定义混合 AI 架构标准来巩固其在全球企业级算力市场的生态主导权。这表明除了前沿大模型与芯片禁令外，底层算力基础设施的软硬件生态锁定也是美系技术阵营维持长远竞争力的核心抓手。",
+    "importance_score": 3,
+    "score_reason": "文章主要关注企业级混合 AI 架构演进与商业部署策略，属于 IT 基础设施与企业管理范畴，与中美直接战略博弈相关性较低。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQXdrZ1VyeEo5SDJjaE5jckZkOEhnaE4yQkFYbzVWQ3AxN0p0UnJUcVBFUlVGbU1XTXBJbGtRZUppZ1lndmxIcGN2cHN2SWpGcmd2aFJRNVBzS0VwTTBNWGNpV1JwaHhMY1RsZkYtQW1VQlA3Q0d6M1dlemFJWFVIM290ME45SG9NSXotS292UFFCZXNQUTN0dHhNR2g?oc=5": {
+    "title_cn": "2027年企业盈利展望：增长与AI",
+    "summary_cn": "摩根大通在报告中评估了人工智能对2027年企业盈利与宏观经济增长的推动作用，重点探讨了资本支出与AI商业化落地对企业价值的提升。从中美AI竞争视角来看，此类华尔街资本展望凸显了美国市场在AI商业闭环与资本循环上的优势，为美国AI生态的持续扩张提供了长期资金支撑。",
+    "importance_score": 3,
+    "score_reason": "该报告侧重于AI对企业盈利的金融展望与商业应用，不涉及地缘政治、出口管制或核心技术竞争等直接议题。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ0N4OXNubFJmMy1pN0FNSHNaVjIwODM0RFQ3aXIzQXB2RnV2cVEyOFlZMnNMR3FIWW4yZTcyMGY5UW44QnFNckZoQ3o2QjkwQ0NhRHlmNmp0dk5qcWpuNTFVYVV4dFJpM01qWk9peEdFOWxnWldFYXR6VnlqZTNEVnhIT3M4cDBV?oc=5": {
+    "title_cn": "VISIONSYS AI 公司",
+    "summary_cn": "花旗银行发布针对人工智能企业 Visionsys AI 的相关动态，折射出资本市场对计算机视觉与边缘AI细分赛道的持续跟踪。从中美科技竞争视角来看，美资投行对中小型AI专精特企业的关注反映了美国在AI应用层面的市场化资本布局。虽然该内容偏向商业与资本市场层面的个案，但体现了全球AI产业生态在金融资本驱动下的演进趋势。",
+    "importance_score": 3,
+    "score_reason": "仅涉及特定AI企业的资本市场投研动态，与中美出口管制、芯片战争或核心战略竞争等主线议题关联度较低。",
+    "china_relevance": "低"
+  }
+}
