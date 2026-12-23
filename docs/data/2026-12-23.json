@@ -1,0 +1,65 @@
+{
+  "https://www.hudson.org/obstacles-threaten-india-ai-bill-drexel": {
+    "title_cn": "威胁印度 AI 崛起的两大障碍",
+    "summary_cn": "本文分析了制约印度实现人工智能宏伟目标的瓶颈因素。在美中全球 AI 争霸的背景下，印度被美方视为在印太地区及“全球南方”制衡中国科技影响力的关键战略伙伴。文章指出其内部发展障碍可能削弱其作为反制中国 AI 扩张补位的战略价值，进而影响美中全球技术阵营争夺的地缘平衡。",
+    "importance_score": 7,
+    "score_reason": "文章探讨了美中竞争中关键第三方（印度）的 AI 能力瓶颈，涉及全球 AI 竞赛格局及美方印太科技联盟体系搭建。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2w0SXZ3bWFHU3ltTmhKRHpLVGQyRHpKaUhTTExjNGFSOTZmamVTN1Jkc1hWa1lKZklNeDd5QmtPNElDYnFjR0w3WllyN0QzLXBTTVZYOFBxbk5wQWltQU1LQ2dYRzFBVVFlSkZMZkhLblRnekJELWFlWEpaWGhWelVnOEVhV0VRbnpXTDVGZVM0VUZaMlJEdXlwY1VpZkhBM3FiSS1UV200NVpvV2ZEb3hn?oc=5": {
+    "title_cn": "Scaling Laws：田纳西州总检察长 Jonathan Skrmetti 论州总检察长在 AI 治理中的作用",
+    "summary_cn": "本期对话聚焦美国州级总检察长在缺乏联邦统一立法的情况下，利用现有消费者保护和反垄断法律介入 AI 治理的执法实践。这种自下而上的地方监管模式反映了美国国内 AI 法规割裂的现状，虽然不直接涉及地缘政治，但各州重叠的合规压力将间接影响美国科技巨头在前沿 AI 领域的创新效率与资源配置。",
+    "importance_score": 4,
+    "score_reason": "本文关注美国州级执法官员在 AI 治理与消费者保护中的角色，属于美国国内 AI 监管与合规体系的间接相关议题。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGpvblpZOEpwMGRKU05JamRTYTVXTHFpWGUtRjkwWC1NWVRFQzVuZ1dUQ28wNW1OZ2Z3bDZ2cG9xWWZSYjg4R3NYU3ctVlpYbkZoaEFhNlQ2X0hoR3g0VGRnaXpvZTRBLXpvM3BrdWNaVGdRWVpxWHVDWHl6d28wQ2dTMU0?oc=5": {
+    "title_cn": "AI 芯片跟踪能做到什么（以及做不到什么）",
+    "summary_cn": "本文深入探讨了通过硬件追踪与供应链审计防范先进 AI 芯片违规转运的技术可行性与政策局限，这是美国强化对华半导体出口管制的核心防线之一。分析指出，虽然芯片跟踪有助于提升供应链透明度并打击走私行为，但面临硬件篡改、网络鉴权成本高昂及监管合规等现实挑战，无法单方面彻底阻断中国获取前沿算力。这表明中美 AI 算力博弈正从单纯的法案禁令演变为底层硬件追踪与反追踪的复杂技术对抗。",
+    "importance_score": 9,
+    "score_reason": "文章直接评估了美国封堵对华 AI 芯片出口管制漏洞的核心技术手段，处于中美芯片战争与算力遏制战略的焦点位置。",
+    "china_relevance": "高"
+  },
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbVA0U2FrS1psTlR5QWlyZ1U2b2NaTGlBQUFJZFZneHptemZPZ0s4WHpPZ29XMDRMNXd5RHktcXN0VDg2X0hpUnJhZnpNWkpvb25TaU04aG9tSmlZMmdZa0dmYi1aX2xYWEE1QWNKWWNjcnhXQnZaQ2NSc3VhSU1oamVheTNsWXJoYXVjY1EteXg1cl9mV1dFWjh1MFN1MlBaQlQwelV2cXlraXNwMVpHWGJjUktiY0xCWHlVN0VqTkpJc0ZZTVZXeHpIYw?oc=5": {
+    "title_cn": "利率上升与 AI 对 2027 年美国银行及资产管理公司意味着什么",
+    "summary_cn": "本报告分析了高利率与 AI 技术的协同效应对 2027 年美国金融机构及资产管理业的影响。文章重点探讨了 AI 如何重塑美国金融业的运营效率与商业模式，反映出美国资本市场正积极利用 AI 提升传统产业竞争力。虽然这展示了美国在 AI 商业化应用上的领先步伐，但对中美在芯片、算法或国家安全层面的直接博弈影响较为有限。",
+    "importance_score": 2,
+    "score_reason": "该内容侧重于 AI 在美国金融行业的商业化应用与宏观经济互动，属于应用层面探讨，与中美 AI 地缘政治竞争关联较远。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc1NpM3FLRjVremxPREV3MTZDVW93SEN0V29iM1AtSkFuWUdMck0zb1o4ZU84OTI3VXdfeGFhbWgxVlpFM3pDUkZXOER2SjRWa213RndPLU1GbXBpSHJyOEFQTk43TnZWcnhsZnpzdWpMMkV0dUgyaFJFN1FOUWpGNFhwWQ?oc=5": {
+    "title_cn": "AI在高管决策中的应用",
+    "summary_cn": "本文由美国战略与国际研究中心（CSIS）发布，探讨人工智能如何赋能高层决策与战略评估过程。分析指出，将AI融入领导层决策不仅能提升风险预判与复杂数据处理效率，更是将技术优势转化为国家战略响应能力的关键一环。这反映了美国战略界正在推动AI从技术研发向国家安全及政策执行层面的深度融合。",
+    "importance_score": 5,
+    "score_reason": "该内容主要探讨AI在组织管理与高层决策中的落地应用，虽未直接讨论中美对抗，但涉及智库对提升战略决策优势的探讨。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZy1oSDVIbnRPVWI0ZVVYY1d5SWhxS1htc0g0NTRLNmZ0VU01X2x5cHBUbl9vYzVzTm96MkFpOHJDWU5ISkg4cTFDRURhTkhoNXBES2VvRkY0Q2l6MjVkRHl1TUNuZXBYRlQzM1RZS2U4cDB0ZmlHcTVna1d1OHdnV0RzYmVkM0xJRDVGd0FDSkU1elRUWVV0UW1vM2pGQkp2?oc=5": {
+    "title_cn": "重发与更新：与杰森·埃利奥特探讨美国州级 AI 监管",
+    "summary_cn": "本期内容深入探讨了美国各州在缺乏统一联邦立法背景下推行 AI 监管的最新政策动态。随着加州等州加快出台安全与合规立法，美国科技巨头面临日益复杂的合规成本与监管压力。在美国力图保持全球 AI 领先地位的背景下，国内碎片化且趋严的州级监管政策可能推迟前沿 AI 模型的迭代速度，进而间接影响中美 AI 创新的竞速态势。",
+    "importance_score": 6,
+    "score_reason": "聚焦美国州级 AI 立法与治理动态，属于间接影响美国国内 AI 创新生态与政策环境的议题。",
+    "china_relevance": "低"
+  },
+  "https://spectrum.ieee.org/recurrent-neural-network": {
+    "title_cn": "AI 的下一个新突破可能是一个旧概念",
+    "summary_cn": "本文探讨了 AI 学界正在重新审视“循环”（Recurrence）等传统架构以替代或改进 Transformer 的最新趋势。随着前沿大模型面临极高的算力与内存瓶颈，探索更具算力效率的新型神经网络架构已成为中美前沿算法攻坚的重点方向。对于面临高端芯片出口管制的中国 AI 团队而言，此类高算力利用率的新架构可能成为突破硬件封锁、实现算力效率“弯道超车”的关键突破口。",
+    "importance_score": 5,
+    "score_reason": "文章涉及底层 AI 算法架构的技术演进，虽偏向前沿技术讨论，但架构革新对算力依赖度的改变将间接重塑中美芯片需求与算法竞争格局。",
+    "china_relevance": "中"
+  },
+  "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/": {
+    "title_cn": "AI在科学领域：解答五个存亡攸关的核心问题",
+    "summary_cn": "文章通过早期的自主科研机器人“亚当”等案例，探讨了AI全面参与并驱动基础科学研究的终极前景与伦理疑问。从中美竞争视角来看，“AI赋能科学研究”（AI4S）正在成为决定两国未来科研生产力差异的关键范式，自动化科学Agent的突破将重塑生物医药、材料科学等前沿领域的战略制高点。这表明中美AI博弈已从单纯的大语言模型性能比拼，延伸至改变基础科学研究范式的底层创新能力较量。",
+    "importance_score": 4,
+    "score_reason": "文章探讨了AI自主科研（AI4S）范式的演进，虽未直接涉及出口管制或地缘政策，但科研生产力的自动化是中美中长期科技竞争力比拼的核心变量。",
+    "china_relevance": "中"
+  },
+  "https://cms.hoover.org/research/pro-chinese-communists-guiding-data-center-revolt": {
+    "title_cn": "引导数据中心抵制浪潮的亲中共产主义者",
+    "summary_cn": "文章披露美国亲中马列主义政党（如社会主义与解放党）正在协助地方社区抵制数据中心建设。尽管抗议者多以环保和电费为由，但该行为客观上限制了美国 AI 基础设施的扩展，暴露了算力瓶颈背后的社会政治风险。这表明中美 AI 竞逐已延伸至本土算力基建保障与地缘政治影响力的博弈。",
+    "importance_score": 7,
+    "score_reason": "揭示了亲中政治组织阻挠美国本土 AI 算力基础设施建设的现象，涉及美国 AI 竞争力的底层基建瓶颈与地缘安全风险。",
+    "china_relevance": "高"
+  }
+}
