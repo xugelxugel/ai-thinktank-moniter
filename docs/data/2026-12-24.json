@@ -1,0 +1,44 @@
+{
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1NmxjcVI0cTc2TEZTa1laZFJsamtqS3pJXzNTcUdka0dRRHlST0NFc3JBR2R5bWNLek9ieExkWDFzbU1OeVVoNVBXalBJMnVOVXVtb3pR?oc=5": {
+    "title_cn": "AI征税：替代路径",
+    "summary_cn": "本报告探讨了美国国会在应对AI对就业和经济冲击时可采取的税收政策选项。从中美AI竞争视角看，若美国实施AI征税政策，可能会推高本土科技巨头的算力与研发成本，对美国科技企业的创新速度产生一定抑制作用；但财政收入也可能被重新拨付用于公共AI研究与前沿安全监管。",
+    "importance_score": 7,
+    "score_reason": "该报告探讨美国国会关于AI的立法与财政政策，直接影响美国国内AI产业的创新环境与全球竞争力。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGRWSjdvUnVIMmhacTRmWUtvQmxMNEoxeDFYWVZ4QWd3OVBYalFQclBRSlpVRlFLemFoM3ZCYnVXTFBHS2Z0bms5UjZXMzEwQ3NWRm5zdEc3RnF6MEI3dGZTbndXWWs5dlcxdFlQRExDdzFHcTdVY1BCWTMxSHRCbmJXXzJnNG1XbDRqUWg1N1lTRzctd3NlUVBpLWRmX0c1UGUxRVJ3VldlV3doalE?oc=5": {
+    "title_cn": "小型语言模型如何帮助弥合非洲的AI语言差距",
+    "summary_cn": "本文探讨了小型语言模型在非洲地区如何帮助解决AI语言能力不足的问题，这对于中美AI竞争格局来说，意味着非洲可能成为双方争夺AI技术应用的战场，同时也反映了全球AI技术普及和治理的挑战。",
+    "importance_score": 7,
+    "score_reason": "涉及全球AI竞赛格局和AI治理议题，对中美AI竞争有间接影响",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMjVabWZPUFRvcGVKN2UwLXhRa3YtYzM2TW51a3FTY21TeVFYOEFqa2ZsTHBZVXk3ZmlLR2RDYzNINFhmNUpXSXB5R1kyeV85d0NuN3QwUnVKbWQwX0drVkFJdWZOWS1WWkRnc0xUSTBKMkZ2N0VuYk1xMENlMzBkS1p2S3QzWlVMSXhzSDl3Ni03UQ?oc=5": {
+    "title_cn": "如何设计人工智能停机令的司法审查",
+    "summary_cn": "本文探讨了如何对人工智能停机令进行司法审查，这对于中美两国在AI治理和监管方面的竞争具有重要意义，可能影响两国在AI领域的政策和法规制定。",
+    "importance_score": 7,
+    "score_reason": "涉及美国AI政策与法规制定，对全球AI竞赛格局有间接影响",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazNKdzBoeUNiai1qNnNaNGhuc0xpc0NKTUpqdlp2cF9GQVdBMXlvTTFVQjF0cDUzaWJFbVhxTEJ3dHJhaHJZVVpkNXlyWDQ2Ymd6R053eDF4a3pCVEJxQ240LWZidlVYRi1nZGsxRmg5Z3VVMUVfaklCMzVabEM0RzRqRzh4LTRtbGlLci1IRQ?oc=5": {
+    "title_cn": "迈向欧洲AI模型：主权与专业化",
+    "summary_cn": "本文探讨了欧洲在AI领域的发展策略，强调主权和专业化的重要性。这反映了欧洲在应对中美AI竞争时的战略思考，对全球AI竞赛格局有重要影响，同时也对中国在AI领域的国际地位产生间接影响。",
+    "importance_score": 7,
+    "score_reason": "涉及全球AI竞赛格局，但未直接讨论中美AI竞争的核心议题。",
+    "china_relevance": "中"
+  },
+  "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling": {
+    "title_cn": "微流控技术能否解决数据中心最大的冷却挑战？",
+    "summary_cn": "本文探讨了数据中心冷却问题，指出冷却能耗占数据中心总能耗的40%以上，且随着现代CPU和GPU的发热量增加，能源需求不断上升，对现有基础设施构成压力。随着AI工作负载的扩展，能源需求增长迅速，对数据中心冷却系统提出了更高的要求。这与中国在数据中心冷却技术领域的研发和市场竞争密切相关，因此对华相关性较高。",
+    "importance_score": 7,
+    "score_reason": "涉及全球数据中心冷却技术发展，对AI工作负载有直接影响，间接关联中美AI竞争格局。",
+    "china_relevance": "高"
+  },
+  "https://cms.hoover.org/research/pro-chinese-communists-guiding-data-center-revolt": {
+    "title_cn": "支持中国共产党的力量引导数据中心反抗运动",
+    "summary_cn": "胡佛研究所的报告揭示了美国社会主义解放党这一亲北京的小型马列主义组织如何协助地方运动阻止数据中心建设，这反映了美国对数据中心发展的政策限制可能对中美AI竞赛产生间接影响，尤其是在数据存储和处理能力方面。",
+    "importance_score": 7,
+    "score_reason": "该内容涉及美国AI政策及地方立法对数据中心发展的限制，间接影响中美AI竞赛格局。",
+    "china_relevance": "高"
+  }
+}
