@@ -1,0 +1,37 @@
+{
+  "https://www.hudson.org/technology/narrow-path-ai-safety-deal": {
+    "title_cn": "通往 AI 安全协议的狭窄路径",
+    "summary_cn": "本文探讨了特朗普政府与顶尖科技巨头（如 Anthropic、Meta）在前沿 AI 监管与安全协议上达成共识的政治博弈与现实困境。哈德逊研究所的视角反映出，美国政策制定者正试图在放宽创新限制与建立国家安全护栏之间寻求微妙平衡。这种内部政策的走向将直接决定美国能否在对华 AI 全球竞争中保持技术优势与治理主导权。",
+    "importance_score": 7,
+    "score_reason": "文章涉及美国白宫与前沿 AI 企业高管围绕 AI 安全政策与监管共识的博弈，属于美国国家 AI 政策与安全战略演变的重要动向。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02bmNOZGpVRzB3TFNzdllMZC1yeVdvNTdpWjNwd2pQRVQ0U0w0S2U1SE5fT3BGNk04eWFwM3liWkdhaVN6RE5rdzY5MDBOVXEwdEhGeGJIZkNSUjNvZmw2N0JfTQ?oc=5": {
+    "title_cn": "巴巴多斯与联合国秘书长古特雷斯出席人工智能峰会",
+    "summary_cn": "联合国秘书长古特雷斯在巴巴多斯AI峰会上呼吁建立包容性的全球AI治理体系，以弥合发展中国家的数字鸿沟。虽然该会议主要关注小岛屿发展中国家对前沿技术的应用与风险应对，但联合国主导的AI多边治理框架正逐渐成为中美两国输出AI监管标准与争取全球南方国家支持的隐性博弈场。",
+    "importance_score": 4,
+    "score_reason": "会议涉及联合国多边AI治理与数字不平等议题，属于与中美AI核心竞争间接相关的外围治理话题。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CZEZTR0pNbThSa0hfZ1pzZ1lDME0xMmlHLXpIZVVWS3Q3UGlBT2RJaS1HbVhOTVNnVHdBbG4wdUQ1dEY0cWZ4dGVGTkxCM2llWC1zSWxGWVBCTm5sT0hVWVpQMA?oc=5": {
+    "title_cn": "巴巴多斯 / 古特雷斯人工智能峰会新闻发布会",
+    "summary_cn": "联合国秘书长古特雷斯在巴巴多斯就人工智能治理召开新闻发布会，强调建立包容性的全球多边AI治理框架并消除数字鸿沟。在中美加速争夺全球科技话语权的背景下，此类联合国倡议反映出全球南方国家对避免在AI双极竞争中被边缘化的关切。这间接影响着中美两国未来在全球AI规则制定和技术辐射中的软实力博弈。",
+    "importance_score": 4,
+    "score_reason": "该内容聚焦联合国主导的全球AI治理与数字包容性议题，未直接涉及中美硬核科技对抗或出口管制，属于AI治理的间接相关议题。",
+    "china_relevance": "低"
+  },
+  "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/": {
+    "title_cn": "AI 正给人们带来极度严重的“未来冲击”",
+    "summary_cn": "文章通过约翰霍普金斯大学学者利用 Anthropic 的 Claude 自动筹备大型会议的案例，揭示了前沿 AI 代理（Agent）对传统生产力模式的颠覆性重构。从竞争视角看，这一现象体现了美方大模型在实际应用流中的加速渗透，凸显出技术迭代速度超越社会组织承载能力的现实困局。美中在前沿 AI 竞赛中，除了算法与算力博弈外，社会对 AI 生产力的吸收率与转型适应力亦将成为影响综合国家竞争力的隐性变量。",
+    "importance_score": 2,
+    "score_reason": "主要关注 AI 应用场景、生产力工具演进及其引发的社会心理与组织管理冲击，与中美科技博弈、出口管制或国家安全政策关联度较低。",
+    "china_relevance": "低"
+  },
+  "https://cms.hoover.org/research/pro-chinese-communists-guiding-data-center-revolt": {
+    "title_cn": "主导数据中心抗议浪潮的亲中共产主义者",
+    "summary_cn": "文章揭示了美国亲中左翼政治组织如何利用地方居民对电费、噪声和水资源消耗的关切，组织抗议活动以阻碍美国数据中心的建设。从中美AI竞争视角来看，电力与算力基础设施是AI竞赛的关键底层支撑，此类政治性抵制活动客观上拖慢了美国算力基建的扩建步伐，可能对美方维护AI战略优势造成潜在制约。",
+    "importance_score": 7,
+    "score_reason": "该文涉及美国AI算力与电力基础设施扩建受阻的现实困境，直接关联中美AI竞争中的算力基建比拼与国家安全视角。",
+    "china_relevance": "高"
+  }
+}
