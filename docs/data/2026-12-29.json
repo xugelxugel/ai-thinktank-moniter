@@ -1,0 +1,23 @@
+{
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYQzN0aWp5a2ltWmNiVUt5U2hCSlM2YW9tSmtpZTRETHRHdGNJbkV0SFQydlhrMzZQUE4xQmVXYUJ4NmZfODhUQ2w2VHR0TzZVd2doaFpfM1lLMWFwTDZ4SjZQd2J3cDExUDNaMFV0NzhpZjZUM2NPRUlJS2pERlU?oc=5": {
+    "title_cn": "全球 AI 竞赛如何重塑“中间走廊”",
+    "summary_cn": "该研究分析了全球 AI 竞赛对连接亚欧的“中间走廊”（中亚与高加索地区）在光纤网络、数据中心及能源布局方面的重构作用。从美中竞争视角看，该地区正成为中国“数字丝绸之路”与西方数字基础设施倡议交锋的新前沿，直接关系到算力供应链的安全与地缘数据枢纽的控制权。这表明美中 AI 竞争正加速向欧亚大陆关键地缘走廊的数字基础设施渗透。",
+    "importance_score": 7,
+    "score_reason": "文章探讨全球 AI 竞赛对亚欧地缘战略枢纽基础设施的影响，涉及美中在地缘数字供应链与算力网络上的战略博弈。",
+    "china_relevance": "高"
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdnVQNFJuZ3puYWs4a1dTTUZSTE9wblFMbkY0cXR6aVZjbWVvdzBQZ3FHY09fcjBSQWc1U29hUld3dEpjYTRiX1oya0tqbGIwaWtMb2FyT0JhSGVJcWszcjY1TmdmVFJZc2dTa29tZEEzSm43U29sVTFVREt4VnplZnJWTVZpZXc2MXNKR0N0U0FvZm0yWE1RR2hDUmYtQUJx?oc=5": {
+    "title_cn": "瑞安·费达休克谈 AI、中国与出口管制",
+    "summary_cn": "本内容聚焦美国前沿科技政策专家 Ryan Fedasiuk 对人工智能、中国科技崛起以及美对华出口管制政策的深度剖析。文章探讨了出口管制在限制中国获取先进 AI 算力和半导体技术方面的战略有效性与现实漏洞。这反映出美国决策层与国家安全共同体试图通过技术封锁延缓中国 AI 现代化进程、维持美方绝对竞争优势的核心策略。",
+    "importance_score": 10,
+    "score_reason": "文章直接探讨了中美 AI 竞争的最核心议题，即针对中国人工智能与先进半导体产业链的出口管制和遏制战略。",
+    "china_relevance": "高"
+  },
+  "https://cms.hoover.org/research/pro-chinese-communists-guiding-data-center-revolt": {
+    "title_cn": "主导数据中心抗议潮的亲中共产主义者",
+    "summary_cn": "本文揭示了亲北京的美国马克思列宁主义组织（PSL）如何利用社区对环保和电费的担忧，在马里兰州等地动员居民成功阻碍数据中心建设。报告指出，此类地方性抵制运动表面上关乎环境与资源争端，实则构成了对美国 AI 算力基础设施布局的“内部拖延”，可能削弱美国在中美 AI 竞赛中的算力扩张速度与基础设施优势。",
+    "importance_score": 8,
+    "score_reason": "揭示了亲中政治力量通过干扰数据中心建设拖慢美国 AI 算力基础设施部署的风险，直接涉及中美 AI 基础设施与算力竞争。",
+    "china_relevance": "高"
+  }
+}
