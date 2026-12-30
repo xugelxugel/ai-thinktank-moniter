@@ -1,0 +1,30 @@
+{
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xd1dQX0JuRXJTcUdRV3F4bGxFbzF5SjlHYkNWU1lxT2wwWE1yODhCem1ZZzVZSEJZUmZnbzFSN05YdzFFeEdVMmJfM05NRzVXeDlEZG4xbVd2Ri1xWFM0a21rUmdlZmVMZWhjMm9JUTdzUE9nQ3UzS19n?oc=5": {
+    "title_cn": "AI利用与经济绩效",
+    "summary_cn": "本报告由美国商务部发布，评估了AI技术在产业界的普及应用对国家经济生产力的拉动作用。从中美AI竞争视角来看，AI技术能否成功转化为实际的经济效益与全要素生产率提升，是决定两国长远科技博弈胜负的关键指标，美方该项研究反映了其对评估AI赋能实体的重视。",
+    "importance_score": 3,
+    "score_reason": "主要讨论AI应用对国内经济绩效的影响，属于宏观经济与产业应用议题，与中美直接的对抗或出入境管制关联度较低。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUo3WDFCSXVIa0dLbzNIRGg0dDNwaFl1bzJ2d3ZZb0hoTEZaTThzVkQyQTVxamhPRzlkMDFTWjVLTVB4TVpsSUNpNHVEcFA0S0ZxbXdHNlVqM3FvaWY4c0VKS2pDSkNrYlRGdjhuXy14S01TSzhzYUJyQzFUNWtCRnN2V0F0SHBybU42NDBDa3NYXzVzaWFxOENQWDBjVWtQZ3FmTlYzWDh5QjJuT1hYYWVrSkNRZ1hFVndHMnp2V3BOamZj?oc=5": {
+    "title_cn": "船舶、企业与河流能教会我们法律应如何对待 AI Agent",
+    "summary_cn": "文章通过借鉴船舶、公司法团以及河流等非人类实体在法律史上获得特定法律人格与责任模型的先例，探讨了未来针对自主 AI Agent（智能体）的民事责任界定与监管路径。随着美中两国在前沿自主智能体领域的研发与应用全面提速，关于智能体行为归责、侵权救济及法律主体资格的制度设计，将直接影响两国的技术创新成本与全球 AI 治理标准的话语权竞争。",
+    "importance_score": 5,
+    "score_reason": "本文聚焦于 AI Agent 的法律人格与监管责任构建，属于 AI 治理与法律政策前沿议题，对美中前沿技术竞争具有间接影响。",
+    "china_relevance": "低"
+  },
+  "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/": {
+    "title_cn": "2027年网络安全四大预测",
+    "summary_cn": "报道预测了2027年因AI快速识别代码漏洞及自动化攻击所引发的网络危机，揭示了前沿AI技术在网络攻防两端的加速演进。随着AI安全逐步上升为美方国家安全战略重点，相关攻防技术的突破将间接推高中美在网络空间AI战略博弈与前沿AI安全治理上的竞争门槛。",
+    "importance_score": 5,
+    "score_reason": "文章探讨AI对网络安全与系统漏洞的深远影响，属于前沿AI安全与关键基础设施韧性等间接相关议题。",
+    "china_relevance": "低"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdTFDazZqUklObWVNT3oxQ1BiYzlnTkpTUWE5TlRZbnJSYzI2b3hiSnlPcnpHeUFwdlcyLUJDRWlWUXF3NTNzSjdYdHJvTVhBQld3Q1N2eWdUUW1BeFRMX2YtbVZRYk9vVG5YYWktV0dnNjlzOXJPQjlSUXRCendmWkl5aFFqUQ?oc=5": {
+    "title_cn": "世界银行AI相关领域项目动态",
+    "summary_cn": "本消息关注世界银行在多边框架下推动的AI与数字领域项目，旨在助力发展中国家搭建数字基础设施与应用能力。从战略视角来看，此类多边援助项目关乎全球南方国家的技术路线选择，也是中美两国在国际数字标准制定与AI赋能发展领域展开软实力博弈的潜在阵地。",
+    "importance_score": 2,
+    "score_reason": "主要涉及世界银行的多边AI应用与数字不平等议题，与中美直接的技术禁运、芯片博弈或国家安全战略关系较远。",
+    "china_relevance": "低"
+  }
+}

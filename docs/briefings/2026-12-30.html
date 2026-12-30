@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI海外动态监测简报（智能增强版） - 2026年12月30日</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+            background: #f5f5f5; color: #333; line-height: 1.7;
+            max-width: 920px; margin: 0 auto; padding: 20px;
+        }
+        .header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: #fff; padding: 30px; border-radius: 12px;
+            margin-bottom: 24px; text-align: center;
+        }
+        .header h1 { font-size: 24px; margin-bottom: 8px; }
+        .header .subtitle { font-size: 14px; color: #aab; }
+        .header .ai-tag {
+            display: inline-block; margin-top: 8px;
+            background: rgba(37,99,235,.3); border: 1px solid rgba(37,99,235,.5);
+            padding: 3px 12px; border-radius: 4px; font-size: 12px; color: #93c5fd;
+        }
+        .stats-bar {
+            display: flex; gap: 12px; margin-bottom: 24px; flex-wrap: wrap;
+        }
+        .stat-box {
+            flex: 1; min-width: 100px; background: #fff; border-radius: 8px;
+            padding: 14px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,.08);
+        }
+        .stat-box .num { font-size: 24px; font-weight: 700; color: #2563eb; }
+        .stat-box .num.critical { color: #dc2626; }
+        .stat-box .num.high { color: #ea580c; }
+        .stat-box .label { font-size: 12px; color: #888; margin-top: 4px; }
+        .section-title {
+            font-size: 16px; margin: 24px 0 12px; padding-bottom: 8px;
+            border-bottom: 2px solid #e0e0e0; color: #1a1a2e;
+            display: flex; align-items: center; gap: 8px;
+        }
+        .card {
+            background: #fff; border-radius: 10px; margin-bottom: 14px;
+            box-shadow: 0 1px 3px rgba(0,0,0,.06); transition: box-shadow .2s;
+            display: flex; overflow: hidden;
+        }
+        .card:hover { box-shadow: 0 2px 12px rgba(0,0,0,.12); }
+        .card.score-critical { border-left: 4px solid #dc2626; }
+        .card.score-high { border-left: 4px solid #ea580c; }
+        .card.score-medium { border-left: 4px solid #ca8a04; }
+        .card.score-low { border-left: 4px solid #6b7280; }
+        .card-rank {
+            display: flex; align-items: center; justify-content: center;
+            min-width: 50px; font-size: 20px; font-weight: 700;
+            color: #cbd5e1; background: #f8fafc;
+        }
+        .card.score-critical .card-rank { color: #dc2626; background: #fef2f2; }
+        .card.score-high .card-rank { color: #ea580c; background: #fff7ed; }
+        .card.score-medium .card-rank { color: #ca8a04; background: #fefce8; }
+        .card-body { padding: 16px 20px; flex: 1; }
+        .card-header {
+            display: flex; justify-content: space-between;
+            align-items: center; margin-bottom: 6px;
+        }
+        .card-source { font-size: 13px; font-weight: 600; color: #2563eb; }
+        .card-date { font-size: 12px; color: #999; }
+        .card-title { font-size: 16px; margin-bottom: 2px; color: #1a1a2e; }
+        .card-title-en { font-size: 13px; color: #999; margin-bottom: 8px; font-style: italic; }
+        .card-llm-summary {
+            font-size: 14px; color: #444; margin-bottom: 10px;
+            padding: 8px 12px; background: #f0f7ff; border-radius: 6px;
+            border-left: 3px solid #2563eb;
+        }
+        .card-meta {
+            display: flex; gap: 8px; margin-bottom: 6px; flex-wrap: wrap;
+        }
+        .score-badge {
+            display: inline-block; color: #fff; font-size: 12px;
+            font-weight: 600; padding: 2px 10px; border-radius: 4px;
+        }
+        .rel-badge {
+            display: inline-block; font-size: 12px;
+            padding: 2px 10px; border-radius: 4px; font-weight: 500;
+        }
+        .rel-high { background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; }
+        .rel-mid { background: #fff7ed; color: #ea580c; border: 1px solid #fed7aa; }
+        .rel-low { background: #f3f4f6; color: #6b7280; border: 1px solid #e5e7eb; }
+        .score-reason {
+            font-size: 12px; color: #888; margin-bottom: 8px; font-style: italic;
+        }
+        .card-footer {
+            display: flex; justify-content: space-between;
+            align-items: center; font-size: 12px;
+        }
+        .card-keywords { color: #aaa; }
+        .card-link {
+            color: #2563eb; text-decoration: none; font-weight: 500;
+        }
+        .card-link:hover { text-decoration: underline; }
+        .empty { text-align: center; padding: 40px; color: #999; font-size: 16px; }
+        .footer {
+            text-align: center; margin-top: 30px; padding: 16px;
+            font-size: 12px; color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>AI 海外动态监测简报</h1>
+        <div class="subtitle">2026年12月30日 · 监测范围: 最近 1 天 · 按中美AI竞争重要性排序</div>
+        <div class="ai-tag">⚡ 由大模型智能增强 · 深度摘要 + 重要性评分</div>
+    </div>
+    <div class="stats-bar">
+        <div class="stat-box"><div class="num">5</div><div class="label">AI相关条目</div></div>
+        <div class="stat-box"><div class="num critical">0</div><div class="label">关键+重要(≥7分)</div></div>
+        <div class="stat-box"><div class="num high">2</div><div class="label">一般(4-6分)</div></div>
+        <div class="stat-box"><div class="num">3</div><div class="label">次要(<4分)</div></div>
+    </div>
+    
+        <div class="card score-medium">
+            <div class="card-rank">#1</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">Lawfare</span>
+                    <span class="card-date">12-30 01:52</span>
+                </div>
+                <h3 class="card-title">船舶、企业与河流能教会我们法律应如何对待 AI Agent</h3>
+                <p class="card-title-en">What Ships, Corporations, and Rivers Can Teach Us About How the Law Could Treat AI Agents</p>
+                <p class="card-llm-summary">文章通过借鉴船舶、公司法团以及河流等非人类实体在法律史上获得特定法律人格与责任模型的先例，探讨了未来针对自主 AI Agent（智能体）的民事责任界定与监管路径。随着美中两国在前沿自主智能体领域的研发与应用全面提速，关于智能体行为归责、侵权救济及法律主体资格的制度设计，将直接影响两国的技术创新成本与全球 AI 治理标准的话语权竞争。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ca8a04">一般 5/10</span>
+                    <span class="rel-badge rel-low">对华低相关</span>
+                </div>
+                <p class="score-reason">评分理由：本文聚焦于 AI Agent 的法律人格与监管责任构建，属于 AI 治理与法律政策前沿议题，对美中前沿技术竞争具有间接影响。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUo3WDFCSXVIa0dLbzNIRGg0dDNwaFl1bzJ2d3ZZb0hoTEZaTThzVkQyQTVxamhPRzlkMDFTWjVLTVB4TVpsSUNpNHVEcFA0S0ZxbXdHNlVqM3FvaWY4c0VKS2pDSkNrYlRGdjhuXy14S01TSzhzYUJyQzFUNWtCRnN2V0F0SHBybU42NDBDa3NYXzVzaWFxOENQWDBjVWtQZ3FmTlYzWDh5QjJuT1hYYWVrSkNRZ1hFVndHMnp2V3BOamZj?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-medium">
+            <div class="card-rank">#2</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">MIT Technology Review</span>
+                    <span class="card-date">12-29 18:00</span>
+                </div>
+                <h3 class="card-title">2027年网络安全四大预测</h3>
+                <p class="card-title-en">Four predictions for cybersecurity in 2027</p>
+                <p class="card-llm-summary">报道预测了2027年因AI快速识别代码漏洞及自动化攻击所引发的网络危机，揭示了前沿AI技术在网络攻防两端的加速演进。随着AI安全逐步上升为美方国家安全战略重点，相关攻防技术的突破将间接推高中美在网络空间AI战略博弈与前沿AI安全治理上的竞争门槛。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#ca8a04">一般 5/10</span>
+                    <span class="rel-badge rel-low">对华低相关</span>
+                </div>
+                <p class="score-reason">评分理由：文章探讨AI对网络安全与系统漏洞的深远影响，属于前沿AI安全与关键基础设施韧性等间接相关议题。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-low">
+            <div class="card-rank">#3</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">U.S. Dept. of Commerce</span>
+                    <span class="card-date">12-30 02:51</span>
+                </div>
+                <h3 class="card-title">AI利用与经济绩效</h3>
+                <p class="card-title-en">AI Utilization and Economic Performance</p>
+                <p class="card-llm-summary">本报告由美国商务部发布，评估了AI技术在产业界的普及应用对国家经济生产力的拉动作用。从中美AI竞争视角来看，AI技术能否成功转化为实际的经济效益与全要素生产率提升，是决定两国长远科技博弈胜负的关键指标，美方该项研究反映了其对评估AI赋能实体的重视。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#6b7280">次要 3/10</span>
+                    <span class="rel-badge rel-low">对华低相关</span>
+                </div>
+                <p class="score-reason">评分理由：主要讨论AI应用对国内经济绩效的影响，属于宏观经济与产业应用议题，与中美直接的对抗或出入境管制关联度较低。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE5xd1dQX0JuRXJTcUdRV3F4bGxFbzF5SjlHYkNWU1lxT2wwWE1yODhCem1ZZzVZSEJZUmZnbzFSN05YdzFFeEdVMmJfM05NRzVXeDlEZG4xbVd2Ri1xWFM0a21rUmdlZmVMZWhjMm9JUTdzUE9nQ3UzS19n?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-low">
+            <div class="card-rank">#4</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">Hoover Institution</span>
+                    <span class="card-date">日期未知</span>
+                </div>
+                <h3 class="card-title">The Pro-Chinese Communists Guiding the Data-Center Revolt</h3>
+                <p class="card-title-en">The Pro-Chinese Communists Guiding the Data-Center Revolt</p>
+                <p class="card-llm-summary"></p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#6b7280">次要 3/10</span>
+                    <span class="rel-badge rel-low">对华低相关</span>
+                </div>
+                <p class="score-reason">评分理由：</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://cms.hoover.org/research/pro-chinese-communists-guiding-data-center-revolt" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card score-low">
+            <div class="card-rank">#5</div>
+            <div class="card-body">
+                <div class="card-header">
+                    <span class="card-source">World Bank</span>
+                    <span class="card-date">12-29 12:39</span>
+                </div>
+                <h3 class="card-title">世界银行AI相关领域项目动态</h3>
+                <p class="card-title-en">AI | sector | wb | projects</p>
+                <p class="card-llm-summary">本消息关注世界银行在多边框架下推动的AI与数字领域项目，旨在助力发展中国家搭建数字基础设施与应用能力。从战略视角来看，此类多边援助项目关乎全球南方国家的技术路线选择，也是中美两国在国际数字标准制定与AI赋能发展领域展开软实力博弈的潜在阵地。</p>
+                <div class="card-meta">
+                    <span class="score-badge" style="background:#6b7280">次要 2/10</span>
+                    <span class="rel-badge rel-low">对华低相关</span>
+                </div>
+                <p class="score-reason">评分理由：主要涉及世界银行的多边AI应用与数字不平等议题，与中美直接的技术禁运、芯片博弈或国家安全战略关系较远。</p>
+                <div class="card-footer">
+                    <span class="card-keywords">关键词: AI</span>
+                    <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxNdTFDazZqUklObWVNT3oxQ1BiYzlnTkpTUWE5TlRZbnJSYzI2b3hiSnlPcnpHeUFwdlcyLUJDRWlWUXF3NTNzSjdYdHJvTVhBQld3Q1N2eWdUUW1BeFRMX2YtbVZRYk9vVG5YYWktV0dnNjlzOXJPQjlSUXRCendmWkl5aFFqUQ?oc=5" target="_blank" rel="noopener" class="card-link">查看原文 →</a>
+                </div>
+            </div>
+        </div>
+        
+    <div class="footer">
+        由 AI 海外动态监测系统自动生成 · 大模型智能增强 · 2026-12-30 03:02 UTC
+    </div>
+</body>
+</html>
