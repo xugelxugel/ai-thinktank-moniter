@@ -1,0 +1,44 @@
+{
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX1N5X2ZjUHBnajgxT25lOHhZVUVnUFJkRHBWNTNhVFM5bHY1WWV3dm1EMnhCdlVOakpHWUtiakRUenR1djdqVm0yODNINzN1M0dIWURtaV9iV0ZKMVVtSEd1RWt1QlRIcHdmUTlWZU45VnJ6TUp3SGc0SjdZdVBWLWtKWFRjOFhYaDVRd1JIVzJNVVYxMXpVNHA2ZkpnUENKZ0h4akRpTEpyUmJPZmxyRkdzM0ROMWlOVGNmbWZVWXdsZXpfbUd4bk4tc2NyMzZCYk40eVlleng?oc=5": {
+    "title_cn": "面向可持续发展的负责任、透明且符合伦理的 AI",
+    "summary_cn": "联合国呼吁构建负责任、透明且符合伦理的 AI 治理体系，以利用数字技术加速实现全球可持续发展目标。这体现了国际社会在多边框架下加速推进 AI 规则与规范建设的趋势。在全球 AI 竞赛中，联合国等国际组织的主导议程已成为中美两国推广各自治理范式、争夺全球标准与话语权的博弈阵地。",
+    "importance_score": 5,
+    "score_reason": "涉及联合国框架下的全球 AI 治理与伦理规范，属于中美争夺国际标准和软实力话语权的间接议题。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vdm5NVnZTRVdZQ1hkUXJOaU8zOGEybk5BN1hvZC1Hc1JNUEZmekt0bkY5MlhJbmZfR0FzdUJCYjJHNnlyQlRLWGVhRE9GU3hNb0JLbWZjRlJTR1N2bHZfZ2FyVDdNZThxU0NOazRR?oc=5": {
+    "title_cn": "当AI改变工作：对就业、薪酬和联邦预算有何影响？",
+    "summary_cn": "兰德公司评估了AI普及对美国劳动力市场、薪资结构及联邦财政预算的宏观冲击。从中美竞争视角看，美国国内AI生产力的转化效率与财政政策调控能力，将直接决定其能否维持长期科技竞争的经济韧性与资金支撑。",
+    "importance_score": 3,
+    "score_reason": "该文聚焦于AI对美国国内劳动力与联邦财政的经济影响，未直接涉及中美科技博弈或地缘政治核心议题。",
+    "china_relevance": "低"
+  },
+  "https://spectrum.ieee.org/special-reports/top-tech-2027/": {
+    "title_cn": "2027年前沿科技趋势预测",
+    "summary_cn": "报告预测了2027年科技演进的核心议题，主要聚焦于维持AI繁荣所需的电网适应型数据中心、高性价比模型研发，以及针对深度伪造等AI滥用的地方性立法治理。这表明中美AI竞争的下半场不仅关乎大模型算法本身，更延伸至能源基础设施支撑力以及AI安全监管治理话语权的综合较量。",
+    "importance_score": 5,
+    "score_reason": "文章探讨了AI算力能源瓶颈与安全治理，属于与中美AI竞争间接相关的基础设施与法规议题。",
+    "china_relevance": "中"
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUpxYmN3bWhJLUM3SFVFNDdaa3ZDZXd0eG1USVhha2Q4VVFqM2M5d0pmWXk3eUZ1UUc4bVdSalZmT0VtUGdjWEIxQjd1UFJqVEJQeDBOdEt0YlRXNjdFUGlNcV9mbmVPbkNKQUt1cENIYkpoOEFoY0ZhNnFsNzhfV2ZzZjdQNk1YYzRScmZlVFR0aklUaEZObFM1c2E0Y3ExUkVaNEhEVC1FaXlpV3Rsekl5ZnpaQmZNSGtfcDFB?oc=5": {
+    "title_cn": "AI时代下的青少年保护：尼日利亚与加纳探索更安全的数字未来路径",
+    "summary_cn": "联合国新闻报道了尼日利亚与加纳在AI时代保障青少年数字安全与合规治理方面的最新探索。随着全球AI治理加速走向多极化，亚非拉发展中国家正在逐步确立本土化的数字规范与安全标准。从中美竞争角度来看，南方国家的AI监管框架将间接影响中美两国AI技术、应用及数字基础设施在非洲市场的拓展与软实力博弈。",
+    "importance_score": 2,
+    "score_reason": "主要讨论非洲国家关于青少年AI安全与数字治理的局部议题，与中美芯片战或前沿大模型竞争关系较远。",
+    "china_relevance": "低"
+  },
+  "https://www.foreignaffairs.com/united-states/ai-accidents-waiting-happen": {
+    "title_cn": "蓄势待发的AI事故：硅谷与华盛顿可从冷战危机借鉴什么",
+    "summary_cn": "本文以冷战时期核危机的历史教训为鉴，探讨前沿AI技术在军事与国家安全应用中可能引发的系统性事故与升级误判。在当前中美AI大国竞争加剧的背景下，文章强调华盛顿在推动技术领先的同时，必须效仿冷战时期的风险管控机制，建立美中大国间的AI安全沟通通道与危机预防共识。",
+    "importance_score": 8,
+    "score_reason": "文章将AI风险与冷战大国对峙进行类比，直接涉及美国国家安全战略与中美AI竞争中的危机管控机制。",
+    "china_relevance": "高"
+  },
+  "https://cms.hoover.org/research/pro-chinese-communists-guiding-data-center-revolt": {
+    "title_cn": "主导数据中心抵制浪潮的亲中极左组织",
+    "summary_cn": "胡佛研究所文章揭示，亲北京的美国“社会主义与解放党”正利用民众对电费、噪声及水资源消耗的担忧，在地方层面组织并推动抵制数据中心建设的运动。从中美AI竞争视角来看，这种针对算力基建的社会阻力直接削弱了美国扩展计算资源的能力，构成了美国在全球AI算力竞赛中的非传统软肋。",
+    "importance_score": 8,
+    "score_reason": "文章揭示了亲中意识形态力量如何通过干扰美国数据中心建设来迟滞其算力扩张，直接切入中美AI基础设施博弈与国家安全议题。",
+    "china_relevance": "高"
+  }
+}
