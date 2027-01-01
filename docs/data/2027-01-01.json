@@ -1,0 +1,23 @@
+{
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUzU5cURZX3pDWWpjb3NDdTExaHRKNEpxZjUzcWpXN2x5blVodk5YWVpLcHc0M09QTjZnT1BmNHlhSS04bnN0aXdlbmctNzRfd0Q3ZXh6SThvb2xEOFZiVkExdkVMa2FLRWpNazF2V0RqVkNCQWt0UG54c0dSTEZsX2loRQ?oc=5": {
+    "title_cn": "版本 2.3：cpe:2.3:a:aimeos:ai-admin-graphql:2022.10.9:*:*:*:*:*:*:*",
+    "summary_cn": "该内容系美国国家标准与技术研究院（NIST）发布的常规软件平台标识（CPE）记录，针对 Aimeos 电商系统的 GraphQL 管理接口特定版本。此类标准网络安全漏洞与组件追踪属于例行技术维护，不涉及前沿人工智能能力或大国科技博弈。该信息对中美 AI 战略竞争与芯片/政策博弈无实际影响。",
+    "importance_score": 1,
+    "score_reason": "仅为常规开源软件组件的 CPE 条目，属于普通网络安全运维范畴，与中美 AI 竞争无关联。",
+    "china_relevance": "低"
+  },
+  "https://www.federalregister.gov/documents/2026/12/31/2026-26608/certain-semiconductor-devices-products-containing-same-and-components-thereof-ii-notice-of": {
+    "title_cn": "特定半导体器件、包含该器件的产品及其组件 II；发起调查通知",
+    "summary_cn": "美国国际贸易委员会（ITC）基于《1930年关税法》第337条款，正式发起对特定半导体器件及其组件的专利侵权立案调查，申诉方为高塔半导体（Tower Semiconductor）及其美国实体。此类337调查通常是限制海外侵权产品进入美国市场的法律工具，反映出全球半导体供应链在知识产权领域的竞争日趋激烈。虽然该案主导方为老牌代工厂，但其调查结果可能对相关电子产品与芯片供应链的跨境流通产生间接影响。",
+    "importance_score": 4,
+    "score_reason": "该事件属于常规的半导体知识产权与贸易进口调查，涉及芯片供应链但未直接针对前沿AI芯片或对华出口管制策略。",
+    "china_relevance": "中"
+  },
+  "https://cms.hoover.org/research/pro-chinese-communists-guiding-data-center-revolt": {
+    "title_cn": "引导数据中心抗议浪潮的亲中共产主义者",
+    "summary_cn": "报告揭示了亲北京的美国极左翼政治组织如何利用环保与电价等民生议题，在马里兰州等地推动地方运动以阻碍数据中心建设。从中美AI竞争视角来看，算力数据中心是美方维持科技领先的底层基础设施，此类内部社会抗议正对美国AI算力的扩张步伐产生实质性拖拽效应。",
+    "importance_score": 7,
+    "score_reason": "该文揭示了亲中组织干预美国AI数据中心建设的现象，直接涉及美国AI算力基础设施部署与国家安全竞争战略。",
+    "china_relevance": "高"
+  }
+}
